@@ -1,0 +1,403 @@
+MAG_ID,Taxon,Class,GTDB_Classification,completion_pct,redundancy_pct,Dsr_Direction
+Sep22_5cm_Bin_23,UBA877,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__Villigracilaceae;g__UBA877;s__,95.8,1.4,Reductive (DsrD)
+3300085507_s17,B25-G16 (f),DSM-4660,d__Bacteria;p__Desulfobacterota;c__DSM-4660;o__Desulfatiglandales;f__B25-G16;g__;s__,88.7,8.5,Reductive (DsrD)
+3300085554_s10,B46-G9,DSM-4660,d__Bacteria;p__Desulfobacterota;c__DSM-4660;o__Desulfatiglandales;f__Desulfatiglandaceae;g__B46-G9;s__,70.4,2.8,Reductive (DsrD)
+3300087037_s23,HGW-15 (f),DSM-4660,d__Bacteria;p__Desulfobacterota;c__DSM-4660;o__Desulfatiglandales;f__HGW-15;g__;s__,74.6,5.6,Reductive (DsrD)
+Jun23_30cm_Bin_44,JADFWK01,DSM-4660,d__Bacteria;p__Desulfobacterota;c__DSM-4660;o__Desulfatiglandales;f__B25-G16;g__JADFWK01;s__JADFWK01 sp035527895,80.3,2.8,Reductive (DsrD)
+Sep22_20cm_Bin_18,JAFGDM01,DSM-4660,d__Bacteria;p__Desulfobacterota;c__DSM-4660;o__Desulfatiglandales;f__HGW-15;g__JAFGDM01;s__,80.3,1.4,Reductive (DsrD)
+Sep22_20cm_Bin_44,JAFGDM01,DSM-4660,d__Bacteria;p__Desulfobacterota;c__DSM-4660;o__Desulfatiglandales;f__HGW-15;g__JAFGDM01;s__,90.1,1.4,Reductive (DsrD)
+Sep24_5cm_Bin_30,JAFGDM01,DSM-4660,d__Bacteria;p__Desulfobacterota;c__DSM-4660;o__Desulfatiglandales;f__HGW-15;g__JAFGDM01;s__,90.1,2.8,Reductive (DsrD)
+Sep22_10cm_Bin_16,B30-G6 (f),Desulfobacteria,d__Bacteria;p__Desulfobacterota;c__Desulfobacteria;o__Desulfobacterales;f__B30-G6;g__;s__,91.5,2.8,Reductive (DsrD)
+Sep24_20cm_Bin_71,DAOUZN01,Desulfobacteria,d__Bacteria;p__Desulfobacterota;c__Desulfobacteria;o__C00003060;f__C00003060;g__DAOUZN01;s__,93.0,7.0,Reductive (DsrD)
+3300085504_s26,S5133MH16,Desulfobacteria,d__Bacteria;p__Desulfobacterota;c__Desulfobacteria;o__Desulfobacterales;f__UBA11574;g__S5133MH16;s__,80.3,4.2,Reductive (DsrD)
+3300085582_s59,S5133MH16,Desulfobacteria,d__Bacteria;p__Desulfobacterota;c__Desulfobacteria;o__Desulfobacterales;f__UBA11574;g__S5133MH16;s__,70.4,7.0,Reductive (DsrD)
+3300085555_s1,UBA11574,Desulfobacteria,d__Bacteria;p__Desulfobacterota;c__Desulfobacteria;o__Desulfobacterales;f__UBA11574;g__UBA11574;s__,91.5,2.8,Reductive (DsrD)
+Desulfobacterota_002,Desulfomonilaceae (f),Desulfomonilia,d__Bacteria;p__Desulfobacterota;c__Desulfomonilia;o__Desulfomonilales;f__Desulfomonilaceae;g__;s__,83.1,1.4,Reductive (DsrD)
+Jul25_TRAP_BET_A6_Bin_9_fix,Halodesulfovibrio,Desulfovibrionia,d__Bacteria;p__Desulfobacterota_I;c__Desulfovibrionia;o__Desulfovibrionales;f__Desulfovibrionaceae;g__Halodesulfovibrio;s__,94.4,2.8,Reductive (DsrD)
+Jun23_20_cm_Bin_74,UBA3076,Dissulfuribacteria,d__Bacteria;p__Desulfobacterota;c__Dissulfuribacteria;o__Dissulfuribacterales;f__UBA3076;g__UBA3076;s__,91.5,5.6,Reductive (DsrD)
+3300085558_s105,RBG-13-43-22,RBG-13-43-22,d__Bacteria;p__Desulfobacterota;c__RBG-13-43-22;o__RBG-13-43-22;f__RBG-13-43-22;g__RBG-13-43-22;s__,52.1,1.4,Reductive (DsrD)
+3300085558_s12,RBG-13-43-22 (f),RBG-13-43-22,d__Bacteria;p__Desulfobacterota;c__RBG-13-43-22;o__RBG-13-43-22;f__RBG-13-43-22;g__;s__,80.3,1.4,Reductive (DsrD)
+Sep24_10cm_Bin_44,UBA5619,Syntrophia,d__Bacteria;p__Desulfobacterota;c__Syntrophia;o__Syntrophales;f__UBA5619;g__UBA5619;s__,83.1,1.4,Reductive (DsrD)
+Jun23_10_cm_Bin_41,DASPRG01,Thermodesulfovibrionia,d__Bacteria;p__Nitrospirota;c__Thermodesulfovibrionia;o__Thermodesulfovibrionales;f__SM23-35;g__DASPRG01;s__,85.9,1.4,Reductive (DsrD)
+Sep22_30cm_Bin_23,JACAEY01,Thermodesulfovibrionia,d__Bacteria;p__Nitrospirota;c__Thermodesulfovibrionia;o__Thermodesulfovibrionales;f__SM23-35;g__JACAEY01;s__,88.7,2.8,Reductive (DsrD)
+Jun23_20_cm_Bin_30_1,RBG-13-39-12,Thermodesulfovibrionia,d__Bacteria;p__Nitrospirota;c__Thermodesulfovibrionia;o__Thermodesulfovibrionales;f__SM23-35;g__RBG-13-39-12;s__,84.5,5.6,Reductive (DsrD)
+Jun23_10_cm_Bin_35,4484-190-2,DSM-4660,d__Bacteria;p__Desulfobacterota;c__DSM-4660;o__Desulfatiglandales;f__Desulfatiglandaceae;g__4484-190-2;s__,63.4,2.8,"Reductive (Qmo, no DsrD)"
+3300085506_s58,0-14-0-80-60-11,Desulfobaccia,d__Bacteria;p__Desulfobacterota;c__Desulfobaccia;o__Desulfobaccales;f__0-14-0-80-60-11;g__0-14-0-80-60-11;s__,71.8,2.8,"Reductive (Qmo, no DsrD)"
+3300085512_s77,JBGSLA01,Desulfobaccia,d__Bacteria;p__Desulfobacterota;c__Desulfobaccia;o__Desulfobaccales;f__0-14-0-80-60-11;g__JBGSLA01;s__,87.3,11.3,"Reductive (Qmo, no DsrD)"
+3300087037_s106,S5133MH16,Desulfobacteria,d__Bacteria;p__Desulfobacterota;c__Desulfobacteria;o__Desulfobacterales;f__UBA11574;g__S5133MH16;s__,54.9,1.4,"Reductive (Qmo, no DsrD)"
+Sep22_5cm_Bin_18,DATFVA01,Ignavibacteria,d__Bacteria;p__Bacteroidota_A;c__Ignavibacteria;o__Ignavibacteriales;f__Ignavibacteriaceae;g__DATFVA01;s__,98.6,5.6,"Reductive (Qmo, no DsrD)"
+3300085558_s37,IGN2,Ignavibacteria,d__Bacteria;p__Bacteroidota_A;c__Ignavibacteria;o__Ignavibacteriales;f__Ignavibacteriaceae;g__IGN2;s__,77.5,4.2,"Reductive (Qmo, no DsrD)"
+Sep22_10cm_Bin_1,IGN3,Ignavibacteria,d__Bacteria;p__Bacteroidota_A;c__Ignavibacteria;o__Ignavibacteriales;f__Ignavibacteriaceae;g__IGN3;s__,97.2,5.6,"Reductive (Qmo, no DsrD)"
+3300085502_s27,Ignavibacteriaceae (f),Ignavibacteria,d__Bacteria;p__Bacteroidota_A;c__Ignavibacteria;o__Ignavibacteriales;f__Ignavibacteriaceae;g__;s__,78.9,23.9,"Reductive (Qmo, no DsrD)"
+Jun23_30cm_Bin_5,Ignavibacteriaceae (f),Ignavibacteria,d__Bacteria;p__Bacteroidota_A;c__Ignavibacteria;o__Ignavibacteriales;f__Ignavibacteriaceae;g__;s__,98.6,2.8,"Reductive (Qmo, no DsrD)"
+3300085512_s13,JAKAGZ01,Ignavibacteria,d__Bacteria;p__Bacteroidota_A;c__Ignavibacteria;o__Ignavibacteriales;f__Ignavibacteriaceae;g__JAKAGZ01;s__,78.9,2.8,"Reductive (Qmo, no DsrD)"
+3300085776_s14,PGXB01 (f),MSB-5A5,d__Bacteria;p__Zixibacteria;c__MSB-5A5;o__GN15;f__PGXB01;g__;s__,93.0,2.8,"Reductive (Qmo, no DsrD)"
+3300085582_s65,JAFGBI01,Polyangia,d__Bacteria;p__Myxococcota;c__Polyangia;o__Polyangiales;f__Polyangiaceae;g__JAFGBI01;s__,77.5,5.6,"Reductive (Qmo, no DsrD)"
+3300085502_s8,PALSA-270,Terriglobia,d__Bacteria;p__Acidobacteriota;c__Terriglobia;o__Terriglobales;f__SbA1;g__PALSA-270;s__,64.8,2.8,"Reductive (Qmo, no DsrD)"
+Sep22_5cm_Bin_16,JBFMCD01,Thermoanaerobaculia,d__Bacteria;p__Acidobacteriota;c__Thermoanaerobaculia;o__Thermoanaerobaculales;f__Thermoanaerobaculaceae;g__JBFMCD01;s__,81.7,2.8,"Reductive (Qmo, no DsrD)"
+Sep24_5cm_Bin_10,RBG-13-68-16,Thermoanaerobaculia,d__Bacteria;p__Acidobacteriota;c__Thermoanaerobaculia;o__Thermoanaerobaculales;f__Thermoanaerobaculaceae;g__RBG-13-68-16;s__,90.1,2.8,"Reductive (Qmo, no DsrD)"
+3300085512_s44,DSQY01 (f),UBA4820,d__Bacteria;p__Acidobacteriota;c__UBA4820;o__UBA4820;f__DSQY01;g__;s__,90.1,1.4,"Reductive (Qmo, no DsrD)"
+3300085508_s46,JAHECP01,Vicinamibacteria,d__Bacteria;p__Acidobacteriota;c__Vicinamibacteria;o__Vicinamibacterales;f__JAHECP01;g__JAHECP01;s__,85.9,5.6,"Reductive (Qmo, no DsrD)"
+3300085559_s24,Rhodoblastus,Alphaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Beijerinckiaceae;g__Rhodoblastus;s__,94.4,5.6,Oxidative (rDsr)
+Sep22_20cm_Bin_49_1,Rhodoplanes,Alphaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Xanthobacteraceae;g__Rhodoplanes;s__,76.1,5.6,Oxidative (rDsr)
+3300085502_s11,2-12-FULL-64-23,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__SG8-39;g__2-12-FULL-64-23;s__,90.1,7.0,Oxidative (rDsr)
+Sep22_5cm_Bin_15,2-12-FULL-64-23,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__SG8-39;g__2-12-FULL-64-23;s__,94.4,2.8,Oxidative (rDsr)
+3300085554_s0,Gallionella,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Gallionellaceae;g__Gallionella;s__,95.8,4.2,Oxidative (rDsr)
+3300087914_s54,Gallionella,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Gallionellaceae;g__Gallionella;s__,88.7,4.2,Oxidative (rDsr)
+Jul24_30cm_Bin_3,Gallionella,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Gallionellaceae;g__Gallionella;s__,81.7,1.4,Oxidative (rDsr)
+Jun23_20_cm_Bin_26,Gallionella,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Gallionellaceae;g__Gallionella;s__,57.7,1.4,Oxidative (rDsr)
+Pseudomonadota_002,JAABRB01,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__SG8-39;g__JAABRB01;s__,87.3,7.0,Oxidative (rDsr)
+Pseudomonadota_005,JARRNE01,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Chromatiales;f__Chromatiaceae;g__JARRNE01;s__,90.1,8.5,Oxidative (rDsr)
+3300085512_s97,Parasulfuritortus,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Thiobacillaceae;g__Parasulfuritortus;s__,31.0,0.0,Oxidative (rDsr)
+Sep22_5cm_Bin_20,SZUA-152 (f),Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__SZUA-152;f__SZUA-152;g__;s__,91.5,7.0,Oxidative (rDsr)
+Jun23_30cm_Bin_7,Sulfuricaulis,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Acidiferrobacterales;f__Sulfurifustaceae;g__Sulfuricaulis;s__,91.5,5.6,Oxidative (rDsr)
+3300085508_s132,Thiobacillus,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Thiobacillaceae;g__Thiobacillus;s__,0.0,0.0,Oxidative (rDsr)
+3300085559_s42,Thiobacillus,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Thiobacillaceae;g__Thiobacillus;s__,90.1,7.0,Oxidative (rDsr)
+Jun23_20_cm_Bin_10,Thiobacillus,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Thiobacillaceae;g__Thiobacillus;s__,95.8,4.2,Oxidative (rDsr)
+3300085582_s13,Thiogranum,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__DSM-19610;f__DSM-19610;g__Thiogranum;s__,94.4,5.6,Oxidative (rDsr)
+Jul24_30cm_Bin_34,B25-G16,DSM-4660,d__Bacteria;p__Desulfobacterota;c__DSM-4660;o__Desulfatiglandales;f__B25-G16;g__B25-G16;s__,56.3,2.8,Direction unresolved
+3300085504_s25,JAFGIC01,DSM-4660,d__Bacteria;p__Desulfobacterota;c__DSM-4660;o__Desulfatiglandales;f__HGW-15;g__JAFGIC01;s__,52.1,5.6,Direction unresolved
+3300085512_s143,JAFDCJ01,Desulfobacteria,d__Bacteria;p__Desulfobacterota;c__Desulfobacteria;o__Desulfobacterales;f__JAFDCJ01;g__JAFDCJ01;s__,54.9,1.4,Direction unresolved
+3300085566_s18,RI-121,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Gallionellaceae;g__RI-121;s__,73.2,2.8,Direction unresolved
+3300085512_s51,JAKASW01,Kryptoniia,d__Bacteria;p__Bacteroidota_A;c__Kryptoniia;o__Kryptoniales;f__JAKASW01;g__JAKASW01;s__,70.4,2.8,Direction unresolved
+Sep22_10cm_Bin_14,Fen-1118,Polyangia,d__Bacteria;p__Myxococcota;c__Polyangia;o__Fen-1088;f__Fen-1088;g__Fen-1118;s__,77.5,2.8,Direction unresolved
+3300085558_s0,RBG-13-68-16,Thermoanaerobaculia,d__Bacteria;p__Acidobacteriota;c__Thermoanaerobaculia;o__Thermoanaerobaculales;f__Thermoanaerobaculaceae;g__RBG-13-68-16;s__,97.2,0.0,Direction unresolved
+Jun23_30cm_Bin_1,JARRRD01,Thermodesulfovibrionia,d__Bacteria;p__Nitrospirota;c__Thermodesulfovibrionia;o__Thermodesulfovibrionales;f__UBA6898;g__JARRRD01;s__,66.2,2.8,Direction unresolved
+Jul24_20cm_Bin_4,4484-113 (f),4484-113,d__Bacteria;p__4484-113;c__4484-113;o__4484-113;f__4484-113;g__;s__,90.1,5.6,No dsrAB
+Sep22_5cm_Bin_27,RAAP-2,Acidimicrobiia,d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Acidimicrobiales;f__RAAP-2;g__RAAP-2;s__,71.8,0.0,No dsrAB
+Jun23_20_cm_Bin_79,UBA11373 (f),Acidimicrobiia,d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__UBA5794;f__UBA11373;g__;s__,76.1,2.8,No dsrAB
+Sep22_20cm_Bin_16,UBA5794 (f),Acidimicrobiia,d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__UBA5794;f__UBA5794;g__;s__,97.2,4.2,No dsrAB
+3300085565_s13,Bog-532,Actinomycetes,d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Streptosporangiales;f__Streptosporangiaceae;g__Bog-532;s__,94.4,1.4,No dsrAB
+3300087244_s90,Cellulomonas,Actinomycetes,d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Actinomycetales;f__Cellulomonadaceae;g__Cellulomonas;s__,69.0,1.4,No dsrAB
+Actinomycetota_007_1,Chersky-822,Actinomycetes,d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Streptosporangiales;f__Streptosporangiaceae;g__Chersky-822;s__,98.6,76.1,No dsrAB
+Actinomycetota_003,DATFVJ01,Actinomycetes,d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Streptosporangiales;f__Streptosporangiaceae;g__DATFVJ01;s__,88.7,1.4,No dsrAB
+3300085503_s12,Mycobacterium,Actinomycetes,d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__,59.2,8.5,No dsrAB
+3300085566_s29,Mycobacterium,Actinomycetes,d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__,60.6,0.0,No dsrAB
+Sep22_20cm_Bin_14,Mycobacterium,Actinomycetes,d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Mycobacteriales;f__Mycobacteriaceae;g__Mycobacterium;s__,64.8,2.8,No dsrAB
+Jul24_10cm_Bin_6,Prado026 (f),Actinomycetes,d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Prado026;f__Prado026;g__;s__,83.1,0.0,No dsrAB
+3300085507_s117,DAOVFN01,Aenigmatarchaeia,d__Archaea;p__Aenigmatarchaeota;c__Aenigmatarchaeia;o__QMZP01;f__QMZP01;g__DAOVFN01;s__,48.7,9.2,No dsrAB
+3300085506_s69,JAFGAZ01,Aenigmatarchaeia,d__Archaea;p__Aenigmatarchaeota;c__Aenigmatarchaeia;o__Aenigmatarchaeales;f__Aenigmatarchaeaceae;g__JAFGAZ01;s__,47.4,0.0,No dsrAB
+3300085512_s93,JAFGCN01,Aenigmatarchaeia,d__Archaea;p__Aenigmatarchaeota;c__Aenigmatarchaeia;o__QMZS01;f__QMZS01;g__JAFGCN01;s__,51.3,1.3,No dsrAB
+3300085511_s3,JAPLVB01,Aenigmatarchaeia,d__Archaea;p__Aenigmatarchaeota;c__Aenigmatarchaeia;o__QMZP01;f__QMZP01;g__JAPLVB01;s__,73.7,2.6,No dsrAB
+3300085566_s8,Kaistiaceae (f),Alphaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Kaistiaceae;g__;s__,97.2,0.0,No dsrAB
+Jun23_20_cm_Bin_27,Methyloceanibacter,Alphaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Methyloligellaceae;g__Methyloceanibacter;s__,97.2,2.8,No dsrAB
+Jun23_30cm_Bin_38,Methyloceanibacter,Alphaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Methyloligellaceae;g__Methyloceanibacter;s__,98.6,2.8,No dsrAB
+Sep22_20cm_Bin_73,Methyloceanibacter,Alphaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Methyloligellaceae;g__Methyloceanibacter;s__,62.0,1.4,No dsrAB
+Sep24_5cm_Bin_34,Methyloceanibacter,Alphaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Methyloligellaceae;g__Methyloceanibacter;s__,81.7,4.2,No dsrAB
+Unknown_Bacteria_009,Methyloceanibacter,Alphaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Methyloligellaceae;g__Methyloceanibacter;s__,98.6,7.0,No dsrAB
+3300085504_s18,Pseudolabrys,Alphaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Xanthobacteraceae;g__Pseudolabrys;s__,94.4,2.8,No dsrAB
+3300085512_s39,Pseudolabrys,Alphaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Xanthobacteraceae;g__Pseudolabrys;s__,62.0,11.3,No dsrAB
+3300087242_s27,Pseudolabrys,Alphaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Xanthobacteraceae;g__Pseudolabrys;s__,59.2,2.8,No dsrAB
+3300085559_s102,SMXS01 (o),Alphaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__SMXS01;f__;g__;s__,43.7,0.0,No dsrAB
+3300085504_s19,Xanthobacter,Alphaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhizobiales;f__Xanthobacteraceae;g__Xanthobacter;s__,93.0,4.2,No dsrAB
+Jun23_20_cm_Bin_35,DATKJS01,Aminicenantia,d__Bacteria;p__Acidobacteriota;c__Aminicenantia;o__Aminicenantales;f__RBG-16-66-30;g__DATKJS01;s__,88.7,4.2,No dsrAB
+3300085776_s17,JAUWYH01,Aminicenantia,d__Bacteria;p__Acidobacteriota;c__Aminicenantia;o__Aminicenantales;f__Aminicenantaceae;g__JAUWYH01;s__,88.7,2.8,No dsrAB
+3300085558_s68,RBG-16-66-30,Aminicenantia,d__Bacteria;p__Acidobacteriota;c__Aminicenantia;o__Aminicenantales;f__RBG-16-66-30;g__RBG-16-66-30;s__,83.1,1.4,No dsrAB
+Sep24_10cm_Bin_16,RBG-16-66-30,Aminicenantia,d__Bacteria;p__Acidobacteriota;c__Aminicenantia;o__Aminicenantales;f__RBG-16-66-30;g__RBG-16-66-30;s__,94.4,2.8,No dsrAB
+3300085504_s0,UBA2199,Aminicenantia,d__Bacteria;p__Acidobacteriota;c__Aminicenantia;o__UBA2199;f__UBA2199;g__UBA2199;s__,95.8,0.0,No dsrAB
+3300085582_s66,UBA2199,Aminicenantia,d__Bacteria;p__Acidobacteriota;c__Aminicenantia;o__UBA2199;f__UBA2199;g__UBA2199;s__,47.9,1.4,No dsrAB
+3300087243_s8,UBA8522,Aminicenantia,d__Bacteria;p__Acidobacteriota;c__Aminicenantia;o__Aminicenantales;f__UBA8522;g__UBA8522;s__,84.5,1.4,No dsrAB
+Sep22_20cm_Bin_53,UBA8522,Aminicenantia,d__Bacteria;p__Acidobacteriota;c__Aminicenantia;o__Aminicenantales;f__UBA8522;g__UBA8522;s__,87.3,1.4,No dsrAB
+Jul24_30cm_Bin_17,UBA8522 (f),Aminicenantia,d__Bacteria;p__Acidobacteriota;c__Aminicenantia;o__Aminicenantales;f__UBA8522;g__;s__,91.5,0.0,No dsrAB
+Sep22_30cm_Bin_32,UBA8522 (f),Aminicenantia,d__Bacteria;p__Acidobacteriota;c__Aminicenantia;o__Aminicenantales;f__UBA8522;g__;s__,71.8,1.4,No dsrAB
+Sep22_20cm_Bin_75,Aggregatilineaceae (f),Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Aggregatilineales;f__Aggregatilineaceae;g__;s__,93.0,0.0,No dsrAB
+3300085582_s35,B10-G9,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__UBA11858;g__B10-G9;s__,59.2,4.2,No dsrAB
+Jun23_20_cm_Bin_28,DAIRVC01,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__E44-bin32;g__DAIRVC01;s__,93.0,0.0,No dsrAB
+3300085776_s49,DAOUET01,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__UBA4823;g__DAOUET01;s__DAOUET01 sp034430155,87.3,0.0,No dsrAB
+3300085553_s34,DATKTN01,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__B4-G1;f__B4-G1;g__DATKTN01;s__,54.9,5.6,No dsrAB
+Sep24_20cm_Bin_26,DYJB01,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__E44-bin32;g__DYJB01;s__,62.0,2.8,No dsrAB
+3300085506_s6,E44-bin32,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__E44-bin32;g__E44-bin32;s__E44-bin32 sp034430615,88.7,1.4,No dsrAB
+Jun23_10_cm_Bin_48,E44-bin32,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__E44-bin32;g__E44-bin32;s__E44-bin32 sp034430595,71.8,0.0,No dsrAB
+Sep22_20cm_Bin_26,E44-bin32 (f),Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__E44-bin32;g__;s__,85.9,1.4,No dsrAB
+Jul24_20cm_Bin_53,FEB-25,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__UBA4823;g__FEB-25;s__,93.0,0.0,No dsrAB
+Jun23_20_cm_Bin_82,FEB-25,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__UBA4823;g__FEB-25;s__,93.0,0.0,No dsrAB
+Sep24_20cm_Bin_10,FEB-25,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__UBA4823;g__FEB-25;s__,88.7,1.4,No dsrAB
+Sep22_10cm_Bin_15,Fen-1038,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__Villigracilaceae;g__Fen-1038;s__,91.5,0.0,No dsrAB
+Sep22_5cm_Bin_21,Fen-1038,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__Villigracilaceae;g__Fen-1038;s__,70.4,5.6,No dsrAB
+3300090968_s13,G001797105,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__E44-bin32;g__G001797105;s__,91.5,0.0,No dsrAB
+3300085776_s30,JAAYXE01,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__UBA4823;g__JAAYXE01;s__,88.7,4.2,No dsrAB
+3300085504_s116,JAAZNS01,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__UBA4823;g__JAAZNS01;s__,53.5,1.4,No dsrAB
+3300085582_s45,JAFGKK01,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__RBG-16-64-43;g__JAFGKK01;s__,66.2,8.5,No dsrAB
+Sep22_20cm_Bin_37,JAFGKK01,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__RBG-16-64-43;g__JAFGKK01;s__JAFGKK01 sp034430775,83.1,4.2,No dsrAB
+3300085567_s1,JAFGMV01,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__Villigracilaceae;g__JAFGMV01;s__,62.0,0.0,No dsrAB
+3300085507_s61,JAFGOY01,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Aggregatilineales;f__UBA3940;g__JAFGOY01;s__JAFGOY01 sp034430335,85.9,2.8,No dsrAB
+Sep22_20cm_Bin_27,JAGUYW01,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__UBA4823;g__JAGUYW01;s__,84.5,1.4,No dsrAB
+3300085504_s50,JAJFTV01,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__Anaerolineaceae;g__JAJFTV01;s__,78.9,1.4,No dsrAB
+3300085558_s29,JAJYIW01,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__Anaerolineaceae;g__JAJYIW01;s__,64.8,1.4,No dsrAB
+3300085505_s33,JAJZSS01,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__UBA4823;g__JAJZSS01;s__,70.4,2.8,No dsrAB
+Chloroflexota_004,JAJZSS01,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__UBA4823;g__JAJZSS01;s__,91.5,2.8,No dsrAB
+Sep24_20cm_Bin_40,JAJZSS01,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__UBA4823;g__JAJZSS01;s__,90.1,2.8,No dsrAB
+3300085507_s74,UBA11858,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__UBA11858;g__UBA11858;s__,56.3,2.8,No dsrAB
+Jun23_20_cm_Bin_11,UBA2200 (f),Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__UBA2200;f__UBA2200;g__;s__,77.5,5.6,No dsrAB
+3300085507_s8,UBA3940,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Aggregatilineales;f__UBA3940;g__UBA3940;s__,97.2,0.0,No dsrAB
+3300085508_s96,UBA4823 (f),Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__UBA4823;g__;s__,47.9,0.0,No dsrAB
+Jul24_20cm_Bin_18,UBA4823 (f),Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__UBA4823;g__;s__,60.6,2.8,No dsrAB
+3300085566_s7,UBA6107,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__Anaerolineaceae;g__UBA6107;s__,88.7,1.4,No dsrAB
+Sep22_20cm_Bin_34,UBA877,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__Villigracilaceae;g__UBA877;s__,91.5,0.0,No dsrAB
+Sep22_30cm_Bin_29_1,UBA877,Anaerolineae,d__Bacteria;p__Chloroflexota;c__Anaerolineae;o__Anaerolineales;f__Villigracilaceae;g__UBA877;s__,84.5,4.2,No dsrAB
+Jun23_20_cm_Bin_64,JAFGNJ01,B13-G15,d__Bacteria;p__Desulfobacterota;c__B13-G15;o__B13-G15;f__RBG-16-54-18;g__JAFGNJ01;s__,93.0,4.2,No dsrAB
+Sep24_20cm_Bin_69,JAFGNJ01,B13-G15,d__Bacteria;p__Desulfobacterota;c__B13-G15;o__B13-G15;f__RBG-16-54-18;g__JAFGNJ01;s__,93.0,2.8,No dsrAB
+3300085507_s30,RBG-16-54-18,B13-G15,d__Bacteria;p__Desulfobacterota;c__B13-G15;o__B13-G15;f__RBG-16-54-18;g__RBG-16-54-18;s__,56.3,5.6,No dsrAB
+3300087914_s2,RBG-16-54-18 (f),B13-G15,d__Bacteria;p__Desulfobacterota;c__B13-G15;o__B13-G15;f__RBG-16-54-18;g__;s__,94.4,2.8,No dsrAB
+3300085553_s6,Guanabaribacteriales (o),B3-B38,d__Bacteria;p__Acidobacteriota;c__B3-B38;o__Guanabaribacteriales;f__;g__;s__,90.1,0.0,No dsrAB
+3300085559_s1,UBA1163,BSN033,d__Bacteria;p__Desulfobacterota;c__BSN033;o__BSN033;f__UBA1163;g__UBA1163;s__,87.3,1.4,No dsrAB
+3300085558_s41,Onthovivens,Bacilli,d__Bacteria;p__Bacillota;c__Bacilli;o__RFN20;f__CAG-826;g__Onthovivens;s__,85.9,0.0,No dsrAB
+3300085512_s24,Scatoplasma,Bacilli,d__Bacteria;p__Bacillota;c__Bacilli;o__RFN20;f__CAG-288;g__Scatoplasma;s__,87.3,0.0,No dsrAB
+3300085512_s28,UBA4951,Bacilli,d__Bacteria;p__Bacillota;c__Bacilli;o__RFN20;f__CAG-826;g__UBA4951;s__,83.1,1.4,No dsrAB
+3300085558_s45,Cryptobacteroides,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__UBA932;g__Cryptobacteroides;s__,94.4,0.0,No dsrAB
+3300087914_s0,DCFW01,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__DCFW01;s__,98.6,2.8,No dsrAB
+3300085506_s2,G020353115,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__VadinHA17;g__G020353115;s__,97.2,1.4,No dsrAB
+Jun23_10_cm_Bin_7,G020354785,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__UBA10428;g__G020354785;s__,93.0,2.8,No dsrAB
+3300085776_s15,GCA-2748055,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__GCA-2748055;g__GCA-2748055;s__,94.4,1.4,No dsrAB
+3300090968_s57,GCA-2748055,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__GCA-2748055;g__GCA-2748055;s__,77.5,7.0,No dsrAB
+Jul24_20cm_Bin_15_1,JAFGPL01,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__UBA10428;g__JAFGPL01;s__,97.2,5.6,No dsrAB
+Sep24_5cm_Bin_7,JALNVG01,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__JALNVG01;s__JALNVG01 sp023227685,100.0,1.4,No dsrAB
+3300085512_s89,JAPLDP01,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__JAGONC01;g__JAPLDP01;s__,78.9,0.0,No dsrAB
+3300085566_s11,LD21,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__VadinHA17;g__LD21;s__,60.6,1.4,No dsrAB
+3300085582_s70,LD21,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__VadinHA17;g__LD21;s__,45.1,1.4,No dsrAB
+3300090968_s8,LD21,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__VadinHA17;g__LD21;s__,69.0,12.7,No dsrAB
+Jul24_30cm_Bin_50,LD21,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__VadinHA17;g__LD21;s__,97.2,1.4,No dsrAB
+Jun23_5_cm_Bin_1,LD21,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__VadinHA17;g__LD21;s__,94.4,2.8,No dsrAB
+Sep22_20cm_Bin_41,LD21,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__VadinHA17;g__LD21;s__,98.6,2.8,No dsrAB
+Sep22_30cm_Bin_4,LD21,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__VadinHA17;g__LD21;s__,81.7,4.2,No dsrAB
+Sep22_5cm_Bin_22,LD21,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__VadinHA17;g__LD21;s__,59.2,1.4,No dsrAB
+Sep24_5cm_Bin_14,LD21,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__VadinHA17;g__LD21;s__,56.3,7.0,No dsrAB
+Jun23_10_cm_Bin_77,LJUQ01,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__SM23-62;g__LJUQ01;s__,97.2,1.4,No dsrAB
+Sep22_30cm_Bin_18,LJUQ01,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__SM23-62;g__LJUQ01;s__,85.9,1.4,No dsrAB
+Sep22_20cm_Bin_46,SM23-62,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__SM23-62;g__SM23-62;s__,97.2,5.6,No dsrAB
+3300085511_s2,SR-FBR-E99,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__VadinHA17;g__SR-FBR-E99;s__,90.1,1.4,No dsrAB
+3300085559_s48,SR-FBR-E99,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__VadinHA17;g__SR-FBR-E99;s__,52.1,2.8,No dsrAB
+3300085566_s47,SR-FBR-E99,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__VadinHA17;g__SR-FBR-E99;s__,71.8,7.0,No dsrAB
+Jul24_30cm_Bin_23,SR-FBR-E99,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__VadinHA17;g__SR-FBR-E99;s__,98.6,4.2,No dsrAB
+3300085508_s172,SZUA-381,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Crocinitomicaceae;g__SZUA-381;s__,49.3,0.0,No dsrAB
+3300087244_s23,Sulfidibacterium,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__F082;g__Sulfidibacterium;s__Sulfidibacterium sp014860665,84.5,2.8,No dsrAB
+3300085508_s66,UBA10428,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__UBA10428;g__UBA10428;s__,83.1,5.6,No dsrAB
+3300085582_s21,UBA10428,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__UBA10428;g__UBA10428;s__,87.3,0.0,No dsrAB
+3300085504_s24,UBA5072,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__UBA10428;g__UBA5072;s__,84.5,15.5,No dsrAB
+3300085504_s5,UBA5072,Bacteroidia,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__UBA10428;g__UBA5072;s__,97.2,2.8,No dsrAB
+Jun23_30cm_Bin_19,A05DMB-2,Bathyarchaeia,d__Archaea;p__Thermoproteota;c__Bathyarchaeia;o__Bathyarchaeales;f__Bathycorpusculaceae;g__A05DMB-2;s__,81.6,1.3,No dsrAB
+Sep22_20cm_Bin_43_1,Bathyarchaeum,Bathyarchaeia,d__Archaea;p__Thermoproteota;c__Bathyarchaeia;o__Bathyarchaeales;f__Bathyarchaeaceae;g__Bathyarchaeum;s__,78.9,2.6,No dsrAB
+Sep22_20cm_Bin_52_1,Bathyarchaeum,Bathyarchaeia,d__Archaea;p__Thermoproteota;c__Bathyarchaeia;o__Bathyarchaeales;f__Bathyarchaeaceae;g__Bathyarchaeum;s__,88.2,1.3,No dsrAB
+3300085553_s10,Bathycorpusculaceae (f),Bathyarchaeia,d__Archaea;p__Thermoproteota;c__Bathyarchaeia;o__Bathyarchaeales;f__Bathycorpusculaceae;g__;s__,86.8,13.2,No dsrAB
+Jun23_20_cm_Bin_16,Bathycorpusculum,Bathyarchaeia,d__Archaea;p__Thermoproteota;c__Bathyarchaeia;o__Bathyarchaeales;f__Bathycorpusculaceae;g__Bathycorpusculum;s__,90.8,2.6,No dsrAB
+Jun23_20_cm_Bin_38,Bathycorpusculum,Bathyarchaeia,d__Archaea;p__Thermoproteota;c__Bathyarchaeia;o__Bathyarchaeales;f__Bathycorpusculaceae;g__Bathycorpusculum;s__,64.5,3.9,No dsrAB
+Sep24_10cm_Bin_27,Bathycorpusculum,Bathyarchaeia,d__Archaea;p__Thermoproteota;c__Bathyarchaeia;o__Bathyarchaeales;f__Bathycorpusculaceae;g__Bathycorpusculum;s__,71.1,2.6,No dsrAB
+Sep24_10cm_Bin_41,Bathycorpusculum,Bathyarchaeia,d__Archaea;p__Thermoproteota;c__Bathyarchaeia;o__Bathyarchaeales;f__Bathycorpusculaceae;g__Bathycorpusculum;s__,80.3,1.3,No dsrAB
+Sep24_20cm_Bin_78,Bathycorpusculum,Bathyarchaeia,d__Archaea;p__Thermoproteota;c__Bathyarchaeia;o__Bathyarchaeales;f__Bathycorpusculaceae;g__Bathycorpusculum;s__,50.0,2.6,No dsrAB
+Sep24_20cm_Bin_79,Bathycorpusculum,Bathyarchaeia,d__Archaea;p__Thermoproteota;c__Bathyarchaeia;o__Bathyarchaeales;f__Bathycorpusculaceae;g__Bathycorpusculum;s__,72.4,0.0,No dsrAB
+3300085553_s0,DASPTR01,Bathyarchaeia,d__Archaea;p__Thermoproteota;c__Bathyarchaeia;o__Bathyarchaeales;f__Bathycorpusculaceae;g__DASPTR01;s__DASPTR01 sp041481045,86.8,1.3,No dsrAB
+Chloroflexota_011_1,GCA-020352645,Bathyarchaeia,d__Archaea;p__Thermoproteota;c__Bathyarchaeia;o__Bathyarchaeales;f__SOJC01;g__GCA-020352645;s__,89.5,2.6,No dsrAB
+Sep24_20cm_Bin_63,JAOZHU01,Bathyarchaeia,d__Archaea;p__Thermoproteota;c__Bathyarchaeia;o__Bathyarchaeales;f__Bathycorpusculaceae;g__JAOZHU01;s__,81.6,3.9,No dsrAB
+Sep22_20cm_Bin_58_1,RBG-16-57-9,Bathyarchaeia,d__Archaea;p__Thermoproteota;c__Bathyarchaeia;o__TCS64;f__TCS64;g__RBG-16-57-9;s__,90.8,6.6,No dsrAB
+3300085507_s49,SG8-32-3,Bathyarchaeia,d__Archaea;p__Thermoproteota;c__Bathyarchaeia;o__Bathyarchaeales;f__Bathycorpusculaceae;g__SG8-32-3;s__,56.6,3.9,No dsrAB
+3300085553_s24,SG8-32-3,Bathyarchaeia,d__Archaea;p__Thermoproteota;c__Bathyarchaeia;o__Bathyarchaeales;f__Bathycorpusculaceae;g__SG8-32-3;s__,43.4,0.0,No dsrAB
+3300087242_s1,SG8-32-3,Bathyarchaeia,d__Archaea;p__Thermoproteota;c__Bathyarchaeia;o__Bathyarchaeales;f__Bathycorpusculaceae;g__SG8-32-3;s__,80.3,1.3,No dsrAB
+3300085553_s49,TCS64 (f),Bathyarchaeia,d__Archaea;p__Thermoproteota;c__Bathyarchaeia;o__TCS64;f__TCS64;g__;s__,67.1,2.6,No dsrAB
+Desulfobacterota_B_001,Binataceae (f),Binatia,d__Bacteria;p__Desulfobacterota_B;c__Binatia;o__Binatales;f__Binataceae;g__;s__,73.2,2.8,No dsrAB
+Bin_42_1,UBA9294 (f),Bipolaricaulia,d__Bacteria;p__Bipolaricaulota;c__Bipolaricaulia;o__UBA7950;f__UBA9294;g__;s__,90.1,1.4,No dsrAB
+Jun23_20_cm_Bin_50,Blakebacterales (o),Blakebacteria,d__Bacteria;p__Blakebacterota;c__Blakebacteria;o__Blakebacterales;f__;g__;s__,91.5,1.4,No dsrAB
+Jun23_20_cm_Bin_6,CAIJMQ01,CAIJMQ01,d__Bacteria;p__CAIJMQ01;c__CAIJMQ01;o__CAIJMQ01;f__CAIJMQ01;g__CAIJMQ01;s__,85.9,2.8,No dsrAB
+Sep24_20cm_Bin_39,RBG-13-44-9 (f),Calditrichia,d__Bacteria;p__Calditrichota;c__Calditrichia;o__RBG-13-44-9;f__RBG-13-44-9;g__;s__,80.3,0.0,No dsrAB
+3300085508_s102,BN30871,Campylobacteria,d__Bacteria;p__Campylobacterota;c__Campylobacteria;o__Campylobacterales;f__Sulfurovaceae;g__BN30871;s__,73.2,4.2,No dsrAB
+3300085512_s67,BN30871,Campylobacteria,d__Bacteria;p__Campylobacterota;c__Campylobacteria;o__Campylobacterales;f__Sulfurovaceae;g__BN30871;s__BN30871 sp028714675,63.4,1.4,No dsrAB
+3300087244_s76,BN30871,Campylobacteria,d__Bacteria;p__Campylobacterota;c__Campylobacteria;o__Campylobacterales;f__Sulfurovaceae;g__BN30871;s__,73.2,4.2,No dsrAB
+Sep24_5cm_Bin_12,BN30871,Campylobacteria,d__Bacteria;p__Campylobacterota;c__Campylobacteria;o__Campylobacterales;f__Sulfurovaceae;g__BN30871;s__,88.7,0.0,No dsrAB
+Sep24_10cm_Bin_40,CAITKP01,Campylobacteria,d__Bacteria;p__Campylobacterota;c__Campylobacteria;o__Campylobacterales;f__Sulfurimonadaceae;g__CAITKP01;s__,97.2,2.8,No dsrAB
+3300085512_s175,Sulfurovum,Campylobacteria,d__Bacteria;p__Campylobacterota;c__Campylobacteria;o__Campylobacterales;f__Sulfurovaceae;g__Sulfurovum;s__Sulfurovum sp014763895,62.0,7.0,No dsrAB
+3300085567_s7,Sulfurovum,Campylobacteria,d__Bacteria;p__Campylobacterota;c__Campylobacteria;o__Campylobacterales;f__Sulfurovaceae;g__Sulfurovum;s__,63.4,5.6,No dsrAB
+3300085570_s8,Chitinispirillaceae (f),Chitinivibrionia,d__Bacteria;p__Fibrobacterota;c__Chitinivibrionia;o__Chitinivibrionales;f__Chitinispirillaceae;g__;s__,91.5,7.0,No dsrAB
+3300085512_s18,Thermocaproicibacter,Clostridia,d__Bacteria;p__Bacillota;c__Clostridia;o__Oscillospirales;f__Acutalibacteraceae;g__Thermocaproicibacter;s__,93.0,0.0,No dsrAB
+3300085505_s7,B25-G16,DSM-4660,d__Bacteria;p__Desulfobacterota;c__DSM-4660;o__Desulfatiglandales;f__B25-G16;g__B25-G16;s__,38.0,9.9,No dsrAB
+Sep24_20cm_Bin_6,B25-G16,DSM-4660,d__Bacteria;p__Desulfobacterota;c__DSM-4660;o__Desulfatiglandales;f__B25-G16;g__B25-G16;s__,81.7,4.2,No dsrAB
+3300087242_s23,B33-G16,DSM-4660,d__Bacteria;p__Desulfobacterota;c__DSM-4660;o__Desulfatiglandales;f__B25-G16;g__B33-G16;s__,76.1,8.5,No dsrAB
+3300085508_s63,HGW-15 (f),DSM-4660,d__Bacteria;p__Desulfobacterota;c__DSM-4660;o__Desulfatiglandales;f__HGW-15;g__;s__,71.8,0.0,No dsrAB
+3300085558_s127,JAFGDM01,DSM-4660,d__Bacteria;p__Desulfobacterota;c__DSM-4660;o__Desulfatiglandales;f__HGW-15;g__JAFGDM01;s__,63.4,25.4,No dsrAB
+3300085582_s33,JAIOSR01,DSM-4660,d__Bacteria;p__Desulfobacterota;c__DSM-4660;o__Desulfatiglandales;f__Desulfatiglandaceae;g__JAIOSR01;s__,59.2,2.8,No dsrAB
+3300085553_s40,AB-539-J10 (f),Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__GIF9;f__AB-539-J10;g__;s__,67.6,28.2,No dsrAB
+3300085553_s1,BS750m-G39 (f),Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__Dehalococcoidales;f__BS750m-G39;g__;s__,93.0,1.4,No dsrAB
+3300085553_s2,BS750m-G39 (f),Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__Dehalococcoidales;f__BS750m-G39;g__;s__,90.1,5.6,No dsrAB
+3300085776_s26,DAOUTY01,Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__SZUA-161;f__SZUA-161;g__DAOUTY01;s__,76.1,1.4,No dsrAB
+3300085776_s38,DATKYK01,Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__E44-bin15;f__E44-bin15;g__DATKYK01;s__,54.9,4.2,No dsrAB
+3300085553_s3,E44-bin88,Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__Dehalococcoidales;f__BS750m-G39;g__E44-bin88;s__,95.8,0.0,No dsrAB
+Jun23_10_cm_Bin_26,E44-bin88,Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__Dehalococcoidales;f__BS750m-G39;g__E44-bin88;s__,88.7,2.8,No dsrAB
+Jun23_5_cm_Bin_32,E44-bin88,Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__Dehalococcoidales;f__BS750m-G39;g__E44-bin88;s__,93.0,0.0,No dsrAB
+3300085516_s11,JABMRW01,Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__Dehalococcoidales;f__BS750m-G39;g__JABMRW01;s__,84.5,2.8,No dsrAB
+3300087036_s3,JABMRW01,Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__Dehalococcoidales;f__BS750m-G39;g__JABMRW01;s__,80.3,4.2,No dsrAB
+3300085776_s11,JADFUZ01,Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__GIF9;f__AB-539-J10;g__JADFUZ01;s__JADFUZ01 sp034430415,85.9,0.0,No dsrAB
+Jun23_20_cm_Bin_14,JALHUB01,Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__DSTF01;f__JALHUB01;g__JALHUB01;s__,81.7,1.4,No dsrAB
+3300085558_s64,JBBIPA01,Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__GIF9;f__UBA5629;g__JBBIPA01;s__,66.2,0.0,No dsrAB
+3300085506_s72,JBFYTX01,Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__Dehalococcoidales;f__RBG-16-60-22;g__JBFYTX01;s__,67.6,8.5,No dsrAB
+Jun23_20_cm_Bin_56,JBFYTX01,Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__Dehalococcoidales;f__RBG-16-60-22;g__JBFYTX01;s__,93.0,2.8,No dsrAB
+Sep24_20cm_Bin_30,MGML01,Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__Dehalococcoidales;f__UBA2162;g__MGML01;s__,67.6,4.2,No dsrAB
+3300085507_s54,RBG-13-51-18,Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__Dehalococcoidales;f__RBG-16-60-22;g__RBG-13-51-18;s__,62.0,33.8,No dsrAB
+3300085553_s4,RBG-13-51-18,Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__Dehalococcoidales;f__RBG-16-60-22;g__RBG-13-51-18;s__,95.8,0.0,No dsrAB
+3300085506_s10,RBG-13-51-36,Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__GIF9;f__AB-539-J10;g__RBG-13-51-36;s__,83.1,2.8,No dsrAB
+3300085553_s19,RBG-13-51-36,Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__GIF9;f__AB-539-J10;g__RBG-13-51-36;s__,77.5,0.0,No dsrAB
+Jun23_20_cm_Bin_5,RBG-13-51-36,Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__GIF9;f__AB-539-J10;g__RBG-13-51-36;s__,87.3,1.4,No dsrAB
+Jun23_5_cm_Bin_22,RBG-13-51-36,Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__GIF9;f__AB-539-J10;g__RBG-13-51-36;s__,81.7,1.4,No dsrAB
+3300087242_s111,RBG-16-60-22 (f),Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__Dehalococcoidales;f__RBG-16-60-22;g__;s__,73.2,0.0,No dsrAB
+3300085776_s93,SM23-28-2 (f),Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__SM23-28-2;f__SM23-28-2;g__;s__,66.2,5.6,No dsrAB
+3300085553_s62,UBA5760,Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__Dehalococcoidales;f__UBA5760;g__UBA5760;s__UBA5760 sp011176655,60.6,0.0,No dsrAB
+Jul24_30cm_Bin_51,W425,Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__Dehalococcoidales;f__RBG-16-60-22;g__W425;s__,88.7,0.0,No dsrAB
+3300085553_s45,W498,Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__Dehalococcoidales;f__W498;g__W498;s__,81.7,0.0,No dsrAB
+3300087242_s40,W498,Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__Dehalococcoidales;f__W498;g__W498;s__,87.3,2.8,No dsrAB
+3300087242_s17,W589,Dehalococcoidia,d__Bacteria;p__Chloroflexota;c__Dehalococcoidia;o__Dehalococcoidales;f__Fen-1064;g__W589;s__,93.0,0.0,No dsrAB
+3300085505_s81,0-14-0-80-60-11,Desulfobaccia,d__Bacteria;p__Desulfobacterota;c__Desulfobaccia;o__Desulfobaccales;f__0-14-0-80-60-11;g__0-14-0-80-60-11;s__,45.1,4.2,No dsrAB
+Jun23_20_cm_Bin_12,JBGSLA01,Desulfobaccia,d__Bacteria;p__Desulfobacterota;c__Desulfobaccia;o__Desulfobaccales;f__0-14-0-80-60-11;g__JBGSLA01;s__,69.0,2.8,No dsrAB
+Sep24_10cm_Bin_33,JARFQH01,Desulfobacteria,d__Bacteria;p__Desulfobacterota;c__Desulfobacteria;o__Desulfobacterales;f__SG8-13;g__JARFQH01;s__JARFQH01 sp032127235,91.5,5.6,No dsrAB
+3300085558_s89,RPRC01,Desulfuromonadia,d__Bacteria;p__Desulfobacterota;c__Desulfuromonadia;o__Geobacterales;f__Geobacteraceae;g__RPRC01;s__,46.5,5.6,No dsrAB
+3300085582_s3,JAFGDG01,E2,d__Archaea;p__Thermoplasmatota;c__E2;o__DHVEG-1;f__DHVEG-1;g__JAFGDG01;s__,90.8,1.3,No dsrAB
+3300085512_s7,JARYMC01,E2,d__Archaea;p__Thermoplasmatota;c__E2;o__DHVEG-1;f__DHVEG-1;g__JARYMC01;s__,68.4,2.6,No dsrAB
+3300085558_s11,JARYMC01,E2,d__Archaea;p__Thermoplasmatota;c__E2;o__DHVEG-1;f__DHVEG-1;g__JARYMC01;s__,86.8,5.3,No dsrAB
+3300085555_s12,JBFYMG01,E2,d__Archaea;p__Thermoplasmatota;c__E2;o__DHVEG-1;f__DHVEG-1;g__JBFYMG01;s__,69.7,2.6,No dsrAB
+Sep24_20cm_Bin_34,SG8-52-3,E2,d__Archaea;p__Thermoplasmatota;c__E2;o__DHVEG-1;f__DHVEG-1;g__SG8-52-3;s__,97.4,2.6,No dsrAB
+3300087242_s12,SM1-50,E2,d__Archaea;p__Thermoplasmatota;c__E2;o__DHVEG-1;f__DHVEG-1;g__SM1-50;s__,86.8,1.3,No dsrAB
+Jul24_10cm_Bin_9,SM1-50,E2,d__Archaea;p__Thermoplasmatota;c__E2;o__DHVEG-1;f__DHVEG-1;g__SM1-50;s__,89.5,2.6,No dsrAB
+Jul24_20cm_Bin_17,SM1-50,E2,d__Archaea;p__Thermoplasmatota;c__E2;o__DHVEG-1;f__DHVEG-1;g__SM1-50;s__,90.8,1.3,No dsrAB
+Sep22_10cm_Bin_4,SM1-50,E2,d__Archaea;p__Thermoplasmatota;c__E2;o__DHVEG-1;f__DHVEG-1;g__SM1-50;s__,86.8,2.6,No dsrAB
+3300085507_s15,Aegiribacteria,Fermentibacteria,d__Bacteria;p__Fermentibacterota;c__Fermentibacteria;o__Fermentibacterales;f__Fermentibacteraceae;g__Aegiribacteria;s__,90.1,2.8,No dsrAB
+Jul25_TRAP_BET_A6_Bin_7_fix,Citrobacter,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Enterobacteriaceae;g__Citrobacter;s__Citrobacter braakii,56.3,14.1,No dsrAB
+Sep22_20cm_Bin_35_1,DAHVFK01,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__SG8-39;g__DAHVFK01;s__,93.0,5.6,No dsrAB
+Sep22_20cm_Bin_33,DATJGR01,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Azotimanducaceae;g__DATJGR01;s__,74.6,1.4,No dsrAB
+3300085508_s85,Halothiobacillus,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Halothiobacillales;f__Halothiobacillaceae;g__Halothiobacillus;s__,59.2,2.8,No dsrAB
+3300085508_s125,JAGXGJ01,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Methylococcales;f__Methylomonadaceae;g__JAGXGJ01;s__,53.5,7.0,No dsrAB
+Sep22_10cm_Bin_12,JAGXGJ01,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Methylococcales;f__Methylomonadaceae;g__JAGXGJ01;s__,70.4,5.6,No dsrAB
+3300085508_s38,JARRQJ01,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__CALZJG01;f__CALZJG01;g__JARRQJ01;s__,60.6,1.4,No dsrAB
+Jun23_20_cm_Bin_13,JARRQJ01,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__CALZJG01;f__CALZJG01;g__JARRQJ01;s__,91.5,2.8,No dsrAB
+Sep22_5cm_Bin_10,JARRQJ01,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__CALZJG01;f__CALZJG01;g__JARRQJ01;s__,90.1,5.6,No dsrAB
+3300085508_s137,Methylomonas,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Methylococcales;f__Methylomonadaceae;g__Methylomonas;s__,0.0,0.0,No dsrAB
+3300085508_s2,Methylomonas,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Methylococcales;f__Methylomonadaceae;g__Methylomonas;s__,66.2,12.7,No dsrAB
+3300085508_s88,Methylotenera,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Methylophilaceae;g__Methylotenera;s__,74.6,5.6,No dsrAB
+Jul25_TRAP_BET_A3_Bin_3_fix,Morganella,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Enterobacterales;f__Enterobacteriaceae;g__Morganella;s__Morganella morganii,0.0,0.0,No dsrAB
+3300085502_s12,REEB76,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__REEB76;f__REEB76;g__REEB76;s__,76.1,1.4,No dsrAB
+3300085570_s14,RPQJ01,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Steroidobacterales;f__Steroidobacteraceae;g__RPQJ01;s__,90.1,5.6,No dsrAB
+3300085566_s106,Thiobacillus,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Thiobacillaceae;g__Thiobacillus;s__,39.4,8.5,No dsrAB
+3300087244_s88,Thiomonas,Gammaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Burkholderiales;f__Burkholderiaceae;g__Thiomonas;s__,54.9,1.4,No dsrAB
+Gemmatimonadota_001_1,Fen-1245,Gemmatimonadetes,d__Bacteria;p__Gemmatimonadota;c__Gemmatimonadetes;o__Gemmatimonadales;f__JACORV01;g__Fen-1245;s__,73.2,2.8,No dsrAB
+3300085558_s62,SPDF01,Gemmatimonadetes,d__Bacteria;p__Gemmatimonadota;c__Gemmatimonadetes;o__Gemmatimonadales;f__GWC2-71-9;g__SPDF01;s__,81.7,0.0,No dsrAB
+Jul24_20cm_Bin_22,Solincola,Geothermincolia,d__Bacteria;p__Actinomycetota;c__Geothermincolia;o__Geothermincolales;f__RBG-13-55-18;g__Solincola;s__,95.8,0.0,No dsrAB
+Hydromicrobium_001,Humimicrobiaceae (f),Humimicrobiia,d__Bacteria;p__Actinomycetota;c__Humimicrobiia;o__Humimicrobiales;f__Humimicrobiaceae;g__;s__,90.1,4.2,No dsrAB
+3300085507_s9,Hydromicrobium,Humimicrobiia,d__Bacteria;p__Actinomycetota;c__Humimicrobiia;o__Humimicrobiales;f__Humimicrobiaceae;g__Hydromicrobium;s__,88.7,0.0,No dsrAB
+3300085553_s5,Hydromicrobium,Humimicrobiia,d__Bacteria;p__Actinomycetota;c__Humimicrobiia;o__Humimicrobiales;f__Humimicrobiaceae;g__Hydromicrobium;s__,83.1,5.6,No dsrAB
+Jul24_20cm_Bin_32,JAQVEM01,Humimicrobiia,d__Bacteria;p__Actinomycetota;c__Humimicrobiia;o__Humimicrobiales;f__Humimicrobiaceae;g__JAQVEM01;s__,93.0,0.0,No dsrAB
+Bacteroidota_010,FEN-1297,Ignavibacteria,d__Bacteria;p__Bacteroidota_A;c__Ignavibacteria;o__Ignavibacteriales;f__Ignavibacteriaceae;g__FEN-1297;s__,93.0,0.0,No dsrAB
+Sep24_5cm_Bin_11_1,FEN-1297,Ignavibacteria,d__Bacteria;p__Bacteroidota_A;c__Ignavibacteria;o__Ignavibacteriales;f__Ignavibacteriaceae;g__FEN-1297;s__,70.4,4.2,No dsrAB
+Sep24_10cm_Bin_37,IGN3,Ignavibacteria,d__Bacteria;p__Bacteroidota_A;c__Ignavibacteria;o__Ignavibacteriales;f__Ignavibacteriaceae;g__IGN3;s__,93.0,7.0,No dsrAB
+3300085570_s61,Ignavibacteriaceae (f),Ignavibacteria,d__Bacteria;p__Bacteroidota_A;c__Ignavibacteria;o__Ignavibacteriales;f__Ignavibacteriaceae;g__;s__,56.3,12.7,No dsrAB
+Bacteroidota_009_1,Ignavibacteriaceae (f),Ignavibacteria,d__Bacteria;p__Bacteroidota_A;c__Ignavibacteria;o__Ignavibacteriales;f__Ignavibacteriaceae;g__;s__,49.3,0.0,No dsrAB
+3300085504_s51,OLB5 (f),Ignavibacteria,d__Bacteria;p__Bacteroidota_A;c__Ignavibacteria;o__SJA-28;f__OLB5;g__;s__,84.5,4.2,No dsrAB
+Sep24_20cm_Bin_23,JABMQX01 (f),JABMQX01,d__Bacteria;p__JABMQX01;c__JABMQX01;o__JABMQX01;f__JABMQX01;g__;s__,94.4,2.8,No dsrAB
+Jun23_10_cm_Bin_28,34-128,JS1,d__Bacteria;p__Atribacterota;c__JS1;o__SB-45;f__34-128;g__34-128;s__,73.2,2.8,No dsrAB
+Jun23_20_cm_Bin_55,34-128,JS1,d__Bacteria;p__Atribacterota;c__JS1;o__SB-45;f__34-128;g__34-128;s__,76.1,0.0,No dsrAB
+3300085553_s8,JAUWXU01 (f),Koll11,d__Bacteria;p__Omnitrophota;c__Koll11;o__JAUWXU01;f__JAUWXU01;g__;s__,95.8,4.2,No dsrAB
+Sep22_30cm_Bin_75,Velamenicoccaceae (f),Koll11,d__Bacteria;p__Omnitrophota;c__Koll11;o__Velamenicoccales;f__Velamenicoccaceae;g__;s__,85.9,4.2,No dsrAB
+3300087242_s56,DATKWS01,Krumholzibacteriia,d__Bacteria;p__Krumholzibacteriota;c__Krumholzibacteriia;o__Krumholzibacteriales;f__Krumholzibacteriaceae;g__DATKWS01;s__,67.6,1.4,No dsrAB
+Jul24_10cm_Bin_20,SSS58A,Krumholzibacteriia,d__Bacteria;p__Krumholzibacteriota;c__Krumholzibacteriia;o__Krumholzibacteriales;f__Krumholzibacteriaceae;g__SSS58A;s__,94.4,1.4,No dsrAB
+Sep22_10cm_Bin_17,CSP1-4 (f),Limnocylindria,d__Bacteria;p__Chloroflexota;c__Limnocylindria;o__Limnocylindrales;f__CSP1-4;g__;s__,56.3,2.8,No dsrAB
+Jul24_10cm_Bin_7,CTSoil-043,Limnocylindria,d__Bacteria;p__Chloroflexota;c__Limnocylindria;o__Limnocylindrales;f__CSP1-4;g__CTSoil-043;s__,90.1,1.4,No dsrAB
+Chloroflexota_001_1,Fen-1039,Limnocylindria,d__Bacteria;p__Chloroflexota;c__Limnocylindria;o__Limnocylindrales;f__CSP1-4;g__Fen-1039;s__,66.2,7.0,No dsrAB
+Jun23_10_cm_Bin_73,Fen-1039,Limnocylindria,d__Bacteria;p__Chloroflexota;c__Limnocylindria;o__Limnocylindrales;f__CSP1-4;g__Fen-1039;s__,74.6,7.0,No dsrAB
+Jun23_20_cm_Bin_34,JALYGJ01,Limnocylindria,d__Bacteria;p__Chloroflexota;c__Limnocylindria;o__Limnocylindrales;f__CSP1-4;g__JALYGJ01;s__,93.0,1.4,No dsrAB
+Jun23_20_cm_Bin_66,LW40-45,Lokiarchaeia,d__Archaea;p__Asgardarchaeota;c__Lokiarchaeia;o__Sigynarchaeales;f__SOKP01;g__LW40-45;s__,88.2,0.0,No dsrAB
+3300085559_s15,SOKP01,Lokiarchaeia,d__Archaea;p__Asgardarchaeota;c__Lokiarchaeia;o__Sigynarchaeales;f__SOKP01;g__SOKP01;s__,78.9,1.3,No dsrAB
+Jun23_10_cm_Bin_57,SOKP01,Lokiarchaeia,d__Archaea;p__Asgardarchaeota;c__Lokiarchaeia;o__Sigynarchaeales;f__SOKP01;g__SOKP01;s__,75.0,5.3,No dsrAB
+Sep24_20cm_Bin_33,SOKP01,Lokiarchaeia,d__Archaea;p__Asgardarchaeota;c__Lokiarchaeia;o__Sigynarchaeales;f__SOKP01;g__SOKP01;s__,89.5,2.6,No dsrAB
+Jun23_30cm_Bin_12,CAIVRH01,MSB-5A5,d__Bacteria;p__Zixibacteria;c__MSB-5A5;o__MSB-5A5;f__SM1-73;g__CAIVRH01;s__,93.0,2.8,No dsrAB
+Sep24_20cm_Bin_36,CAIVRH01,MSB-5A5,d__Bacteria;p__Zixibacteria;c__MSB-5A5;o__MSB-5A5;f__SM1-73;g__CAIVRH01;s__,80.3,2.8,No dsrAB
+3300087244_s120,JAABVY01 (f),MSB-5A5,d__Bacteria;p__Zixibacteria;c__MSB-5A5;o__JAABVY01;f__JAABVY01;g__;s__,53.5,0.0,No dsrAB
+3300085569_s20,SM1-73 (f),MSB-5A5,d__Bacteria;p__Zixibacteria;c__MSB-5A5;o__MSB-5A5;f__SM1-73;g__;s__,93.0,4.2,No dsrAB
+Jul25_TRAP_TMA_B5_Bin_5_fix,Methanobacterium,Methanobacteria,d__Archaea;p__Methanobacteriota;c__Methanobacteria;o__Methanobacteriales;f__Methanobacteriaceae;g__Methanobacterium;s__,96.1,0.0,No dsrAB
+Sep24_20cm_Bin_28,Methanobacterium_A,Methanobacteria,d__Archaea;p__Methanobacteriota;c__Methanobacteria;o__Methanobacteriales;f__Methanobacteriaceae;g__Methanobacterium_A;s__,63.2,0.0,No dsrAB
+3300085512_s91,Methanobacterium_B,Methanobacteria,d__Archaea;p__Methanobacteriota;c__Methanobacteria;o__Methanobacteriales;f__Methanobacteriaceae;g__Methanobacterium_B;s__,86.8,0.0,No dsrAB
+Jul25_TRAP_BET_A6_Bin_6_fix,Methanocorpusculum,Methanomicrobia,d__Archaea;p__Halobacteriota;c__Methanomicrobia;o__Methanomicrobiales;f__Methanocorpusculaceae;g__Methanocorpusculum;s__,78.9,5.3,No dsrAB
+3300085505_s22,Methanolinea_B,Methanomicrobia,d__Archaea;p__Halobacteriota;c__Methanomicrobia;o__Methanomicrobiales;f__Methanospirillaceae;g__Methanolinea_B;s__,84.2,0.0,No dsrAB
+3300085504_s1,Methanomicrobiaceae (f),Methanomicrobia,d__Archaea;p__Halobacteriota;c__Methanomicrobia;o__Methanomicrobiales;f__Methanomicrobiaceae;g__;s__,96.1,0.0,No dsrAB
+Jul25_TRAP_TMA_B5_Bin_1_fix,Methanomicrobium,Methanomicrobia,d__Archaea;p__Halobacteriota;c__Methanomicrobia;o__Methanomicrobiales;f__Methanomicrobiaceae;g__Methanomicrobium;s__,89.5,6.6,No dsrAB
+3300085504_s115,Methanoregula,Methanomicrobia,d__Archaea;p__Halobacteriota;c__Methanomicrobia;o__Methanomicrobiales;f__Methanospirillaceae;g__Methanoregula;s__,42.1,11.8,No dsrAB
+3300085512_s106,Methanoregula,Methanomicrobia,d__Archaea;p__Halobacteriota;c__Methanomicrobia;o__Methanomicrobiales;f__Methanospirillaceae;g__Methanoregula;s__,52.6,6.6,No dsrAB
+Jul24_10cm_Bin_13,Methanoregula,Methanomicrobia,d__Archaea;p__Halobacteriota;c__Methanomicrobia;o__Methanomicrobiales;f__Methanospirillaceae;g__Methanoregula;s__,97.4,6.6,No dsrAB
+Sep24_10cm_Bin_7,Methanoregula,Methanomicrobia,d__Archaea;p__Halobacteriota;c__Methanomicrobia;o__Methanomicrobiales;f__Methanospirillaceae;g__Methanoregula;s__,92.1,6.6,No dsrAB
+Jul25_TRAP_BET_A6_Bin_5_fix,Methanospirillum,Methanomicrobia,d__Archaea;p__Halobacteriota;c__Methanomicrobia;o__Methanomicrobiales;f__Methanospirillaceae;g__Methanospirillum;s__,75.0,11.8,No dsrAB
+3300085504_s36,UBA467,Methanomicrobia,d__Archaea;p__Halobacteriota;c__Methanomicrobia;o__Methanomicrobiales;f__Methanospirillaceae;g__UBA467;s__,63.2,1.3,No dsrAB
+3300085559_s63,UBA467,Methanomicrobia,d__Archaea;p__Halobacteriota;c__Methanomicrobia;o__Methanomicrobiales;f__Methanospirillaceae;g__UBA467;s__,94.7,21.1,No dsrAB
+3300085553_s43,UBA9949,Methanomicrobia,d__Archaea;p__Halobacteriota;c__Methanomicrobia;o__Methanomicrobiales;f__Methanospirillaceae;g__UBA9949;s__,89.5,13.2,No dsrAB
+3300085504_s99,Methanocrinis,Methanosarcinia,d__Archaea;p__Halobacteriota;c__Methanosarcinia;o__Methanotrichales;f__Methanotrichaceae;g__Methanocrinis;s__,80.3,5.3,No dsrAB
+3300085507_s100,Methanosarcina,Methanosarcinia,d__Archaea;p__Halobacteriota;c__Methanosarcinia;o__Methanosarcinales;f__Methanosarcinaceae;g__Methanosarcina;s__,75.0,3.9,No dsrAB
+Jul24_5cm_Bin_2,Methanosarcina,Methanosarcinia,d__Archaea;p__Halobacteriota;c__Methanosarcinia;o__Methanosarcinales;f__Methanosarcinaceae;g__Methanosarcina;s__,69.7,6.6,No dsrAB
+3300085512_s19,Methanothrix,Methanosarcinia,d__Archaea;p__Halobacteriota;c__Methanosarcinia;o__Methanotrichales;f__Methanotrichaceae;g__Methanothrix;s__,85.5,0.0,No dsrAB
+3300085558_s93,Methanothrix,Methanosarcinia,d__Archaea;p__Halobacteriota;c__Methanosarcinia;o__Methanotrichales;f__Methanotrichaceae;g__Methanothrix;s__,73.7,0.0,No dsrAB
+Jul24_10cm_Bin_4,Methanothrix,Methanosarcinia,d__Archaea;p__Halobacteriota;c__Methanosarcinia;o__Methanotrichales;f__Methanotrichaceae;g__Methanothrix;s__,68.4,1.3,No dsrAB
+Sep24_20cm_Bin_41,Bilamarchaeaceae (f),Micrarchaeia,d__Archaea;p__Micrarchaeota;c__Micrarchaeia;o__Anstonellales;f__Bilamarchaeaceae;g__;s__,89.5,0.0,No dsrAB
+3300085582_s56,Bilamarchaeum,Micrarchaeia,d__Archaea;p__Micrarchaeota;c__Micrarchaeia;o__Anstonellales;f__Bilamarchaeaceae;g__Bilamarchaeum;s__,65.8,2.6,No dsrAB
+3300085566_s30,JBBTWD01,Microgenomatia,d__Bacteria;p__Patescibacteriota;c__Microgenomatia;o__GWA2-44-7;f__UBA8517;g__JBBTWD01;s__,63.4,0.0,No dsrAB
+3300087244_s0,UBA5297 (f),Myxococcia,d__Bacteria;p__Myxococcota;c__Myxococcia;o__Myxococcales;f__UBA5297;g__;s__,98.6,5.6,No dsrAB
+Jun23_30cm_Bin_18,JAAOYK01,Nanobdellia,d__Archaea;p__Nanobdellota;c__Nanobdellia;o__Pacearchaeales;f__GW2011-AR1;g__JAAOYK01;s__,63.2,2.6,No dsrAB
+Sep24_20cm_Bin_25,JAFGCE01,Nanobdellia,d__Archaea;p__Nanobdellota;c__Nanobdellia;o__Woesearchaeales;f__JAGWAF01;g__JAFGCE01;s__,77.6,2.6,No dsrAB
+3300085507_s114,MWBV01,Nanobdellia,d__Archaea;p__Nanobdellota;c__Nanobdellia;o__Pacearchaeales;f__GW2011-AR1;g__MWBV01;s__,42.1,0.0,No dsrAB
+3300087037_s33,PXDW01,Nanobdellia,d__Archaea;p__Nanobdellota;c__Nanobdellia;o__Woesearchaeales;f__PXDW01;g__PXDW01;s__,52.6,3.9,No dsrAB
+3300085505_s17,SM23-78,Nanobdellia,d__Archaea;p__Nanobdellota;c__Nanobdellia;o__Woesearchaeales;f__SM23-78;g__SM23-78;s__,50.0,1.3,No dsrAB
+Jun23_20_cm_Bin_15,UBA12075 (f),Patescibacteriia,d__Bacteria;p__Patescibacteriota;c__Patescibacteriia;o__Patescibacteriales;f__UBA12075;g__;s__,80.3,2.8,No dsrAB
+3300085553_s44,Anaerobacaceae (f),Phycisphaerae,d__Bacteria;p__Planctomycetota;c__Phycisphaerae;o__Sedimentisphaerales;f__Anaerobacaceae;g__;s__,64.8,2.8,No dsrAB
+Jun23_20_cm_Bin_36,Anaerobacaceae (f),Phycisphaerae,d__Bacteria;p__Planctomycetota;c__Phycisphaerae;o__Sedimentisphaerales;f__Anaerobacaceae;g__;s__,78.9,1.4,No dsrAB
+3300085553_s14,CAIYOL01,Phycisphaerae,d__Bacteria;p__Planctomycetota;c__Phycisphaerae;o__Sedimentisphaerales;f__Anaerobacaceae;g__CAIYOL01;s__,77.5,4.2,No dsrAB
+Jun23_30cm_Bin_11,CAIYOL01,Phycisphaerae,d__Bacteria;p__Planctomycetota;c__Phycisphaerae;o__Sedimentisphaerales;f__Anaerobacaceae;g__CAIYOL01;s__,83.1,5.6,No dsrAB
+Jun23_20_cm_Bin_62,CS2-K091,Phycisphaerae,d__Bacteria;p__Planctomycetota;c__Phycisphaerae;o__Sedimentisphaerales;f__Anaerobacaceae;g__CS2-K091;s__,88.7,0.0,No dsrAB
+Sep24_20cm_Bin_32,G020352215,Phycisphaerae,d__Bacteria;p__Planctomycetota;c__Phycisphaerae;o__Sedimentisphaerales;f__Anaerobacaceae;g__G020352215;s__,63.4,1.4,No dsrAB
+Jun23_10_cm_Bin_70,GWC2-45-44,Phycisphaerae,d__Bacteria;p__Planctomycetota;c__Phycisphaerae;o__Sedimentisphaerales;f__UBA12454;g__GWC2-45-44;s__,71.8,0.0,No dsrAB
+Jun23_30cm_Bin_31,JAFGPJ01,Phycisphaerae,d__Bacteria;p__Planctomycetota;c__Phycisphaerae;o__Sedimentisphaerales;f__Anaerobacaceae;g__JAFGPJ01;s__,77.5,1.4,No dsrAB
+3300085504_s30,JAFGPS01,Phycisphaerae,d__Bacteria;p__Planctomycetota;c__Phycisphaerae;o__Sedimentisphaerales;f__Anaerobacaceae;g__JAFGPS01;s__,87.3,9.9,No dsrAB
+3300085506_s43,JAFGPS01,Phycisphaerae,d__Bacteria;p__Planctomycetota;c__Phycisphaerae;o__Sedimentisphaerales;f__Anaerobacaceae;g__JAFGPS01;s__,71.8,1.4,No dsrAB
+Jun23_10_cm_Bin_34,JAFGPS01,Phycisphaerae,d__Bacteria;p__Planctomycetota;c__Phycisphaerae;o__Sedimentisphaerales;f__Anaerobacaceae;g__JAFGPS01;s__,81.7,7.0,No dsrAB
+Jun23_10_cm_Bin_43,RBG-13-46-10,Phycisphaerae,d__Bacteria;p__Planctomycetota;c__Phycisphaerae;o__Sedimentisphaerales;f__Anaerobacaceae;g__RBG-13-46-10;s__,77.5,0.0,No dsrAB
+3300085507_s75,Sedimentisphaerales (o),Phycisphaerae,d__Bacteria;p__Planctomycetota;c__Phycisphaerae;o__Sedimentisphaerales;f__;g__;s__,59.2,1.4,No dsrAB
+3300085504_s82,JAFGTN01,Planctomycetia,d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Pirellulales;f__Thermoguttaceae;g__JAFGTN01;s__,67.6,0.0,No dsrAB
+3300085504_s21,Lacipirellulaceae (f),Planctomycetia,d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Pirellulales;f__Lacipirellulaceae;g__;s__,88.7,0.0,No dsrAB
+3300085512_s57,Fen-1118,Polyangia,d__Bacteria;p__Myxococcota;c__Polyangia;o__Fen-1088;f__Fen-1088;g__Fen-1118;s__,91.5,4.2,No dsrAB
+Jun23_20_cm_Bin_7,DYHQ01 (f),RPQS01,d__Bacteria;p__Electryoneota;c__RPQS01;o__RPQS01;f__DYHQ01;g__;s__,76.1,0.0,No dsrAB
+Jun23_20_cm_Bin_22,JAFGQJ01,Spirochaetia,d__Bacteria;p__Spirochaetota;c__Spirochaetia;o__SZUA-6;f__DRHE01;g__JAFGQJ01;s__,76.1,5.6,No dsrAB
+Jul25_TRAP_TMA_B5_Bin_2_fix,Sphaerochaeta,Spirochaetia,d__Bacteria;p__Spirochaetota;c__Spirochaetia;o__Sphaerochaetales;f__Sphaerochaetaceae;g__Sphaerochaeta;s__Sphaerochaeta sp963676625,35.2,0.0,No dsrAB
+3300085512_s2,Treponema_D,Spirochaetia,d__Bacteria;p__Spirochaetota;c__Spirochaetia;o__Treponematales;f__Treponemataceae;g__Treponema_D;s__Treponema_D sp041669845,63.4,4.2,No dsrAB
+Jul25_TRAP_BET_A3_Bin_5_fix,UBA6084,Spirochaetia,d__Bacteria;p__Spirochaetota;c__Spirochaetia;o__Sphaerochaetales;f__Sphaerochaetaceae;g__UBA6084;s__,64.8,4.2,No dsrAB
+3300087242_s83,JACGMN01,Syntropharchaeia,d__Archaea;p__Halobacteriota;c__Syntropharchaeia;o__Alkanophagales;f__Methanospirareceae;g__JACGMN01;s__,68.4,5.3,No dsrAB
+3300085505_s27,QENH01,Syntropharchaeia,d__Archaea;p__Halobacteriota;c__Syntropharchaeia;o__Alkanophagales;f__Methanospirareceae;g__QENH01;s__,81.6,1.3,No dsrAB
+3300085553_s12,QENH01,Syntropharchaeia,d__Archaea;p__Halobacteriota;c__Syntropharchaeia;o__Alkanophagales;f__Methanospirareceae;g__QENH01;s__,94.7,1.3,No dsrAB
+3300085558_s53,MVRV01,Syntrophia,d__Bacteria;p__Desulfobacterota;c__Syntrophia;o__Syntrophales;f__Smithellaceae;g__MVRV01;s__,74.6,35.2,No dsrAB
+3300087244_s53,Smithella,Syntrophia,d__Bacteria;p__Desulfobacterota;c__Syntrophia;o__Syntrophales;f__Smithellaceae;g__Smithella;s__,83.1,4.2,No dsrAB
+3300085504_s49,UBA4810,Syntrophia,d__Bacteria;p__Desulfobacterota;c__Syntrophia;o__Syntrophales;f__Smithellaceae;g__UBA4810;s__,81.7,11.3,No dsrAB
+3300085554_s17,UBA4810,Syntrophia,d__Bacteria;p__Desulfobacterota;c__Syntrophia;o__Syntrophales;f__Smithellaceae;g__UBA4810;s__,71.8,5.6,No dsrAB
+3300085504_s131,Delta-02,Syntrophorhabdia,d__Bacteria;p__Desulfobacterota_G;c__Syntrophorhabdia;o__Syntrophorhabdales;f__Syntrophorhabdaceae;g__Delta-02;s__,67.6,1.4,No dsrAB
+Jun23_20_cm_Bin_23,Palsa-295,Terriglobia,d__Bacteria;p__Acidobacteriota;c__Terriglobia;o__Acidiferrales;f__UBA7541;g__Palsa-295;s__,64.8,0.0,No dsrAB
+Pseudomonadota_001_2,CAIQPS01,Thermoleophilia,d__Bacteria;p__Actinomycetota;c__Thermoleophilia;o__RBG-16-64-13;f__RBG-16-64-13;g__CAIQPS01;s__,80.3,5.6,No dsrAB
+Sep22_20cm_Bin_15,CAIXSE01,Thermoleophilia,d__Bacteria;p__Actinomycetota;c__Thermoleophilia;o__UBA2241;f__UBA2241;g__CAIXSE01;s__,78.9,1.4,No dsrAB
+Actinomycetota_005_1,PALSA-600,Thermoleophilia,d__Bacteria;p__Actinomycetota;c__Thermoleophilia;o__Gaiellales;f__Gaiellaceae;g__PALSA-600;s__,94.4,0.0,No dsrAB
+3300085502_s9,Palsa-739,Thermoleophilia,d__Bacteria;p__Actinomycetota;c__Thermoleophilia;o__Gaiellales;f__Gaiellaceae;g__Palsa-739;s__,71.8,4.2,No dsrAB
+3300085558_s44,RBG-16-64-13,Thermoleophilia,d__Bacteria;p__Actinomycetota;c__Thermoleophilia;o__RBG-16-64-13;f__RBG-16-64-13;g__RBG-16-64-13;s__,83.1,8.5,No dsrAB
+3300085554_s1,VAYN01,Thermoleophilia,d__Bacteria;p__Actinomycetota;c__Thermoleophilia;o__Solirubrobacterales;f__70-9;g__VAYN01;s__,97.2,1.4,No dsrAB
+3300085555_s0,VAYN01,Thermoleophilia,d__Bacteria;p__Actinomycetota;c__Thermoleophilia;o__Solirubrobacterales;f__70-9;g__VAYN01;s__,98.6,2.8,No dsrAB
+Sep22_20cm_Bin_36,VAYN01,Thermoleophilia,d__Bacteria;p__Actinomycetota;c__Thermoleophilia;o__Solirubrobacterales;f__70-9;g__VAYN01;s__,57.7,2.8,No dsrAB
+3300087244_s81,Mesoaciditogaceae (f),Thermotogae,d__Bacteria;p__Thermotogota;c__Thermotogae;o__Mesoaciditogales;f__Mesoaciditogaceae;g__;s__,69.0,1.4,No dsrAB
+3300085567_s26,MP8T-1,Thorarchaeia,d__Archaea;p__Asgardarchaeota;c__Thorarchaeia;o__Thorarchaeales;f__Thorarchaeaceae;g__MP8T-1;s__,59.2,1.3,No dsrAB
+Jun23_10_cm_Bin_11,MP8T-1,Thorarchaeia,d__Archaea;p__Asgardarchaeota;c__Thorarchaeia;o__Thorarchaeales;f__Thorarchaeaceae;g__MP8T-1;s__,90.8,2.6,No dsrAB
+Sep22_20cm_Bin_70,MP8T-1,Thorarchaeia,d__Archaea;p__Asgardarchaeota;c__Thorarchaeia;o__Thorarchaeales;f__Thorarchaeaceae;g__MP8T-1;s__,92.1,3.9,No dsrAB
+Sep24_20cm_Bin_81,MP8T-1,Thorarchaeia,d__Archaea;p__Asgardarchaeota;c__Thorarchaeia;o__Thorarchaeales;f__Thorarchaeaceae;g__MP8T-1;s__,96.1,2.6,No dsrAB
+3300085508_s95,Thorarchaeaceae (f),Thorarchaeia,d__Archaea;p__Asgardarchaeota;c__Thorarchaeia;o__Thorarchaeales;f__Thorarchaeaceae;g__;s__,86.8,5.3,No dsrAB
+3300085512_s80,JAPLCX01,Tritonobacteria,d__Bacteria;p__UBA1439;c__Tritonobacteria;o__UBA1439;f__UBA1439;g__JAPLCX01;s__,60.6,0.0,No dsrAB
+3300085504_s61,UBA1439,Tritonobacteria,d__Bacteria;p__UBA1439;c__Tritonobacteria;o__UBA1439;f__UBA1439;g__UBA1439;s__,73.2,1.4,No dsrAB
+3300085504_s60,Fen-1298,UBA10030,d__Bacteria;p__Bacteroidota_A;c__UBA10030;o__UBA10030;f__UBA10030;g__Fen-1298;s__,59.2,1.4,No dsrAB
+3300087242_s7,JAHEZR01 (f),UBA10030,d__Bacteria;p__Bacteroidota_A;c__UBA10030;o__UBA10030;f__JAHEZR01;g__;s__,90.1,0.0,No dsrAB
+3300087242_s55,UBA10030 (f),UBA10030,d__Bacteria;p__Bacteroidota_A;c__UBA10030;o__UBA10030;f__UBA10030;g__;s__,59.2,1.4,No dsrAB
+Jun23_30cm_Bin_49,UBA10030 (f),UBA10030,d__Bacteria;p__Bacteroidota_A;c__UBA10030;o__UBA10030;f__UBA10030;g__;s__,88.7,2.8,No dsrAB
+Sep24_20cm_Bin_7,UBA2242 (f),UBA2242,d__Bacteria;p__Marinisomatota;c__UBA2242;o__UBA2242;f__UBA2242;g__;s__,91.5,0.0,No dsrAB
+3300085553_s38,JAFGHJ01,UBA3072,d__Bacteria;p__WOR-3;c__UBA3072;o__UBA3072;f__UBA3072;g__JAFGHJ01;s__,64.8,1.4,No dsrAB
+3300087242_s147,JAFGHJ01,UBA3072,d__Bacteria;p__WOR-3;c__UBA3072;o__UBA3072;f__UBA3072;g__JAFGHJ01;s__,60.6,2.8,No dsrAB
+3300085507_s85,UBA5550 (f),UBA4802,d__Bacteria;p__Spirochaetota;c__UBA4802;o__UBA4802;f__UBA5550;g__;s__,74.6,5.6,No dsrAB
+3300085507_s0,DATCLA01,UBA4882,d__Bacteria;p__Bacillota;c__UBA4882;o__UBA8346;f__UBA8346;g__DATCLA01;s__,98.6,5.6,No dsrAB
+3300085559_s22,DATCLA01,UBA4882,d__Bacteria;p__Bacillota;c__UBA4882;o__UBA8346;f__UBA8346;g__DATCLA01;s__,95.8,7.0,No dsrAB
+3300085558_s112,UBA6911,UBA6911,d__Bacteria;p__Acidobacteriota;c__UBA6911;o__UBA6911;f__UBA6911;g__UBA6911;s__,60.6,2.8,No dsrAB
+3300085553_s41,UBA7526 (f),UBA7526,d__Bacteria;p__UBP18;c__UBA7526;o__UBA7526;f__UBA7526;g__;s__,71.8,0.0,No dsrAB
+Sep22_20cm_Bin_28,PR03 (f),UBA9160,d__Bacteria;p__Myxococcota_A;c__UBA9160;o__UBA9160;f__PR03;g__;s__,88.7,1.4,No dsrAB
+3300085570_s10,JAFGHC01,WOR-1,d__Bacteria;p__Margulisbacteria;c__WOR-1;o__O2-12-FULL-45-9;f__XYB2-FULL-48-7;g__JAFGHC01;s__,95.8,1.4,No dsrAB
+3300085508_s23,JAHIZU01,WOR-1,d__Bacteria;p__Margulisbacteria;c__WOR-1;o__O2-12-FULL-45-9;f__O2-12-FULL-45-9;g__JAHIZU01;s__,73.2,4.2,No dsrAB
+3300085506_s39,JAFGPO01,WOR-3,d__Bacteria;p__WOR-3;c__WOR-3;o__SM23-42;f__SM23-42;g__JAFGPO01;s__,64.8,1.4,No dsrAB
+3300085502_s4,DATLWN01,Zetaproteobacteria,d__Bacteria;p__Pseudomonadota;c__Zetaproteobacteria;o__Mariprofundales;f__Mariprofundaceae;g__DATLWN01;s__,90.1,2.8,No dsrAB
+3300085504_s72,JAFGAS01,Zymogenia,d__Bacteria;p__Desulfobacterota;c__Zymogenia;o__Zymogenales;f__JAFGAS01;g__JAFGAS01;s__,39.4,1.4,No dsrAB
