@@ -1,0 +1,389 @@
+MAG,phylum,family,genus,guild,SusC-SusD_pairs,T9SS_CTD_proteins,Cellulose / xyloglucan,Xylan,Mannan,Pectin (galacturonan),Arabinan / galactan,Sucrose / fructan / RFO,Starch / glycogen,"Rhamnose polymers (RG-I, EPS)",Protein / peptides,Chitin,Peptidoglycan,"β-1,3/1,6-glucan",α-Mannan / N-glycan,"Fucose polymers (fucoidan, EPS)","Algal (alginate, agar, ulvan)",Uronic-acid EPS / GAG,n_substrate_specific: Cellulose / xyloglucan,n_substrate_specific: Xylan,n_substrate_specific: Mannan,n_substrate_specific: Pectin (galacturonan),n_substrate_specific: Arabinan / galactan,n_substrate_specific: Sucrose / fructan / RFO,n_substrate_specific: Starch / glycogen,"n_substrate_specific: Rhamnose polymers (RG-I, EPS)",n_substrate_specific: Protein / peptides,n_substrate_specific: Chitin,n_substrate_specific: Peptidoglycan,"n_substrate_specific: β-1,3/1,6-glucan",n_substrate_specific: α-Mannan / N-glycan,"n_substrate_specific: Fucose polymers (fucoidan, EPS)","n_substrate_specific: Algal (alginate, agar, ulvan)",n_substrate_specific: Uronic-acid EPS / GAG
+3300085502_s11,Pseudomonadota,SG8-39,2-12-FULL-64-23,Other / unassigned heterotroph,0,0,No,No,No,Low,No,No,No,No,Medium,No,No,No,No,Low,No,No,0,0,0,1,0,0,0,0,1,0,0,0,0,1,0,0
+3300085502_s12,Pseudomonadota,REEB76,REEB76,Other / unassigned heterotroph,0,0,Low,No,No,No,No,No,No,No,Medium,No,No,No,Medium,No,No,No,1,0,0,0,0,0,0,0,5,0,0,0,2,0,0,0
+3300085502_s4,Pseudomonadota,Mariprofundaceae,DATLWN01,Fe(II) oxidizer,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3300085502_s8,Acidobacteriota,SbA1,PALSA-270,Other / unassigned heterotroph,0,0,Low,Medium,No,Medium,Low,No,No,No,Medium,Low,No,Low,Low,Medium,No,Medium,1,7,0,1,5,0,0,0,1,1,0,1,1,5,0,2
+3300085502_s9,Actinomycetota,Gaiellaceae,Palsa-739,Other / unassigned heterotroph,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,7,0,0,0,0,0,0,0
+3300085503_s12,Actinomycetota,Mycobacteriaceae,Mycobacterium,Other / unassigned heterotroph,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,Low,No,No,No,0,0,0,0,0,0,0,0,11,0,0,0,1,0,0,0
+3300085504_s0,Acidobacteriota,UBA2199,UBA2199,Fermenter – other established lineages,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,15,0,0,0,0,0,0,0
+3300085504_s116,Chloroflexota,UBA4823,JAAZNS01,Fermenter – Anaerolineae,0,0,No,No,Medium,Low,Low,No,No,No,Medium,No,No,Low,No,No,No,Low,0,0,1,1,1,0,0,0,5,0,0,1,0,0,0,1
+3300085504_s131,Desulfobacterota_G,Syntrophorhabdaceae,Delta-02,Syntroph / secondary fermenter,0,0,No,No,Low,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0
+3300085504_s18,Pseudomonadota,Xanthobacteraceae,Pseudolabrys,Denitrifier (heterotrophic),0,0,No,No,No,No,No,No,No,No,Medium,Low,No,Low,No,No,No,No,0,0,0,0,0,0,0,0,4,1,0,1,0,0,0,0
+3300085504_s19,Pseudomonadota,Xanthobacteraceae,Xanthobacter,Denitrifier (heterotrophic),0,0,No,No,No,No,No,No,No,No,Medium,Low,No,Medium,No,No,No,Low,0,0,0,0,0,0,0,0,5,1,0,3,0,0,0,1
+3300085504_s21,Planctomycetota,Lacipirellulaceae,,Other / unassigned heterotroph,0,1,Medium,Medium,No,Medium,Low,No,Low,Medium,High,No,No,No,No,Medium,No,No,2,2,0,14,7,0,2,6,18,0,0,0,0,7,0,0
+3300085504_s25,Desulfobacterota,HGW-15,JAFGIC01,Sulfate reducer,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0
+3300085504_s26,Desulfobacterota,UBA11574,S5133MH16,Sulfate reducer,0,0,No,Low,No,No,No,No,No,No,Medium,No,No,Low,No,No,No,No,0,1,0,0,0,0,0,0,6,0,0,1,0,0,0,0
+3300085504_s30,Planctomycetota,Anaerobacaceae,JAFGPS01,Fermenter – other established lineages,0,0,Medium,Medium,Low,Medium,Medium,No,Low,Medium,Medium,No,No,No,No,Medium,Low,Low,4,8,2,9,7,0,1,5,9,0,0,0,0,6,1,1
+3300085504_s49,Desulfobacterota,Smithellaceae,UBA4810,Syntroph / secondary fermenter,0,1,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+3300085504_s5,Bacteroidota,UBA10428,UBA5072,Fermenter – Bacteroidales,24,120,High,High,Medium,High,High,No,High,Medium,High,No,No,Medium,High,High,No,No,8,4,4,6,9,0,3,2,15,0,0,3,4,4,0,0
+3300085504_s50,Chloroflexota,Anaerolineaceae,JAJFTV01,Fermenter – Anaerolineae,0,0,No,No,Low,No,Low,No,No,Low,Medium,No,Medium,No,No,Low,No,Low,0,0,1,0,1,0,0,1,2,0,1,0,0,1,0,1
+3300085504_s51,Bacteroidota_A,OLB5,,Fermenter – other established lineages,0,156,No,No,No,No,No,No,No,No,High,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,25,0,0,0,0,0,0,0
+3300085504_s60,Bacteroidota_A,UBA10030,Fen-1298,Fermenter – other established lineages,0,12,Medium,No,Low,High,Medium,No,Low,No,High,No,No,No,No,Medium,No,No,5,0,1,2,3,0,1,0,3,0,0,0,0,4,0,0
+3300085504_s61,UBA1439,UBA1439,UBA1439,Putative fermenter – other uncultured anaerobes,0,0,Low,No,No,No,Low,No,No,No,Medium,Low,No,Medium,No,No,No,No,1,0,0,0,1,0,0,0,6,1,0,2,0,0,0,0
+3300085504_s72,Desulfobacterota,JAFGAS01,JAFGAS01,Putative fermenter – other uncultured anaerobes,0,0,No,No,No,No,No,Medium,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0
+3300085504_s82,Planctomycetota,Thermoguttaceae,JAFGTN01,Other / unassigned heterotroph,0,0,Low,No,No,No,Medium,No,No,No,High,No,No,No,No,Medium,Low,Low,1,0,0,0,1,0,0,0,7,0,0,0,0,6,1,1
+3300085505_s33,Chloroflexota,UBA4823,JAJZSS01,Fermenter – Anaerolineae,0,0,No,Medium,No,No,No,No,No,No,Medium,No,No,Medium,No,No,No,No,0,1,0,0,0,0,0,0,10,0,0,1,0,0,0,0
+3300085505_s7,Desulfobacterota,B25-G16,B25-G16,Sulfate reducer,0,0,No,No,No,Low,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,3,0,0,0,0,1,0,0,0,0,0,0,0
+3300085505_s81,Desulfobacterota,0-14-0-80-60-11,0-14-0-80-60-11,Sulfate reducer,0,0,No,No,No,No,No,No,No,No,Low,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+3300085506_s10,Chloroflexota,AB-539-J10,RBG-13-51-36,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,No,No,No,No,No,Low,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+3300085506_s2,Bacteroidota,VadinHA17,G020353115,Fermenter – Bacteroidales,10,49,Medium,Low,Medium,No,High,No,High,Medium,High,Medium,No,High,Medium,Medium,No,No,5,0,3,0,9,0,4,7,10,2,0,3,1,7,0,0
+3300085506_s39,WOR-3,SM23-42,JAFGPO01,Putative fermenter – other uncultured anaerobes,0,80,No,No,No,Medium,No,No,No,Low,High,Medium,No,No,No,No,No,No,0,0,0,1,0,0,0,1,26,1,0,0,0,0,0,0
+3300085506_s43,Planctomycetota,Anaerobacaceae,JAFGPS01,Fermenter – other established lineages,0,0,Medium,Medium,No,Low,Low,No,Low,Low,High,No,No,Low,No,Low,No,Low,3,6,0,11,8,0,2,3,7,0,0,1,0,7,0,2
+3300085506_s58,Desulfobacterota,0-14-0-80-60-11,0-14-0-80-60-11,Sulfate reducer,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3300085506_s6,Chloroflexota,E44-bin32,E44-bin32,Fermenter – Anaerolineae,0,0,No,Medium,No,Low,No,No,No,No,Medium,No,No,No,No,No,No,Low,0,1,0,1,0,0,0,0,4,0,0,0,0,0,0,1
+3300085506_s72,Chloroflexota,RBG-16-60-22,JBFYTX01,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3300085507_s0,Bacillota,UBA8346,DATCLA01,Fermenter – other established lineages,0,0,Medium,Medium,No,Medium,Medium,No,Medium,Medium,High,Medium,No,Medium,No,No,Low,No,16,5,0,9,5,0,2,1,3,7,0,1,0,0,1,0
+3300085507_s15,Fermentibacterota,Fermentibacteraceae,Aegiribacteria,Fermenter – other established lineages,0,65,No,No,No,Low,No,No,No,No,High,Low,No,No,Medium,No,No,No,0,0,0,1,0,0,0,0,36,1,0,0,1,0,0,0
+3300085507_s17,Desulfobacterota,B25-G16,,Sulfate reducer,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+3300085507_s30,Desulfobacterota,RBG-16-54-18,RBG-16-54-18,Putative fermenter – other uncultured anaerobes,0,0,No,No,No,No,No,No,No,No,Medium,No,Low,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0
+3300085507_s61,Chloroflexota,UBA3940,JAFGOY01,Fermenter – Anaerolineae,0,0,Medium,No,No,No,Medium,No,No,No,Medium,Low,No,No,Low,No,No,Medium,1,0,0,0,1,0,0,0,3,1,0,0,1,0,0,1
+3300085507_s74,Chloroflexota,UBA11858,UBA11858,Fermenter – Anaerolineae,0,0,Medium,Medium,Low,Low,Medium,No,Medium,Medium,Medium,Medium,No,Low,No,Medium,No,Low,3,3,1,1,3,0,1,1,9,1,0,1,0,1,0,1
+3300085507_s75,Planctomycetota,,,Fermenter – other established lineages,0,0,No,Low,No,No,Medium,No,No,Low,Medium,No,No,No,No,Medium,No,No,0,2,0,0,3,0,0,1,9,0,0,0,0,2,0,0
+3300085507_s8,Chloroflexota,UBA3940,UBA3940,Fermenter – Anaerolineae,0,0,No,No,No,No,No,No,No,No,Medium,Low,No,No,Low,No,No,Low,0,0,0,0,0,0,0,0,2,1,0,0,1,0,0,1
+3300085507_s85,Spirochaetota,UBA5550,,Fermenter – other established lineages,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,5,0,0,0,0,0,0,0
+3300085507_s9,Actinomycetota,Humimicrobiaceae,Hydromicrobium,Other / unassigned heterotroph,0,0,No,Medium,No,No,No,Medium,No,No,Medium,No,No,No,Low,No,No,No,0,1,0,0,0,1,0,0,1,0,0,0,1,0,0,0
+3300085508_s102,Campylobacterota,Sulfurovaceae,BN30871,S oxidizer / chemolithotrophic denitrifier,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+3300085508_s125,Pseudomonadota,Methylomonadaceae,JAGXGJ01,Aerobic methane oxidizer (type I MOB),0,0,No,No,No,Low,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+3300085508_s132,Pseudomonadota,Thiobacillaceae,Thiobacillus,S oxidizer / chemolithotrophic denitrifier,0,0,No,No,No,No,No,No,No,No,Low,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+3300085508_s137,Pseudomonadota,Methylomonadaceae,Methylomonas,Aerobic methane oxidizer (type I MOB),0,0,No,No,No,No,No,No,No,No,Medium,No,No,Medium,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,2,0,0,0,0
+3300085508_s172,Bacteroidota,Crocinitomicaceae,SZUA-381,Other / unassigned heterotroph,0,81,Low,No,No,No,No,No,No,No,High,Medium,No,No,Low,No,No,No,1,0,0,0,0,0,0,0,11,1,0,0,1,0,0,0
+3300085508_s23,Margulisbacteria,O2-12-FULL-45-9,JAHIZU01,Putative fermenter – other uncultured anaerobes,0,1,No,No,Low,No,No,No,No,No,Medium,No,No,Low,No,No,No,No,0,0,1,0,0,0,0,0,2,0,0,1,0,0,0,0
+3300085508_s38,Pseudomonadota,CALZJG01,JARRQJ01,Other / unassigned heterotroph,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+3300085508_s46,Acidobacteriota,JAHECP01,JAHECP01,Other / unassigned heterotroph,0,0,Low,No,No,No,Medium,No,No,No,Medium,No,No,No,Medium,Low,No,No,3,0,0,0,4,0,0,0,11,0,0,0,2,1,0,0
+3300085508_s63,Desulfobacterota,HGW-15,,Sulfate reducer,0,0,Low,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,1,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+3300085508_s66,Bacteroidota,UBA10428,UBA10428,Fermenter – Bacteroidales,9,60,High,Medium,Low,Medium,High,No,Medium,No,High,No,No,No,No,Medium,No,No,6,3,2,3,8,0,3,0,8,0,0,0,0,6,0,0
+3300085508_s85,Pseudomonadota,Halothiobacillaceae,Halothiobacillus,S oxidizer / chemolithotrophic denitrifier,0,0,No,No,No,No,Medium,No,No,No,Low,No,No,No,No,Low,No,No,0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,0
+3300085508_s88,Pseudomonadota,Methylophilaceae,Methylotenera,Aerobic methylotroph (non-methanotroph),0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0
+3300085508_s96,Chloroflexota,UBA4823,,Fermenter – Anaerolineae,0,0,Medium,No,No,Low,Medium,No,Low,Low,Medium,No,No,No,No,Medium,No,No,4,0,0,2,5,0,2,3,10,0,0,0,0,3,0,0
+3300085511_s2,Bacteroidota,VadinHA17,SR-FBR-E99,Fermenter – Bacteroidales,16,24,High,High,Medium,High,High,No,High,Medium,High,Medium,Low,No,Medium,Medium,No,No,6,3,2,6,9,0,3,3,11,2,0,0,4,3,0,0
+3300085512_s13,Bacteroidota_A,Ignavibacteriaceae,JAKAGZ01,Fermenter – other established lineages,1,54,Low,No,No,No,Low,No,High,No,High,No,No,No,Low,Medium,No,No,2,0,0,0,2,0,2,0,7,0,0,0,1,1,0,0
+3300085512_s143,Desulfobacterota,JAFDCJ01,JAFDCJ01,Sulfate reducer,0,0,No,No,No,No,No,No,Low,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,1,0,2,0,0,0,0,0,0,0
+3300085512_s175,Campylobacterota,Sulfurovaceae,Sulfurovum,S oxidizer / chemolithotrophic denitrifier,0,0,No,No,No,No,No,No,No,No,Low,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0
+3300085512_s18,Bacillota,Acutalibacteraceae,Thermocaproicibacter,Fermenter – other established lineages,0,0,No,No,No,No,No,No,Low,No,No,Medium,Low,No,Medium,No,No,No,0,0,0,0,0,0,3,0,0,1,3,0,1,0,0,0
+3300085512_s2,Spirochaetota,Treponemataceae,Treponema_D,Fermenter – other established lineages,0,0,Medium,Medium,No,No,Medium,No,No,No,Medium,Low,No,Low,No,No,No,No,4,1,0,0,6,0,0,0,2,1,0,1,0,0,0,0
+3300085512_s24,Bacillota,CAG-288,Scatoplasma,Fermenter – other established lineages,0,0,No,No,No,Medium,No,No,Low,No,Medium,No,No,No,No,No,No,No,0,0,0,4,0,0,3,0,1,0,0,0,0,0,0,0
+3300085512_s28,Bacillota,CAG-826,UBA4951,Fermenter – other established lineages,0,0,No,No,No,Medium,Low,No,Medium,No,Medium,No,No,No,No,No,No,No,0,0,0,3,1,0,1,0,2,0,0,0,0,0,0,0
+3300085512_s39,Pseudomonadota,Xanthobacteraceae,Pseudolabrys,Denitrifier (heterotrophic),0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+3300085512_s44,Acidobacteriota,DSQY01,,Other / unassigned heterotroph,0,0,Low,No,No,No,No,No,No,No,Medium,Low,No,No,No,No,No,No,1,0,0,0,0,0,0,0,8,2,0,0,0,0,0,0
+3300085512_s51,Bacteroidota_A,JAKASW01,JAKASW01,Fermenter – other established lineages,0,92,High,Medium,No,High,Medium,No,No,Medium,High,High,No,No,Medium,Medium,No,Medium,7,2,0,5,3,0,0,4,7,4,0,0,9,5,0,1
+3300085512_s57,Myxococcota,Fen-1088,Fen-1118,Other / unassigned heterotroph,0,0,Low,Medium,Low,Low,Low,No,No,No,Medium,Low,No,No,No,No,No,No,15,1,1,6,3,0,0,0,4,1,0,0,0,0,0,0
+3300085512_s67,Campylobacterota,Sulfurovaceae,BN30871,S oxidizer / chemolithotrophic denitrifier,0,1,No,No,No,No,No,No,No,No,Low,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+3300085512_s77,Desulfobacterota,0-14-0-80-60-11,JBGSLA01,Sulfate reducer,0,0,No,No,No,No,No,No,Medium,No,Medium,No,No,Low,No,No,No,Low,0,0,0,0,0,0,1,0,3,0,0,1,0,0,0,1
+3300085512_s80,UBA1439,UBA1439,JAPLCX01,Putative fermenter – other uncultured anaerobes,0,0,No,No,No,No,Low,No,No,No,Medium,No,No,Low,No,No,No,No,0,0,0,0,1,0,0,0,18,0,0,1,0,0,0,0
+3300085512_s89,Bacteroidota,JAGONC01,JAPLDP01,Fermenter – Bacteroidales,4,91,Low,No,No,No,No,No,Medium,No,High,No,No,No,No,Medium,No,No,1,0,0,0,0,0,1,0,19,0,0,0,0,1,0,0
+3300085512_s97,Pseudomonadota,Thiobacillaceae,Parasulfuritortus,S oxidizer / chemolithotrophic denitrifier,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0
+3300085516_s11,Chloroflexota,BS750m-G39,JABMRW01,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+3300085553_s1,Chloroflexota,BS750m-G39,,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+3300085553_s14,Planctomycetota,Anaerobacaceae,CAIYOL01,Fermenter – other established lineages,0,0,No,Medium,No,Medium,Low,No,Low,No,Medium,No,No,No,No,No,No,No,0,6,0,1,2,0,1,0,2,0,0,0,0,0,0,0
+3300085553_s19,Chloroflexota,AB-539-J10,RBG-13-51-36,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,No,No,No,No,No,Low,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+3300085553_s2,Chloroflexota,BS750m-G39,,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3300085553_s3,Chloroflexota,BS750m-G39,E44-bin88,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+3300085553_s34,Chloroflexota,B4-G1,DATKTN01,Fermenter – Anaerolineae,0,0,Low,No,No,Low,Low,Medium,No,Low,Medium,No,No,No,No,Low,No,No,2,0,0,6,2,1,0,1,15,0,0,0,0,1,0,0
+3300085553_s38,WOR-3,UBA3072,JAFGHJ01,Putative fermenter – other uncultured anaerobes,0,45,High,High,Medium,Medium,Low,No,Low,No,High,No,No,No,No,Low,No,No,4,4,1,1,3,0,1,0,6,0,0,0,0,2,0,0
+3300085553_s4,Chloroflexota,RBG-16-60-22,RBG-13-51-18,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3300085553_s41,UBP18,UBA7526,,Putative fermenter – other uncultured anaerobes,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3300085553_s44,Planctomycetota,Anaerobacaceae,,Fermenter – other established lineages,0,0,No,No,No,No,Low,Low,No,No,Medium,No,No,No,No,Low,No,No,0,0,0,0,5,1,0,0,10,0,0,0,0,1,0,0
+3300085553_s45,Chloroflexota,W498,W498,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,No,No,No,No,No,Low,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+3300085553_s5,Actinomycetota,Humimicrobiaceae,Hydromicrobium,Other / unassigned heterotroph,0,0,No,Medium,No,No,Medium,No,No,No,Medium,No,No,No,Low,No,No,No,0,2,0,0,1,0,0,0,1,0,0,0,1,0,0,0
+3300085553_s6,Acidobacteriota,,,Other / unassigned heterotroph,0,0,No,No,No,Low,Low,No,No,No,Medium,No,No,No,Low,No,No,No,0,0,0,1,2,0,0,0,4,0,0,0,1,0,0,0
+3300085553_s62,Chloroflexota,UBA5760,UBA5760,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3300085553_s8,Omnitrophota,JAUWXU01,,Putative fermenter – other uncultured anaerobes,0,0,Low,No,No,No,No,No,No,No,Medium,No,No,Medium,No,No,No,No,1,0,0,0,0,0,0,0,1,0,0,3,0,0,0,0
+3300085554_s0,Pseudomonadota,Gallionellaceae,Gallionella,Fe(II) oxidizer,0,0,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0
+3300085554_s1,Actinomycetota,70-9,VAYN01,Other / unassigned heterotroph,0,0,No,No,Low,Low,No,No,No,No,Medium,No,No,Low,Low,No,No,No,0,0,1,1,0,0,0,0,15,0,0,1,1,0,0,0
+3300085554_s10,Desulfobacterota,Desulfatiglandaceae,B46-G9,Sulfate reducer,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3300085554_s17,Desulfobacterota,Smithellaceae,UBA4810,Syntroph / secondary fermenter,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3300085555_s0,Actinomycetota,70-9,VAYN01,Other / unassigned heterotroph,0,0,Low,No,Low,No,No,No,No,No,Medium,No,Low,Low,Low,Low,No,No,2,0,2,0,0,0,0,0,11,0,1,1,1,1,0,0
+3300085555_s1,Desulfobacterota,UBA11574,UBA11574,Sulfate reducer,0,0,No,No,Low,No,No,No,Low,No,Medium,No,No,No,No,No,No,No,0,0,1,0,0,0,1,0,3,0,0,0,0,0,0,0
+3300085558_s0,Acidobacteriota,Thermoanaerobaculaceae,RBG-13-68-16,Other / unassigned heterotroph,0,0,Medium,No,No,Low,No,No,No,No,Medium,No,No,No,No,No,No,No,1,0,0,1,0,0,0,0,10,0,0,0,0,0,0,0
+3300085558_s105,Desulfobacterota,RBG-13-43-22,RBG-13-43-22,Putative fermenter – other uncultured anaerobes,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,Low,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,1,0,0,0
+3300085558_s112,Acidobacteriota,UBA6911,UBA6911,Other / unassigned heterotroph,0,0,No,No,Low,Medium,Low,No,No,Low,Medium,No,No,No,No,No,No,Medium,0,0,1,1,3,0,0,2,2,0,0,0,0,0,0,1
+3300085558_s12,Desulfobacterota,RBG-13-43-22,,Putative fermenter – other uncultured anaerobes,0,0,Medium,No,No,No,No,No,No,No,Medium,No,No,No,Low,No,No,No,1,0,0,0,0,0,0,0,6,0,0,0,1,0,0,0
+3300085558_s29,Chloroflexota,Anaerolineaceae,JAJYIW01,Fermenter – Anaerolineae,0,0,Medium,No,No,Low,Medium,Medium,No,Medium,Medium,No,Low,No,Medium,Medium,No,No,1,0,0,2,4,1,0,5,6,0,1,0,2,9,0,0
+3300085558_s37,Bacteroidota_A,Ignavibacteriaceae,IGN2,Fermenter – other established lineages,0,81,No,No,No,No,No,No,No,No,High,No,No,High,No,No,High,Medium,0,0,0,0,0,0,0,0,12,0,0,2,0,0,2,1
+3300085558_s41,Bacillota,CAG-826,Onthovivens,Fermenter – other established lineages,0,5,No,No,No,Low,No,No,Low,No,Medium,No,No,No,No,No,No,No,0,0,0,1,0,0,3,0,1,0,0,0,0,0,0,0
+3300085558_s44,Actinomycetota,RBG-16-64-13,RBG-16-64-13,Other / unassigned heterotroph,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+3300085558_s45,Bacteroidota,UBA932,Cryptobacteroides,Fermenter – Bacteroidales,11,1,Low,High,Low,High,Medium,Medium,Low,High,Medium,Low,Low,No,No,Medium,No,No,2,4,1,9,7,1,1,7,5,1,1,0,0,4,0,0
+3300085558_s62,Gemmatimonadota,GWC2-71-9,SPDF01,Other / unassigned heterotroph,0,0,No,No,No,No,No,No,No,No,Medium,Low,No,No,No,Low,No,No,0,0,0,0,0,0,0,0,3,1,0,0,0,1,0,0
+3300085558_s64,Chloroflexota,UBA5629,JBBIPA01,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+3300085558_s68,Acidobacteriota,RBG-16-66-30,RBG-16-66-30,Fermenter – other established lineages,0,0,Low,No,No,Low,Low,No,No,Medium,Medium,No,No,No,No,Medium,No,No,3,0,0,1,6,0,0,4,8,0,0,0,0,5,0,0
+3300085558_s89,Desulfobacterota,Geobacteraceae,RPRC01,Fe(III) reducer,0,0,No,No,No,No,No,No,Low,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0
+3300085559_s1,Desulfobacterota,UBA1163,UBA1163,Putative fermenter – other uncultured anaerobes,0,0,No,No,No,Low,No,No,No,No,Medium,No,No,No,No,No,Low,No,0,0,0,1,0,0,0,0,2,0,0,0,0,0,1,0
+3300085559_s102,Pseudomonadota,,,Other / unassigned heterotroph,0,0,No,No,No,No,Low,No,No,No,Medium,No,No,Low,No,No,No,No,0,0,0,0,1,0,0,0,2,0,0,1,0,0,0,0
+3300085559_s22,Bacillota,UBA8346,DATCLA01,Fermenter – other established lineages,0,0,Medium,Medium,Low,Medium,Medium,No,Medium,No,Medium,Medium,No,No,No,No,No,Medium,13,3,1,4,1,0,2,0,6,4,0,0,0,0,0,1
+3300085559_s24,Pseudomonadota,Beijerinckiaceae,Rhodoblastus,Other / unassigned heterotroph,0,0,Low,No,No,No,No,No,No,No,Medium,No,Low,No,No,No,No,No,1,0,0,0,0,0,0,0,2,0,1,0,0,0,0,0
+3300085559_s42,Pseudomonadota,Thiobacillaceae,Thiobacillus,S oxidizer / chemolithotrophic denitrifier,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+3300085559_s48,Bacteroidota,VadinHA17,SR-FBR-E99,Fermenter – Bacteroidales,5,10,Medium,Medium,Low,High,Low,No,Medium,Medium,High,Medium,No,Low,Medium,Medium,No,No,3,1,1,4,3,0,1,2,7,1,0,1,3,1,0,0
+3300085565_s13,Actinomycetota,Streptosporangiaceae,Bog-532,Other / unassigned heterotroph,0,0,No,No,No,No,Medium,No,No,No,Medium,Low,No,No,No,No,No,No,0,0,0,0,1,0,0,0,10,1,0,0,0,0,0,0
+3300085566_s106,Pseudomonadota,Thiobacillaceae,Thiobacillus,S oxidizer / chemolithotrophic denitrifier,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+3300085566_s11,Bacteroidota,VadinHA17,LD21,Fermenter – Bacteroidales,10,12,Medium,Medium,Low,High,High,No,Low,Medium,High,Medium,No,Medium,High,Medium,Low,Medium,11,1,1,7,4,0,3,12,4,4,0,2,4,18,1,1
+3300085566_s18,Pseudomonadota,Gallionellaceae,RI-121,Fe(II) oxidizer,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3300085566_s29,Actinomycetota,Mycobacteriaceae,Mycobacterium,Other / unassigned heterotroph,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,Low,No,No,No,0,0,0,0,0,0,0,0,6,0,0,0,1,0,0,0
+3300085566_s30,Patescibacteriota,UBA8517,JBBTWD01,Putative fermenter – DPANN / CPR symbionts,0,0,No,No,No,No,No,No,No,No,No,Low,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+3300085566_s47,Bacteroidota,VadinHA17,SR-FBR-E99,Fermenter – Bacteroidales,10,17,High,No,No,Low,Low,No,Medium,Medium,High,High,Low,High,Medium,Medium,No,Low,4,0,0,2,4,0,3,1,5,2,0,2,3,5,0,1
+3300085566_s7,Chloroflexota,Anaerolineaceae,UBA6107,Fermenter – Anaerolineae,0,0,Medium,No,Low,No,Medium,No,Medium,No,Medium,No,No,No,No,No,No,No,1,0,1,0,2,0,1,0,3,0,0,0,0,0,0,0
+3300085566_s8,Pseudomonadota,Kaistiaceae,,Other / unassigned heterotroph,0,0,No,No,No,Medium,Medium,Medium,No,Medium,Medium,No,No,No,No,Medium,No,Medium,0,0,0,1,3,1,0,1,6,0,0,0,0,2,0,1
+3300085567_s1,Chloroflexota,Villigracilaceae,JAFGMV01,Fermenter – Anaerolineae,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,Low,0,0,0,0,0,0,0,0,7,0,0,0,0,0,0,1
+3300085567_s7,Campylobacterota,Sulfurovaceae,Sulfurovum,S oxidizer / chemolithotrophic denitrifier,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,5,0,0,0,0,0,0,0
+3300085569_s20,Zixibacteria,SM1-73,,Putative fermenter – other uncultured anaerobes,0,31,No,No,No,No,No,No,No,No,High,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,37,0,0,0,0,0,0,0
+3300085570_s10,Margulisbacteria,XYB2-FULL-48-7,JAFGHC01,Putative fermenter – other uncultured anaerobes,0,3,Medium,No,Medium,No,No,No,No,No,Medium,No,No,Medium,No,No,No,No,1,0,2,0,0,0,0,0,1,0,0,1,0,0,0,0
+3300085570_s14,Pseudomonadota,Steroidobacteraceae,RPQJ01,Denitrifier (heterotrophic),0,0,Low,No,No,No,Medium,No,Medium,No,High,No,No,Low,No,No,No,No,1,0,0,0,1,0,2,0,2,0,0,1,0,0,0,0
+3300085570_s8,Fibrobacterota,Chitinispirillaceae,,Fermenter – other established lineages,0,60,High,High,Low,High,High,No,Low,Low,High,Low,No,No,No,Medium,Medium,Medium,14,9,2,9,9,0,2,2,11,1,0,0,0,25,2,1
+3300085582_s13,Pseudomonadota,DSM-19610,Thiogranum,S oxidizer / chemolithotrophic denitrifier,0,0,No,No,No,No,No,No,No,No,Medium,No,No,Low,No,No,No,No,0,0,0,0,0,0,0,0,5,0,0,1,0,0,0,0
+3300085582_s21,Bacteroidota,UBA10428,UBA10428,Fermenter – Bacteroidales,13,101,High,Medium,Low,Medium,Medium,Medium,High,No,High,No,No,No,High,Medium,Low,No,8,9,1,2,4,1,4,0,11,0,0,0,2,1,1,0
+3300085582_s33,Desulfobacterota,Desulfatiglandaceae,JAIOSR01,Sulfate reducer,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,5,0,0,0,0,0,0,0
+3300085582_s35,Chloroflexota,UBA11858,B10-G9,Fermenter – Anaerolineae,0,0,No,No,Low,Low,No,No,Medium,No,Medium,No,No,No,No,No,No,No,0,0,1,1,0,0,1,0,1,0,0,0,0,0,0,0
+3300085582_s45,Chloroflexota,RBG-16-64-43,JAFGKK01,Fermenter – Anaerolineae,0,0,Medium,Medium,Low,Low,Medium,No,No,Low,Medium,Low,No,No,Low,Low,No,Low,3,2,3,1,4,0,0,1,5,1,0,0,1,1,0,2
+3300085582_s59,Desulfobacterota,UBA11574,S5133MH16,Sulfate reducer,0,0,No,No,No,No,No,No,No,No,Medium,No,No,Low,No,No,No,No,0,0,0,0,0,0,0,0,3,0,0,1,0,0,0,0
+3300085582_s65,Myxococcota,Polyangiaceae,JAFGBI01,Other / unassigned heterotroph,0,0,Medium,Medium,Low,Low,Low,No,No,No,Medium,Low,No,Low,No,Low,No,Low,27,14,5,11,9,0,0,0,17,1,0,1,0,5,0,3
+3300085582_s66,Acidobacteriota,UBA2199,UBA2199,Fermenter – other established lineages,0,0,No,No,No,No,Low,No,No,No,Medium,No,No,No,No,Low,No,No,0,0,0,0,1,0,0,0,7,0,0,0,0,1,0,0
+3300085582_s70,Bacteroidota,VadinHA17,LD21,Fermenter – Bacteroidales,3,22,Low,No,Low,High,Medium,No,Low,Medium,High,No,No,Medium,Medium,Medium,No,Medium,1,0,1,3,8,0,0,2,6,0,0,2,2,3,0,1
+3300085776_s11,Chloroflexota,AB-539-J10,JADFUZ01,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+3300085776_s14,Zixibacteria,PGXB01,,Putative fermenter – other uncultured anaerobes,0,45,No,No,No,Low,No,No,No,No,High,No,No,No,No,No,No,No,0,0,0,1,0,0,0,0,34,0,0,0,0,0,0,0
+3300085776_s15,Bacteroidota,GCA-2748055,GCA-2748055,Fermenter – Bacteroidales,12,82,High,High,Low,High,Medium,No,Medium,High,High,Medium,No,Medium,High,Medium,High,Medium,10,7,4,7,6,0,7,7,13,1,0,4,2,6,3,1
+3300085776_s17,Acidobacteriota,Aminicenantaceae,JAUWYH01,Fermenter – other established lineages,0,0,No,No,Low,No,Low,No,Low,Low,Medium,No,No,No,No,Medium,No,No,0,0,1,0,4,0,1,2,5,0,0,0,0,1,0,0
+3300085776_s26,Chloroflexota,SZUA-161,DAOUTY01,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+3300085776_s30,Chloroflexota,UBA4823,JAAYXE01,Fermenter – Anaerolineae,0,0,Low,Medium,Low,No,No,No,Medium,Medium,Medium,No,Low,Medium,No,No,No,Low,1,1,2,0,0,0,3,1,12,0,2,2,0,0,0,2
+3300085776_s38,Chloroflexota,E44-bin15,DATKYK01,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0
+3300085776_s49,Chloroflexota,UBA4823,DAOUET01,Fermenter – Anaerolineae,0,0,No,Low,No,No,No,Medium,No,Low,Medium,No,No,No,No,No,No,Low,0,1,0,0,0,1,0,1,7,0,0,0,0,0,0,1
+3300085776_s93,Chloroflexota,SM23-28-2,,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0
+3300087036_s3,Chloroflexota,BS750m-G39,JABMRW01,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,No,No,No,No,No,Low,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+3300087037_s106,Desulfobacterota,UBA11574,S5133MH16,Sulfate reducer,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+3300087037_s23,Desulfobacterota,HGW-15,,Sulfate reducer,0,0,Low,Low,No,No,Low,No,No,No,Medium,No,No,No,No,No,No,No,1,1,0,0,1,0,0,0,5,0,0,0,0,0,0,0
+3300087242_s111,Chloroflexota,RBG-16-60-22,,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0
+3300087242_s147,WOR-3,UBA3072,JAFGHJ01,Putative fermenter – other uncultured anaerobes,0,8,No,Low,No,No,Low,No,No,No,No,No,No,No,No,No,No,No,0,2,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+3300087242_s17,Chloroflexota,Fen-1064,W589,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,Low,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,1,0,0,0,0,2,0,0,0,0,0,0,0
+3300087242_s23,Desulfobacterota,B25-G16,B33-G16,Sulfate reducer,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3300087242_s27,Pseudomonadota,Xanthobacteraceae,Pseudolabrys,Denitrifier (heterotrophic),0,1,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0
+3300087242_s40,Chloroflexota,W498,W498,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+3300087242_s55,Bacteroidota_A,UBA10030,,Fermenter – other established lineages,0,43,No,Medium,No,Medium,Low,No,Low,No,High,High,No,No,No,Low,No,Medium,0,3,0,1,3,0,1,0,10,3,0,0,0,2,0,1
+3300087242_s56,Krumholzibacteriota,Krumholzibacteriaceae,DATKWS01,Fermenter – other established lineages,0,40,No,No,No,No,Low,Medium,Low,No,High,No,No,No,Low,No,No,Low,0,0,0,0,1,1,1,0,16,0,0,0,1,0,0,2
+3300087242_s7,Bacteroidota_A,JAHEZR01,,Fermenter – other established lineages,0,90,High,Low,No,Medium,Medium,No,No,No,High,Medium,No,No,No,Low,No,No,3,5,0,2,2,0,0,0,9,2,0,0,0,1,0,0
+3300087243_s8,Acidobacteriota,UBA8522,UBA8522,Fermenter – other established lineages,0,0,Low,No,Low,No,Medium,No,Low,Medium,Medium,Medium,No,No,No,Medium,No,Low,1,0,1,0,3,0,1,7,6,1,0,0,0,6,0,1
+3300087244_s0,Myxococcota,UBA5297,,Other / unassigned heterotroph,0,0,Low,No,Low,Low,Low,Medium,No,No,Medium,Low,No,No,No,Low,No,Low,6,0,2,1,2,1,0,0,6,3,0,0,0,2,0,2
+3300087244_s120,Zixibacteria,JAABVY01,,Putative fermenter – other uncultured anaerobes,0,20,No,No,No,No,No,No,No,No,High,No,No,No,No,No,No,Low,0,0,0,0,0,0,0,0,20,0,0,0,0,0,0,2
+3300087244_s23,Bacteroidota,F082,Sulfidibacterium,Fermenter – Bacteroidales,3,13,Low,No,No,High,Low,No,Medium,No,High,No,No,No,No,No,No,No,1,0,0,1,1,0,1,0,5,0,0,0,0,0,0,0
+3300087244_s53,Desulfobacterota,Smithellaceae,Smithella,Syntroph / secondary fermenter,0,0,No,No,No,Low,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0
+3300087244_s76,Campylobacterota,Sulfurovaceae,BN30871,S oxidizer / chemolithotrophic denitrifier,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+3300087244_s81,Thermotogota,Mesoaciditogaceae,,Fermenter – other established lineages,0,0,No,No,No,No,Medium,No,Low,No,Medium,No,No,No,No,No,No,No,0,0,0,0,1,0,1,0,6,0,0,0,0,0,0,0
+3300087244_s88,Pseudomonadota,Burkholderiaceae,Thiomonas,S oxidizer / chemolithotrophic denitrifier,0,0,No,No,No,No,No,No,No,No,No,No,No,Low,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+3300087244_s90,Actinomycetota,Cellulomonadaceae,Cellulomonas,Other / unassigned heterotroph,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,Low,No,No,No,0,0,0,0,0,0,0,0,3,0,0,0,1,0,0,0
+3300087914_s0,Bacteroidota,Bacteroidaceae,DCFW01,Fermenter – Bacteroidales,45,1,Medium,High,High,High,High,High,High,High,Medium,Low,Medium,No,High,High,Low,No,2,6,3,10,13,2,8,10,6,2,2,0,9,9,1,0
+3300087914_s2,Desulfobacterota,RBG-16-54-18,,Putative fermenter – other uncultured anaerobes,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+3300087914_s54,Pseudomonadota,Gallionellaceae,Gallionella,Fe(II) oxidizer,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+3300090968_s13,Chloroflexota,E44-bin32,G001797105,Fermenter – Anaerolineae,0,0,No,No,Low,No,No,No,No,No,Medium,No,No,No,Low,No,No,No,0,0,1,0,0,0,0,0,5,0,0,0,1,0,0,0
+3300090968_s57,Bacteroidota,GCA-2748055,GCA-2748055,Fermenter – Bacteroidales,6,55,High,Low,High,Medium,Medium,No,Medium,Medium,High,No,No,Medium,High,Medium,Medium,Medium,5,1,6,4,3,0,4,5,5,0,0,2,2,7,2,1
+Actinomycetota_003,Actinomycetota,Streptosporangiaceae,DATFVJ01,Other / unassigned heterotroph,0,0,No,No,Low,No,No,No,No,No,Medium,Low,Low,No,Low,No,Low,No,0,0,1,0,0,0,0,0,13,2,1,0,1,0,1,0
+Actinomycetota_005_1,Actinomycetota,Gaiellaceae,PALSA-600,Other / unassigned heterotroph,0,0,No,No,No,No,No,No,No,No,Medium,No,Low,Low,Low,No,No,No,0,0,0,0,0,0,0,0,10,0,1,1,1,0,0,0
+Bacteroidota_009_1,Bacteroidota_A,Ignavibacteriaceae,,Fermenter – other established lineages,0,141,High,High,Medium,High,High,No,Low,Medium,High,Medium,No,Medium,Medium,Medium,Medium,No,11,6,2,9,5,0,1,1,15,2,0,2,4,2,1,0
+Bacteroidota_010,Bacteroidota_A,Ignavibacteriaceae,FEN-1297,Fermenter – other established lineages,1,72,Medium,Medium,Low,No,High,Medium,Medium,Medium,High,No,No,No,Medium,Medium,No,No,6,2,1,0,3,2,3,1,9,0,0,0,2,5,0,0
+Bin_42_1,Bipolaricaulota,UBA9294,,Putative fermenter – other uncultured anaerobes,0,1,No,No,Low,Low,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,1,1,0,0,0,0,7,0,0,0,0,0,0,0
+Chloroflexota_001_1,Chloroflexota,CSP1-4,Fen-1039,Other / unassigned heterotroph,0,0,Medium,Medium,No,No,Medium,No,Medium,Low,Medium,No,No,Low,Medium,Medium,No,Medium,1,2,0,0,1,0,1,1,4,0,0,1,3,1,0,1
+Chloroflexota_004,Chloroflexota,UBA4823,JAJZSS01,Fermenter – Anaerolineae,0,0,No,Medium,No,Medium,No,No,No,No,Medium,No,No,Low,No,No,Medium,Low,0,1,0,2,0,0,0,0,9,0,0,1,0,0,2,1
+Desulfobacterota_002,Desulfobacterota,Desulfomonilaceae,,Sulfate reducer,0,0,Low,Low,No,No,No,No,No,No,Medium,No,No,No,Medium,No,No,Low,2,1,0,0,0,0,0,0,6,0,0,0,3,0,0,1
+Desulfobacterota_B_001,Desulfobacterota_B,Binataceae,,Other / unassigned heterotroph,0,0,No,No,No,No,No,No,No,Low,Medium,No,No,No,No,Low,No,No,0,0,0,0,0,0,0,1,3,0,0,0,0,1,0,0
+Gemmatimonadota_001_1,Gemmatimonadota,JACORV01,Fen-1245,Other / unassigned heterotroph,2,1,Medium,High,No,No,Low,Low,High,Low,Medium,Low,No,No,Medium,Low,Low,Medium,2,4,0,0,5,1,3,1,6,1,0,0,2,2,1,1
+Hydromicrobium_001,Actinomycetota,Humimicrobiaceae,,Other / unassigned heterotroph,0,2,No,Medium,No,No,No,No,No,No,Medium,No,No,No,Low,No,No,No,0,2,0,0,0,0,0,0,2,0,0,0,1,0,0,0
+Jul24_10cm_Bin_20,Krumholzibacteriota,Krumholzibacteriaceae,SSS58A,Fermenter – other established lineages,0,52,No,No,No,Low,Low,Low,Low,No,High,No,No,No,Medium,No,No,No,0,0,0,1,1,2,1,0,24,0,0,0,2,0,0,0
+Jul24_10cm_Bin_6,Actinomycetota,Prado026,,Other / unassigned heterotroph,0,0,No,No,Low,No,No,Medium,No,No,Medium,Medium,No,No,Low,No,No,No,0,0,3,0,0,1,0,0,2,1,0,0,1,0,0,0
+Jul24_10cm_Bin_7,Chloroflexota,CSP1-4,CTSoil-043,Other / unassigned heterotroph,0,0,Medium,No,No,No,No,Medium,No,No,Medium,Low,No,No,No,No,No,No,1,0,0,0,0,1,0,0,6,2,0,0,0,0,0,0
+Jul24_20cm_Bin_15_1,Bacteroidota,UBA10428,JAFGPL01,Fermenter – Bacteroidales,15,106,High,High,High,High,High,No,Low,High,High,No,No,No,No,Medium,High,No,7,7,2,18,13,0,3,7,9,0,0,0,0,6,2,0
+Jul24_20cm_Bin_18,Chloroflexota,UBA4823,,Fermenter – Anaerolineae,0,0,Medium,Medium,No,No,No,No,No,Low,Medium,No,No,No,No,No,No,Low,2,1,0,0,0,0,0,1,12,0,0,0,0,0,0,1
+Jul24_20cm_Bin_22,Actinomycetota,RBG-13-55-18,Solincola,Other / unassigned heterotroph,0,0,No,No,No,Low,No,No,No,No,Medium,No,Low,No,No,Low,No,No,0,0,0,1,0,0,0,0,9,0,1,0,0,1,0,0
+Jul24_20cm_Bin_32,Actinomycetota,Humimicrobiaceae,JAQVEM01,Other / unassigned heterotroph,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,Medium,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+Jul24_20cm_Bin_4,4484-113,4484-113,,Putative fermenter – other uncultured anaerobes,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,10,0,0,0,0,0,0,0
+Jul24_20cm_Bin_53,Chloroflexota,UBA4823,FEB-25,Fermenter – Anaerolineae,0,0,No,Medium,Low,Low,Medium,No,Medium,No,Medium,No,Low,No,Low,Low,No,Low,0,1,1,2,2,0,1,0,8,0,1,0,1,1,0,1
+Jul24_30cm_Bin_17,Acidobacteriota,UBA8522,,Fermenter – other established lineages,1,1,Medium,No,Low,Medium,Medium,No,Low,Medium,Medium,Medium,No,No,Low,Medium,No,Medium,4,0,1,1,4,0,1,6,13,1,0,0,1,5,0,1
+Jul24_30cm_Bin_23,Bacteroidota,VadinHA17,SR-FBR-E99,Fermenter – Bacteroidales,12,28,High,Medium,Medium,High,Medium,No,Medium,Medium,High,High,Low,Medium,Medium,Medium,No,High,6,3,1,7,8,0,3,3,13,2,0,1,4,7,0,1
+Jul24_30cm_Bin_3,Pseudomonadota,Gallionellaceae,Gallionella,Fe(II) oxidizer,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Jul24_30cm_Bin_34,Desulfobacterota,B25-G16,B25-G16,Sulfate reducer,0,0,No,Low,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Jul24_30cm_Bin_50,Bacteroidota,VadinHA17,LD21,Fermenter – Bacteroidales,14,22,Low,High,Low,High,Medium,No,Medium,Medium,High,No,No,Low,Medium,Medium,Medium,Medium,4,3,2,3,8,0,6,9,9,0,0,1,2,9,2,1
+Jul24_30cm_Bin_51,Chloroflexota,RBG-16-60-22,W425,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Jul25_TRAP_BET_A3_Bin_3_fix,Pseudomonadota,Enterobacteriaceae,Morganella,Fermenter – Enterobacteriaceae (facultative),0,0,Low,No,No,No,No,Low,No,No,Medium,No,No,No,No,No,No,No,1,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0
+Jul25_TRAP_BET_A3_Bin_5_fix,Spirochaetota,Sphaerochaetaceae,UBA6084,Fermenter – other established lineages,0,0,No,No,No,Medium,Medium,No,No,Medium,Medium,No,No,No,No,Medium,No,No,0,0,0,3,1,0,0,2,3,0,0,0,0,1,0,0
+Jul25_TRAP_BET_A6_Bin_9_fix,Desulfobacterota_I,Desulfovibrionaceae,Halodesulfovibrio,Sulfate reducer,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+Jul25_TRAP_TMA_B5_Bin_2_fix,Spirochaetota,Sphaerochaetaceae,Sphaerochaeta,Fermenter – other established lineages,0,0,Low,No,No,Low,Medium,No,No,Medium,No,No,No,No,No,Medium,No,Low,1,0,0,5,2,0,0,4,0,0,0,0,0,3,0,1
+Jun23_10_cm_Bin_26,Chloroflexota,BS750m-G39,E44-bin88,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+Jun23_10_cm_Bin_28,Atribacterota,34-128,34-128,Fermenter – other established lineages,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Jun23_10_cm_Bin_34,Planctomycetota,Anaerobacaceae,JAFGPS01,Fermenter – other established lineages,0,0,Medium,Medium,No,Low,Low,No,Low,Medium,Medium,No,No,No,No,Low,Medium,Low,2,2,0,7,8,0,2,4,8,0,0,0,0,1,2,1
+Jun23_10_cm_Bin_35,Desulfobacterota,Desulfatiglandaceae,4484-190-2,Sulfate reducer,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,Low,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,1,0,0
+Jun23_10_cm_Bin_41,Nitrospirota,SM23-35,DASPRG01,Sulfate reducer,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Jun23_10_cm_Bin_43,Planctomycetota,Anaerobacaceae,RBG-13-46-10,Fermenter – other established lineages,0,0,Low,Low,Low,Low,Medium,No,Low,Low,High,No,No,No,No,Medium,Medium,No,4,4,1,16,8,0,1,4,8,0,0,0,0,10,4,0
+Jun23_10_cm_Bin_48,Chloroflexota,E44-bin32,E44-bin32,Fermenter – Anaerolineae,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,Low,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,1
+Jun23_10_cm_Bin_7,Bacteroidota,UBA10428,G020354785,Fermenter – Bacteroidales,30,136,High,High,Low,High,High,No,Medium,Medium,High,No,No,High,Medium,High,High,No,8,8,1,4,3,0,4,2,9,0,0,4,1,2,2,0
+Jun23_10_cm_Bin_70,Planctomycetota,UBA12454,GWC2-45-44,Fermenter – other established lineages,0,0,No,Medium,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,1,0,0,0,0,0,0,5,0,0,0,0,0,0,0
+Jun23_10_cm_Bin_73,Chloroflexota,CSP1-4,Fen-1039,Other / unassigned heterotroph,0,0,No,Medium,No,No,Low,No,No,No,Medium,Low,No,No,No,No,No,No,0,1,0,0,2,0,0,0,1,1,0,0,0,0,0,0
+Jun23_10_cm_Bin_77,Bacteroidota,SM23-62,LJUQ01,Fermenter – Bacteroidales,11,80,High,Low,Low,Low,Medium,No,Medium,Medium,High,Low,No,Low,Medium,Medium,No,Low,11,2,5,1,7,0,1,4,15,0,0,1,2,3,0,1
+Jun23_20_cm_Bin_10,Pseudomonadota,Thiobacillaceae,Thiobacillus,S oxidizer / chemolithotrophic denitrifier,0,0,No,Low,No,No,No,No,No,No,Low,No,No,No,No,No,No,No,0,1,0,0,0,0,0,0,5,0,0,0,0,0,0,0
+Jun23_20_cm_Bin_11,Chloroflexota,UBA2200,,Fermenter – Anaerolineae,0,0,No,No,Medium,Low,Low,No,No,No,Medium,Low,No,No,No,No,No,No,0,0,1,2,1,0,0,0,15,1,0,0,0,0,0,0
+Jun23_20_cm_Bin_12,Desulfobacterota,0-14-0-80-60-11,JBGSLA01,Sulfate reducer,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,Low,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Jun23_20_cm_Bin_13,Pseudomonadota,CALZJG01,JARRQJ01,Other / unassigned heterotroph,0,0,No,No,No,No,No,No,No,No,Medium,Low,No,No,No,No,No,No,0,0,0,0,0,0,0,0,3,1,0,0,0,0,0,0
+Jun23_20_cm_Bin_14,Chloroflexota,JALHUB01,JALHUB01,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,No,No,No,No,Low,Medium,Low,No,No,No,No,No,No,0,0,0,0,0,0,0,1,3,1,0,0,0,0,0,0
+Jun23_20_cm_Bin_15,Patescibacteriota,UBA12075,,Putative fermenter – DPANN / CPR symbionts,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+Jun23_20_cm_Bin_22,Spirochaetota,DRHE01,JAFGQJ01,Fermenter – other established lineages,0,0,No,No,No,No,Medium,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+Jun23_20_cm_Bin_23,Acidobacteriota,UBA7541,Palsa-295,Other / unassigned heterotroph,0,0,No,Medium,No,No,No,Medium,No,No,Medium,Low,No,No,No,No,No,No,0,1,0,0,0,1,0,0,2,2,0,0,0,0,0,0
+Jun23_20_cm_Bin_26,Pseudomonadota,Gallionellaceae,Gallionella,Fe(II) oxidizer,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Jun23_20_cm_Bin_27,Pseudomonadota,Methyloligellaceae,Methyloceanibacter,Aerobic methanotroph/methylotroph (facultative),0,0,No,No,No,Low,No,No,No,No,Medium,Low,Low,Low,No,No,No,Low,0,0,0,1,0,0,0,0,4,1,1,1,0,0,0,1
+Jun23_20_cm_Bin_28,Chloroflexota,E44-bin32,DAIRVC01,Fermenter – Anaerolineae,0,0,No,No,Medium,No,No,No,No,No,Medium,No,No,No,Low,No,No,Medium,0,0,1,0,0,0,0,0,6,0,0,0,1,0,0,1
+Jun23_20_cm_Bin_30_1,Nitrospirota,SM23-35,RBG-13-39-12,Sulfate reducer,0,0,No,No,No,No,No,No,No,No,Medium,Low,No,No,No,No,No,No,0,0,0,0,0,0,0,0,5,1,0,0,0,0,0,0
+Jun23_20_cm_Bin_34,Chloroflexota,CSP1-4,JALYGJ01,Other / unassigned heterotroph,0,0,No,No,No,No,No,No,No,No,Medium,Low,Low,No,No,No,No,No,0,0,0,0,0,0,0,0,12,1,1,0,0,0,0,0
+Jun23_20_cm_Bin_35,Acidobacteriota,RBG-16-66-30,DATKJS01,Fermenter – other established lineages,0,0,Low,No,No,Low,Medium,No,Low,Medium,Medium,Low,No,No,No,Medium,No,No,2,0,0,1,10,0,1,6,10,1,0,0,0,6,0,0
+Jun23_20_cm_Bin_36,Planctomycetota,Anaerobacaceae,,Fermenter – other established lineages,0,0,Low,Medium,Low,Low,Low,No,Low,Medium,Medium,No,No,No,No,Low,No,No,11,4,4,8,3,0,1,4,14,0,0,0,0,4,0,0
+Jun23_20_cm_Bin_5,Chloroflexota,AB-539-J10,RBG-13-51-36,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0
+Jun23_20_cm_Bin_50,Blakebacterota,,,Putative fermenter – other uncultured anaerobes,0,7,Low,No,No,No,Medium,No,Low,Medium,High,No,No,No,Medium,Low,No,No,2,0,0,0,5,0,1,1,12,0,0,0,2,2,0,0
+Jun23_20_cm_Bin_55,Atribacterota,34-128,34-128,Fermenter – other established lineages,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Jun23_20_cm_Bin_56,Chloroflexota,RBG-16-60-22,JBFYTX01,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0
+Jun23_20_cm_Bin_6,CAIJMQ01,CAIJMQ01,CAIJMQ01,Putative fermenter – other uncultured anaerobes,0,0,No,Low,Low,No,Medium,No,No,No,Medium,No,No,No,No,Low,No,No,0,4,1,0,3,0,0,0,2,0,0,0,0,1,0,0
+Jun23_20_cm_Bin_62,Planctomycetota,Anaerobacaceae,CS2-K091,Fermenter – other established lineages,0,0,Low,Low,Low,Low,Medium,Medium,Low,Medium,Medium,No,No,No,Medium,Low,Medium,Low,1,3,1,7,10,1,1,3,13,0,0,0,2,10,3,3
+Jun23_20_cm_Bin_64,Desulfobacterota,RBG-16-54-18,JAFGNJ01,Putative fermenter – other uncultured anaerobes,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Jun23_20_cm_Bin_7,Electryoneota,DYHQ01,,Putative fermenter – other uncultured anaerobes,0,59,No,No,No,No,No,No,No,No,High,No,No,No,Medium,No,Low,No,0,0,0,0,0,0,0,0,29,0,0,0,1,0,1,0
+Jun23_20_cm_Bin_74,Desulfobacterota,UBA3076,UBA3076,Sulfur disproportionator,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Jun23_20_cm_Bin_79,Actinomycetota,UBA11373,,Other / unassigned heterotroph,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0
+Jun23_20_cm_Bin_82,Chloroflexota,UBA4823,FEB-25,Fermenter – Anaerolineae,0,0,No,Medium,No,No,Medium,No,Medium,No,Medium,No,No,No,No,No,No,Low,0,1,0,0,3,0,1,0,13,0,0,0,0,0,0,1
+Jun23_30cm_Bin_1,Nitrospirota,UBA6898,JARRRD01,Sulfate reducer,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+Jun23_30cm_Bin_11,Planctomycetota,Anaerobacaceae,CAIYOL01,Fermenter – other established lineages,0,0,Low,Medium,No,Low,Medium,No,Low,No,Medium,No,No,No,No,Low,No,No,2,7,0,1,6,0,1,0,9,0,0,0,0,2,0,0
+Jun23_30cm_Bin_12,Zixibacteria,SM1-73,CAIVRH01,Putative fermenter – other uncultured anaerobes,0,34,No,No,No,No,No,No,No,No,High,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,24,0,0,0,0,0,0,0
+Jun23_30cm_Bin_31,Planctomycetota,Anaerobacaceae,JAFGPJ01,Fermenter – other established lineages,0,0,Low,Medium,Low,Low,Medium,Low,Low,Medium,Medium,No,No,Medium,Medium,Low,Medium,Low,4,6,2,5,12,1,5,6,12,0,0,2,3,15,3,3
+Jun23_30cm_Bin_38,Pseudomonadota,Methyloligellaceae,Methyloceanibacter,Aerobic methanotroph/methylotroph (facultative),0,0,Low,No,No,No,No,No,No,No,Medium,Low,Low,Low,No,No,No,No,1,0,0,0,0,0,0,0,4,2,1,1,0,0,0,0
+Jun23_30cm_Bin_44,Desulfobacterota,B25-G16,JADFWK01,Sulfate reducer,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0
+Jun23_30cm_Bin_49,Bacteroidota_A,UBA10030,,Fermenter – other established lineages,0,22,No,Medium,No,Medium,Medium,No,Medium,Medium,High,High,No,No,No,Low,Low,Medium,0,1,0,2,7,0,1,2,7,2,0,0,0,5,1,2
+Jun23_30cm_Bin_5,Bacteroidota_A,Ignavibacteriaceae,,Fermenter – other established lineages,0,180,High,High,Medium,High,High,Low,High,Low,High,Medium,No,Medium,No,Medium,No,No,15,7,2,11,10,1,6,1,13,2,0,2,0,3,0,0
+Jun23_30cm_Bin_7,Pseudomonadota,Sulfurifustaceae,Sulfuricaulis,S oxidizer / chemolithotrophic denitrifier,0,1,No,No,No,No,No,No,Medium,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,1,0,4,0,0,0,0,0,0,0
+Jun23_5_cm_Bin_1,Bacteroidota,VadinHA17,LD21,Fermenter – Bacteroidales,10,27,High,High,No,No,High,Low,Medium,Medium,High,No,No,Low,Medium,Medium,Low,No,8,4,0,0,8,1,2,6,10,0,0,1,2,7,1,0
+Jun23_5_cm_Bin_22,Chloroflexota,AB-539-J10,RBG-13-51-36,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Jun23_5_cm_Bin_32,Chloroflexota,BS750m-G39,E44-bin88,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Pseudomonadota_001_2,Actinomycetota,RBG-16-64-13,CAIQPS01,Other / unassigned heterotroph,0,3,No,No,No,No,Low,No,No,No,High,No,No,No,No,No,No,No,0,0,0,0,1,0,0,0,11,0,0,0,0,0,0,0
+Pseudomonadota_002,Pseudomonadota,SG8-39,JAABRB01,Other / unassigned heterotroph,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0
+Pseudomonadota_005,Pseudomonadota,Chromatiaceae,JARRNE01,Other / unassigned heterotroph,0,2,No,No,Low,Low,No,No,Low,No,Medium,Low,No,No,No,No,No,No,0,0,1,1,0,0,1,0,5,1,0,0,0,0,0,0
+Sep22_10cm_Bin_1,Bacteroidota_A,Ignavibacteriaceae,IGN3,Fermenter – other established lineages,0,83,Low,No,Medium,High,No,No,Medium,No,High,No,No,Low,No,No,Medium,Medium,1,0,1,1,0,0,4,0,15,0,0,1,0,0,1,1
+Sep22_10cm_Bin_12,Pseudomonadota,Methylomonadaceae,JAGXGJ01,Aerobic methane oxidizer (type I MOB),1,5,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+Sep22_10cm_Bin_14,Myxococcota,Fen-1088,Fen-1118,Other / unassigned heterotroph,0,0,Medium,Medium,Low,Low,Low,No,No,No,Medium,No,No,Medium,No,Medium,No,No,17,9,1,16,5,0,0,0,7,0,0,2,0,12,0,0
+Sep22_10cm_Bin_15,Chloroflexota,Villigracilaceae,Fen-1038,Fermenter – Anaerolineae,0,0,Medium,Medium,No,Medium,Low,No,Low,No,Medium,Medium,Low,No,Medium,No,No,Low,1,1,0,3,2,0,1,0,2,1,2,0,4,0,0,1
+Sep22_10cm_Bin_16,Desulfobacterota,B30-G6,,Sulfate reducer,0,1,No,No,No,No,No,No,No,No,High,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0
+Sep22_10cm_Bin_17,Chloroflexota,CSP1-4,,Other / unassigned heterotroph,0,0,No,Medium,No,No,No,No,No,No,Medium,Low,Low,No,No,No,No,No,0,1,0,0,0,0,0,0,9,2,1,0,0,0,0,0
+Sep22_20cm_Bin_14,Actinomycetota,Mycobacteriaceae,Mycobacterium,Other / unassigned heterotroph,0,0,Medium,No,No,No,No,No,No,No,Medium,No,No,No,Medium,No,No,No,1,0,0,0,0,0,0,0,5,0,0,0,2,0,0,0
+Sep22_20cm_Bin_15,Actinomycetota,UBA2241,CAIXSE01,Other / unassigned heterotroph,0,1,No,No,No,No,No,No,No,No,Medium,Low,No,No,No,No,No,No,0,0,0,0,0,0,0,0,4,2,0,0,0,0,0,0
+Sep22_20cm_Bin_16,Actinomycetota,UBA5794,,Other / unassigned heterotroph,0,0,No,No,No,No,Medium,No,No,Low,Medium,No,No,No,No,No,Medium,No,0,0,0,0,1,0,0,1,1,0,0,0,0,0,2,0
+Sep22_20cm_Bin_18,Desulfobacterota,HGW-15,JAFGDM01,Sulfate reducer,0,0,No,No,No,Medium,No,No,Low,No,Medium,No,No,No,No,No,No,No,0,0,0,1,0,0,1,0,8,0,0,0,0,0,0,0
+Sep22_20cm_Bin_26,Chloroflexota,E44-bin32,,Fermenter – Anaerolineae,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,Low,No,No,Low,0,0,0,0,0,0,0,0,3,0,0,0,1,0,0,1
+Sep22_20cm_Bin_27,Chloroflexota,UBA4823,JAGUYW01,Fermenter – Anaerolineae,0,0,Medium,Medium,Low,Low,Medium,Medium,Medium,No,Medium,No,Low,Low,Low,Low,No,Low,1,2,1,2,3,1,1,0,17,0,1,1,1,2,0,2
+Sep22_20cm_Bin_28,Myxococcota_A,PR03,,Other / unassigned heterotroph,0,0,Low,No,No,No,Low,No,Low,No,High,No,No,No,No,No,No,No,1,0,0,0,1,0,1,0,6,0,0,0,0,0,0,0
+Sep22_20cm_Bin_33,Pseudomonadota,Azotimanducaceae,DATJGR01,Other / unassigned heterotroph,0,0,No,No,No,Low,No,Low,No,Low,Medium,No,No,No,No,No,No,No,0,0,0,1,0,1,0,1,3,0,0,0,0,0,0,0
+Sep22_20cm_Bin_34,Chloroflexota,Villigracilaceae,UBA877,Fermenter – Anaerolineae,0,0,Medium,No,Low,Low,Medium,No,Medium,Medium,Medium,No,Low,Low,Low,Medium,No,Low,1,0,1,1,3,0,4,1,4,0,1,1,1,3,0,1
+Sep22_20cm_Bin_35_1,Pseudomonadota,SG8-39,DAHVFK01,Other / unassigned heterotroph,0,0,No,No,No,Low,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,1,0,0,0,0,3,0,0,0,0,0,0,0
+Sep22_20cm_Bin_36,Actinomycetota,70-9,VAYN01,Other / unassigned heterotroph,0,0,Low,No,Low,No,No,No,No,No,Medium,No,No,No,Medium,Low,No,No,1,0,3,0,0,0,0,0,5,0,0,0,2,1,0,0
+Sep22_20cm_Bin_37,Chloroflexota,RBG-16-64-43,JAFGKK01,Fermenter – Anaerolineae,0,0,Medium,Medium,Low,No,Medium,No,No,No,Medium,Low,No,No,Low,Low,No,Low,2,3,2,0,4,0,0,0,5,1,0,0,1,1,0,1
+Sep22_20cm_Bin_41,Bacteroidota,VadinHA17,LD21,Fermenter – Bacteroidales,5,18,High,Medium,No,Medium,High,Medium,Low,No,High,No,No,No,No,High,No,No,2,2,0,2,7,1,1,0,9,0,0,0,0,11,0,0
+Sep22_20cm_Bin_44,Desulfobacterota,HGW-15,JAFGDM01,Sulfate reducer,0,2,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,6,0,0,0,0,0,0,0
+Sep22_20cm_Bin_46,Bacteroidota,SM23-62,SM23-62,Fermenter – Bacteroidales,23,119,High,Medium,Low,High,High,No,Medium,High,High,No,No,High,High,Medium,Medium,High,8,4,2,23,12,0,3,9,10,0,0,2,2,8,1,1
+Sep22_20cm_Bin_49_1,Pseudomonadota,Xanthobacteraceae,Rhodoplanes,Denitrifier (heterotrophic),0,0,No,No,No,No,No,No,Low,No,Medium,Low,No,No,No,No,No,No,0,0,0,0,0,0,1,0,3,2,0,0,0,0,0,0
+Sep22_20cm_Bin_53,Acidobacteriota,UBA8522,UBA8522,Fermenter – other established lineages,0,0,No,No,No,Low,Medium,Low,Low,Medium,Medium,Low,No,No,No,Low,No,Low,0,0,0,1,5,1,1,8,6,1,0,0,0,5,0,1
+Sep22_20cm_Bin_73,Pseudomonadota,Methyloligellaceae,Methyloceanibacter,Aerobic methanotroph/methylotroph (facultative),0,0,No,No,No,No,No,No,No,No,Medium,Low,Medium,No,No,No,No,No,0,0,0,0,0,0,0,0,10,1,1,0,0,0,0,0
+Sep22_20cm_Bin_75,Chloroflexota,Aggregatilineaceae,,Fermenter – Anaerolineae,0,0,Low,Medium,No,Low,Low,Medium,Low,Low,Medium,No,Medium,No,Medium,Medium,No,Low,1,1,0,2,3,1,1,2,9,0,1,0,3,2,0,1
+Sep22_30cm_Bin_18,Bacteroidota,SM23-62,LJUQ01,Fermenter – Bacteroidales,14,106,High,High,Medium,High,High,No,Medium,Medium,High,Medium,No,High,Medium,Medium,No,Medium,11,4,3,13,9,0,3,10,15,1,0,2,1,7,0,2
+Sep22_30cm_Bin_23,Nitrospirota,SM23-35,JACAEY01,Sulfate reducer,0,0,No,No,No,No,No,No,No,No,Medium,Low,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,1,0,0,0,0,0,0
+Sep22_30cm_Bin_29_1,Chloroflexota,Villigracilaceae,UBA877,Fermenter – Anaerolineae,0,2,No,Medium,Low,Medium,Low,No,Medium,Low,High,Medium,No,Low,No,Medium,No,Low,0,1,1,4,5,0,1,2,6,1,0,1,0,4,0,3
+Sep22_30cm_Bin_32,Acidobacteriota,UBA8522,,Fermenter – other established lineages,0,0,Low,No,Low,Medium,Low,No,Low,Medium,Medium,No,No,No,No,Medium,Low,Medium,2,0,1,1,4,0,1,11,11,0,0,0,0,6,1,3
+Sep22_30cm_Bin_4,Bacteroidota,VadinHA17,LD21,Fermenter – Bacteroidales,3,12,Low,Medium,No,Medium,High,No,Low,Medium,High,No,No,No,No,Medium,No,No,1,2,0,5,4,0,1,4,5,0,0,0,0,2,0,0
+Sep22_30cm_Bin_75,Omnitrophota,Velamenicoccaceae,,Putative fermenter – other uncultured anaerobes,0,0,No,No,No,No,No,No,No,No,Medium,No,No,Medium,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,6,0,0,0,0
+Sep22_5cm_Bin_10,Pseudomonadota,CALZJG01,JARRQJ01,Other / unassigned heterotroph,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0
+Sep22_5cm_Bin_15,Pseudomonadota,SG8-39,2-12-FULL-64-23,Other / unassigned heterotroph,0,0,No,No,No,Low,No,No,No,No,No,Low,No,No,No,Low,No,No,0,0,0,1,0,0,0,0,0,1,0,0,0,1,0,0
+Sep22_5cm_Bin_16,Acidobacteriota,Thermoanaerobaculaceae,JBFMCD01,Other / unassigned heterotroph,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0
+Sep22_5cm_Bin_18,Bacteroidota_A,Ignavibacteriaceae,DATFVA01,Fermenter – other established lineages,0,159,Medium,No,No,Medium,No,Low,Low,No,High,Low,No,No,Medium,No,No,No,1,0,0,1,0,1,2,0,20,1,0,0,2,0,0,0
+Sep22_5cm_Bin_20,Pseudomonadota,SZUA-152,,Other / unassigned heterotroph,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0
+Sep22_5cm_Bin_21,Chloroflexota,Villigracilaceae,Fen-1038,Fermenter – Anaerolineae,0,0,No,No,No,No,No,No,No,No,Medium,No,Low,No,No,No,No,Low,0,0,0,0,0,0,0,0,3,0,1,0,0,0,0,1
+Sep22_5cm_Bin_22,Bacteroidota,VadinHA17,LD21,Fermenter – Bacteroidales,8,16,Low,High,No,High,High,No,Low,High,High,No,No,Low,Medium,Medium,No,No,2,4,0,10,7,0,3,6,7,0,0,1,2,7,0,0
+Sep22_5cm_Bin_23,Chloroflexota,Villigracilaceae,UBA877,Fermenter – Anaerolineae,0,0,No,Low,Low,Medium,Medium,No,Medium,No,Medium,Medium,No,Low,No,Medium,No,Medium,0,1,2,2,4,0,1,0,7,2,0,1,0,2,0,2
+Sep22_5cm_Bin_27,Actinomycetota,RAAP-2,RAAP-2,Other / unassigned heterotroph,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Sep24_10cm_Bin_16,Acidobacteriota,RBG-16-66-30,RBG-16-66-30,Fermenter – other established lineages,0,0,Low,No,No,Low,Medium,No,Low,Medium,Medium,Low,No,No,No,Medium,No,Low,1,0,0,1,6,0,1,6,10,2,0,0,0,7,0,1
+Sep24_10cm_Bin_33,Desulfobacterota,SG8-13,JARFQH01,Sulfate reducer,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Sep24_10cm_Bin_37,Bacteroidota_A,Ignavibacteriaceae,IGN3,Fermenter – other established lineages,0,66,Low,Medium,No,High,Medium,Medium,Medium,No,High,No,No,No,No,Low,No,No,4,4,0,3,5,2,6,0,9,0,0,0,0,3,0,0
+Sep24_10cm_Bin_40,Campylobacterota,Sulfurimonadaceae,CAITKP01,S oxidizer / chemolithotrophic denitrifier,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+Sep24_10cm_Bin_44,Desulfobacterota,UBA5619,UBA5619,Syntroph / secondary fermenter,0,1,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Sep24_20cm_Bin_10,Chloroflexota,UBA4823,FEB-25,Fermenter – Anaerolineae,0,1,No,Medium,No,No,Low,No,Medium,No,Medium,No,No,Low,Low,No,No,Low,0,1,0,0,2,0,2,0,8,0,0,1,1,0,0,1
+Sep24_20cm_Bin_23,JABMQX01,JABMQX01,,Putative fermenter – other uncultured anaerobes,0,0,Low,Medium,Low,Low,Medium,Medium,Low,Low,High,No,No,No,Medium,Medium,Medium,Low,2,4,1,9,9,1,1,3,16,0,0,0,2,10,4,1
+Sep24_20cm_Bin_26,Chloroflexota,E44-bin32,DYJB01,Fermenter – Anaerolineae,0,0,No,No,Low,Low,Medium,No,Medium,No,Medium,No,No,No,No,No,No,Low,0,0,1,1,1,0,2,0,5,0,0,0,0,0,0,1
+Sep24_20cm_Bin_30,Chloroflexota,UBA2162,MGML01,Putative fermenter/heterotroph – Dehalococcoidia,0,0,No,Low,No,No,Low,No,No,No,Medium,No,Medium,No,No,Low,No,No,0,2,0,0,3,0,0,0,2,0,1,0,0,1,0,0
+Sep24_20cm_Bin_32,Planctomycetota,Anaerobacaceae,G020352215,Fermenter – other established lineages,0,1,Low,Low,No,Low,Medium,Low,Low,Low,Medium,No,No,Low,No,Medium,No,Low,3,1,0,2,5,1,1,1,3,0,0,1,0,8,0,1
+Sep24_20cm_Bin_36,Zixibacteria,SM1-73,CAIVRH01,Putative fermenter – other uncultured anaerobes,0,36,No,No,No,Low,No,No,No,No,High,No,No,No,No,No,No,No,0,0,0,1,0,0,0,0,26,0,0,0,0,0,0,0
+Sep24_20cm_Bin_39,Calditrichota,RBG-13-44-9,,Fermenter – other established lineages,0,62,No,No,Medium,Low,No,No,Low,Low,High,No,Low,No,No,No,No,No,0,0,1,1,0,0,1,2,19,0,1,0,0,0,0,0
+Sep24_20cm_Bin_40,Chloroflexota,UBA4823,JAJZSS01,Fermenter – Anaerolineae,0,0,Low,Low,No,Low,Low,Medium,Medium,Low,Medium,No,Low,No,No,No,No,Low,1,1,0,1,1,1,1,1,8,0,1,0,0,0,0,1
+Sep24_20cm_Bin_6,Desulfobacterota,B25-G16,B25-G16,Sulfate reducer,0,0,No,No,No,Low,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,1,0,0,0,0,2,0,0,0,0,0,0,0
+Sep24_20cm_Bin_69,Desulfobacterota,RBG-16-54-18,JAFGNJ01,Putative fermenter – other uncultured anaerobes,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Sep24_20cm_Bin_7,Marinisomatota,UBA2242,,Fermenter – other established lineages,0,63,High,High,No,Medium,Medium,No,Medium,No,High,No,No,No,No,Medium,No,Low,2,7,0,5,4,0,3,0,11,0,0,0,0,3,0,1
+Sep24_20cm_Bin_71,Desulfobacterota,C00003060,DAOUZN01,Sulfate reducer,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0
+Sep24_5cm_Bin_10,Acidobacteriota,Thermoanaerobaculaceae,RBG-13-68-16,Other / unassigned heterotroph,0,0,No,No,No,Low,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,1,0,0,0,0,2,0,0,0,0,0,0,0
+Sep24_5cm_Bin_11_1,Bacteroidota_A,Ignavibacteriaceae,FEN-1297,Fermenter – other established lineages,0,74,Medium,No,No,No,No,Medium,Medium,No,High,Medium,No,No,Low,No,No,No,3,0,0,0,0,1,2,0,9,1,0,0,1,0,0,0
+Sep24_5cm_Bin_12,Campylobacterota,Sulfurovaceae,BN30871,S oxidizer / chemolithotrophic denitrifier,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Sep24_5cm_Bin_14,Bacteroidota,VadinHA17,LD21,Fermenter – Bacteroidales,7,24,Medium,No,Low,Low,High,Low,Medium,Medium,High,No,No,Low,Low,Medium,No,No,7,0,1,1,9,1,4,7,10,0,0,1,1,7,0,0
+Sep24_5cm_Bin_30,Desulfobacterota,HGW-15,JAFGDM01,Sulfate reducer,0,0,No,No,No,No,No,No,No,Low,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,1,5,0,0,0,0,0,0,0
+Sep24_5cm_Bin_34,Pseudomonadota,Methyloligellaceae,Methyloceanibacter,Aerobic methanotroph/methylotroph (facultative),0,0,No,No,No,No,No,No,No,No,Medium,No,Low,No,No,No,No,No,0,0,0,0,0,0,0,0,7,0,1,0,0,0,0,0
+Sep24_5cm_Bin_7,Bacteroidota,Bacteroidaceae,JALNVG01,Fermenter – Bacteroidales,20,0,Medium,Medium,Medium,High,High,No,High,High,Medium,Low,Medium,No,High,High,No,No,1,5,1,10,7,0,6,5,8,1,1,0,9,11,0,0
+Unknown_Bacteria_009,Pseudomonadota,Methyloligellaceae,Methyloceanibacter,Aerobic methanotroph/methylotroph (facultative),0,0,Low,No,No,No,No,No,No,No,Medium,No,Medium,No,No,No,No,Low,1,0,0,0,0,0,0,0,3,0,2,0,0,0,0,1
+3300085504_s1,Halobacteriota,Methanomicrobiaceae,,Methanogen – hydrogenotrophic,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0
+3300085504_s115,Halobacteriota,Methanospirillaceae,Methanoregula,Methanogen – hydrogenotrophic,0,0,No,No,No,Low,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+3300085504_s36,Halobacteriota,Methanospirillaceae,UBA467,Methanogen – hydrogenotrophic,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+3300085504_s99,Halobacteriota,Methanotrichaceae,Methanocrinis,Methanogen – acetoclastic,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0
+3300085505_s17,Nanobdellota,SM23-78,SM23-78,Putative fermenter – DPANN / CPR symbionts,0,0,No,No,No,Low,No,No,No,No,Low,No,No,No,No,No,No,No,0,0,0,6,0,0,0,0,1,0,0,0,0,0,0,0
+3300085505_s22,Halobacteriota,Methanospirillaceae,Methanolinea_B,Methanogen – hydrogenotrophic,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3300085505_s27,Halobacteriota,Methanospirareceae,QENH01,Anaerobic methane/alkane oxidizer (ANME-1-related),0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,Low,No,Low,0,0,0,0,0,0,0,0,8,0,0,0,0,1,0,2
+3300085506_s69,Aenigmatarchaeota,Aenigmatarchaeaceae,JAFGAZ01,Putative fermenter – DPANN / CPR symbionts,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3300085507_s100,Halobacteriota,Methanosarcinaceae,Methanosarcina,Methanogen – acetoclastic/methylotrophic (Methanosarcina),0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,6,0,0,0,0,0,0,0
+3300085507_s114,Nanobdellota,GW2011-AR1,MWBV01,Putative fermenter – DPANN / CPR symbionts,0,0,No,No,No,No,No,No,No,No,Low,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+3300085507_s117,Aenigmatarchaeota,QMZP01,DAOVFN01,Putative fermenter – DPANN / CPR symbionts,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3300085507_s49,Thermoproteota,Bathycorpusculaceae,SG8-32-3,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,No,No,No,No,No,Low,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+3300085508_s95,Asgardarchaeota,Thorarchaeaceae,,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0
+3300085511_s3,Aenigmatarchaeota,QMZP01,JAPLVB01,Putative fermenter – DPANN / CPR symbionts,0,0,Low,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+3300085512_s106,Halobacteriota,Methanospirillaceae,Methanoregula,Methanogen – hydrogenotrophic,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+3300085512_s19,Halobacteriota,Methanotrichaceae,Methanothrix,Methanogen – acetoclastic,0,0,No,No,No,No,No,No,Low,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,1,0,6,0,0,0,0,0,0,0
+3300085512_s7,Thermoplasmatota,DHVEG-1,JARYMC01,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,Low,No,No,No,No,Medium,No,No,No,No,No,Low,No,0,0,0,1,0,0,0,0,15,0,0,0,0,0,1,0
+3300085512_s91,Methanobacteriota,Methanobacteriaceae,Methanobacterium_B,Methanogen – hydrogenotrophic,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0
+3300085512_s93,Aenigmatarchaeota,QMZS01,JAFGCN01,Putative fermenter – DPANN / CPR symbionts,0,0,No,No,No,No,No,No,No,No,Low,Low,No,No,No,No,No,No,0,0,0,0,0,0,0,0,4,1,0,0,0,0,0,0
+3300085553_s0,Thermoproteota,Bathycorpusculaceae,DASPTR01,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,Low,No,No,0,0,0,0,0,0,0,0,3,0,0,0,0,1,0,0
+3300085553_s12,Halobacteriota,Methanospirareceae,QENH01,Anaerobic methane/alkane oxidizer (ANME-1-related),0,1,No,No,No,No,No,No,No,No,Medium,No,No,No,Low,No,No,No,0,0,0,0,0,0,0,0,6,0,0,0,1,0,0,0
+3300085553_s24,Thermoproteota,Bathycorpusculaceae,SG8-32-3,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3300085553_s49,Thermoproteota,TCS64,,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+3300085555_s12,Thermoplasmatota,DHVEG-1,JBFYMG01,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,Low,No,No,No,No,No,No,No,Medium,No,No,No,No,No,Low,No,1,0,0,0,0,0,0,0,23,0,0,0,0,0,1,0
+3300085558_s11,Thermoplasmatota,DHVEG-1,JARYMC01,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,Low,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,1,0,0,0,0,19,0,0,0,0,0,0,0
+3300085558_s93,Halobacteriota,Methanotrichaceae,Methanothrix,Methanogen – acetoclastic,0,0,No,No,No,No,No,No,No,No,High,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+3300085559_s15,Asgardarchaeota,SOKP01,SOKP01,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,No,No,Medium,No,Medium,Medium,No,No,No,No,No,No,Low,0,0,0,0,0,1,0,1,3,0,0,0,0,0,0,1
+3300085567_s26,Asgardarchaeota,Thorarchaeaceae,MP8T-1,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+3300085582_s3,Thermoplasmatota,DHVEG-1,JAFGDG01,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,Low,No,No,No,No,Medium,No,No,No,No,No,Low,No,0,0,0,1,0,0,0,0,16,0,0,0,0,0,1,0
+3300085582_s56,Micrarchaeota,Bilamarchaeaceae,Bilamarchaeum,Putative fermenter – DPANN / CPR symbionts,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3300087037_s33,Nanobdellota,PXDW01,PXDW01,Putative fermenter – DPANN / CPR symbionts,0,0,No,No,No,No,No,No,No,Low,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+3300087242_s1,Thermoproteota,Bathycorpusculaceae,SG8-32-3,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0
+3300087242_s12,Thermoplasmatota,DHVEG-1,SM1-50,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,40,0,0,0,0,0,0,0
+3300087242_s83,Halobacteriota,Methanospirareceae,JACGMN01,Anaerobic methane/alkane oxidizer (ANME-1-related),0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Chloroflexota_011_1,Thermoproteota,SOJC01,GCA-020352645,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,Low,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,1,0,0,0,0,0,5,0,0,0,0,0,0,0
+Jul24_10cm_Bin_13,Halobacteriota,Methanospirillaceae,Methanoregula,Methanogen – hydrogenotrophic,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+Jul24_10cm_Bin_4,Halobacteriota,Methanotrichaceae,Methanothrix,Methanogen – acetoclastic,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,7,0,0,0,0,0,0,0
+Jul24_10cm_Bin_9,Thermoplasmatota,DHVEG-1,SM1-50,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,38,0,0,0,0,0,0,0
+Jul24_20cm_Bin_17,Thermoplasmatota,DHVEG-1,SM1-50,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,37,0,0,0,0,0,0,0
+Jul24_5cm_Bin_2,Halobacteriota,Methanosarcinaceae,Methanosarcina,Methanogen – acetoclastic/methylotrophic (Methanosarcina),0,0,No,No,No,No,No,No,No,Low,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,1,9,0,0,0,0,0,0,0
+Jul25_TRAP_BET_A6_Bin_5_fix,Halobacteriota,Methanospirillaceae,Methanospirillum,Methanogen – hydrogenotrophic,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,5,0,0,0,0,0,0,0
+Jul25_TRAP_BET_A6_Bin_6_fix,Halobacteriota,Methanocorpusculaceae,Methanocorpusculum,Methanogen – hydrogenotrophic,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+Jul25_TRAP_TMA_B5_Bin_1_fix,Halobacteriota,Methanomicrobiaceae,Methanomicrobium,Methanogen – hydrogenotrophic,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Jul25_TRAP_TMA_B5_Bin_5_fix,Methanobacteriota,Methanobacteriaceae,Methanobacterium,Methanogen – hydrogenotrophic,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Jun23_10_cm_Bin_11,Asgardarchaeota,Thorarchaeaceae,MP8T-1,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,9,0,0,0,0,0,0,0
+Jun23_10_cm_Bin_57,Asgardarchaeota,SOKP01,SOKP01,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,1,No,No,No,No,Low,Medium,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,1,1,0,0,2,0,0,0,0,0,0,0
+Jun23_20_cm_Bin_16,Thermoproteota,Bathycorpusculaceae,Bathycorpusculum,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,Low,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Jun23_20_cm_Bin_38,Thermoproteota,Bathycorpusculaceae,Bathycorpusculum,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Jun23_20_cm_Bin_66,Asgardarchaeota,SOKP01,LW40-45,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,Low,Medium,Medium,No,Low,Medium,No,No,No,No,Medium,No,No,0,0,0,1,3,1,0,1,5,0,0,0,0,6,0,0
+Jun23_30cm_Bin_18,Nanobdellota,GW2011-AR1,JAAOYK01,Putative fermenter – DPANN / CPR symbionts,0,0,No,No,No,No,No,No,No,Low,Low,No,No,No,No,No,No,No,0,0,0,0,0,0,0,1,2,0,0,0,0,0,0,0
+Jun23_30cm_Bin_19,Thermoproteota,Bathycorpusculaceae,A05DMB-2,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Sep22_10cm_Bin_4,Thermoplasmatota,DHVEG-1,SM1-50,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,39,0,0,0,0,0,0,0
+Sep22_20cm_Bin_43_1,Thermoproteota,Bathyarchaeaceae,Bathyarchaeum,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,Low,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0
+Sep22_20cm_Bin_52_1,Thermoproteota,Bathyarchaeaceae,Bathyarchaeum,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,Low,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,1,0,0,0,0,2,0,0,0,0,0,0,0
+Sep22_20cm_Bin_58_1,Thermoproteota,TCS64,RBG-16-57-9,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Sep22_20cm_Bin_70,Asgardarchaeota,Thorarchaeaceae,MP8T-1,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,1,No,No,No,No,No,No,No,No,Medium,No,No,No,Low,No,No,No,0,0,0,0,0,0,0,0,6,0,0,0,1,0,0,0
+Sep24_10cm_Bin_27,Thermoproteota,Bathycorpusculaceae,Bathycorpusculum,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+Sep24_10cm_Bin_41,Thermoproteota,Bathycorpusculaceae,Bathycorpusculum,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Sep24_10cm_Bin_7,Halobacteriota,Methanospirillaceae,Methanoregula,Methanogen – hydrogenotrophic,0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Sep24_20cm_Bin_25,Nanobdellota,JAGWAF01,JAFGCE01,Putative fermenter – DPANN / CPR symbionts,0,0,No,No,No,No,No,No,No,No,Low,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0
+Sep24_20cm_Bin_28,Methanobacteriota,Methanobacteriaceae,Methanobacterium_A,Methanogen – hydrogenotrophic,0,1,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,Low,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,1
+Sep24_20cm_Bin_33,Asgardarchaeota,SOKP01,SOKP01,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,No,Medium,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,1,0,0,0,3,0,0,0,0,0,0,0
+Sep24_20cm_Bin_34,Thermoplasmatota,DHVEG-1,SG8-52-3,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,Medium,No,No,Low,No,No,No,No,Medium,No,No,No,No,No,No,No,2,0,0,1,0,0,0,0,42,0,0,0,0,0,0,0
+Sep24_20cm_Bin_41,Micrarchaeota,Bilamarchaeaceae,,Putative fermenter – DPANN / CPR symbionts,0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Sep24_20cm_Bin_63,Thermoproteota,Bathycorpusculaceae,JAOZHU01,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0
+Sep24_20cm_Bin_78,Thermoproteota,Bathycorpusculaceae,Bathycorpusculum,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Sep24_20cm_Bin_79,Thermoproteota,Bathycorpusculaceae,Bathycorpusculum,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,No,No,No,No,No,Medium,No,No,No,No,No,No,No,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Sep24_20cm_Bin_81,Asgardarchaeota,Thorarchaeaceae,MP8T-1,"Putative fermenter/organic-C degrader – archaea (Bathy-, Asgard, Thermoplasmatota)",0,0,No,No,No,No,No,No,No,No,Medium,No,Low,Low,No,No,No,No,0,0,0,0,0,0,0,0,9,0,1,1,0,0,0,0

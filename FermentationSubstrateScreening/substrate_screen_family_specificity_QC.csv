@@ -1,0 +1,343 @@
+database,family,role,n_genes,n_MAGs,pct_housekeeping_KO,pct_in_PUL,pct_near_sugar_transporter,pct_near_peptide_transporter,pct_T9SS_CTD
+Peptidase,C26,housekeeping,1286,370,0.0,0.1,2.6,0.4,0.0
+Peptidase,Pfam: Trypsin/Trypsin-like peptidase domain,PRO:substrate-specific,975,320,0.0,0.0,3.2,1.2,1.5
+Peptidase,S33,housekeeping,868,224,0.0,0.0,4.4,1.0,0.0
+Peptidase,Pfam: Peptidase family M28,PRO:broad-specificity,850,229,0.0,0.1,5.8,4.7,1.6
+Peptidase,Pfam: Subtilase family,PRO:substrate-specific,764,274,0.0,0.3,2.1,2.1,11.3
+Peptidase,M38,housekeeping,630,312,0.0,1.0,4.3,2.1,0.0
+Peptidase,Pfam: Peptidase family C25,PRO:substrate-specific,539,135,0.0,0.2,1.7,1.9,10.6
+Peptidase,Pfam: Zinc carboxypeptidase,PRO:broad-specificity,428,150,0.0,0.2,3.5,2.3,8.6
+Peptidase,Pfam: Peptidase family M1 domain,PRO:broad-specificity,425,196,0.0,0.0,1.9,0.7,9.6
+Peptidase,I87,housekeeping,379,213,0.0,0.0,3.4,1.6,0.0
+Peptidase,M24A,housekeeping,334,298,0.0,0.0,1.2,0.6,0.0
+Peptidase,S14,housekeeping,319,272,0.0,0.3,1.9,1.9,0.0
+Peptidase,S09X,housekeeping,317,170,0.0,0.9,4.7,1.6,0.0
+Peptidase,S16,housekeeping,293,226,0.0,0.0,2.0,1.4,0.0
+Peptidase,M103,housekeeping,274,160,0.0,0.0,3.6,0.0,0.0
+Peptidase,M50B,housekeeping,254,184,0.0,0.0,0.8,1.6,0.0
+Peptidase,M42,housekeeping,220,121,0.0,0.0,2.7,1.8,0.0
+Peptidase,M20X,housekeeping,215,133,0.0,0.0,4.2,3.7,0.0
+Peptidase,Pfam: Papain family cysteine protease,PRO:substrate-specific,212,117,0.0,0.9,1.9,0.5,7.1
+Peptidase,T03,PRO:broad-specificity,185,132,0.0,0.0,1.6,2.2,0.0
+Peptidase,S12,housekeeping,184,110,0.0,0.5,5.4,1.6,0.0
+Peptidase,M20D,housekeeping,176,134,0.0,0.0,6.8,8.5,0.0
+Peptidase,M20A,housekeeping,170,127,0.0,0.0,3.5,2.4,0.0
+Peptidase,M48B,housekeeping,166,148,0.0,0.0,1.8,2.4,0.0
+Peptidase,M16B,housekeeping,165,118,0.0,0.6,1.2,0.0,0.0
+Peptidase,Pfam: Trypsin-like peptidase domain,PRO:substrate-specific,164,121,0.0,0.6,3.7,3.7,1.8
+Peptidase,C44,housekeeping,163,139,0.0,0.0,1.8,0.0,0.0
+Peptidase,S26A,housekeeping,158,132,0.0,0.0,3.2,0.0,0.0
+Peptidase,M29,housekeeping,157,107,0.0,0.0,10.8,7.6,0.0
+Peptidase,S54,housekeeping,155,129,0.0,0.0,6.5,0.0,0.0
+Peptidase,M03A,housekeeping,136,92,0.0,2.2,1.5,0.7,0.0
+Peptidase,M20C,housekeeping,128,97,0.0,1.6,10.9,10.2,0.0
+Peptidase,A31,housekeeping,126,98,0.0,0.0,0.0,0.0,0.0
+Peptidase,U32,housekeeping,125,98,0.0,0.0,4.0,2.4,0.0
+Peptidase,M20F,housekeeping,124,97,0.0,0.0,4.0,8.1,0.0
+Peptidase,A08,housekeeping,122,116,0.0,0.0,5.7,3.3,0.0
+Peptidase,M17,housekeeping,120,102,0.0,0.0,0.8,3.3,0.0
+Peptidase,T01B,housekeeping,117,113,0.0,0.0,0.9,0.9,0.0
+Peptidase,M32,housekeeping,105,84,0.0,0.0,5.7,2.9,0.0
+Peptidase,S09C,housekeeping,105,85,0.0,0.0,4.8,0.0,0.0
+Peptidase,T01A,housekeeping,103,70,0.0,0.0,1.9,0.0,0.0
+Peptidase,C69,housekeeping,102,66,0.0,0.0,3.9,1.0,0.0
+Peptidase,S15,housekeeping,102,63,0.0,2.0,9.8,0.0,0.0
+Peptidase,C56,housekeeping,87,77,0.0,0.0,5.7,1.1,0.0
+Peptidase,S11,housekeeping,84,55,0.0,0.0,2.4,0.0,0.0
+Peptidase,M19,housekeeping,83,64,0.0,0.0,4.8,6.0,0.0
+Peptidase,S46,PRO:broad-specificity,81,49,0.0,0.0,0.0,0.0,0.0
+Peptidase,A24A,housekeeping,77,75,0.0,0.0,0.0,1.3,0.0
+Peptidase,S13,housekeeping,77,56,0.0,0.0,1.3,1.3,0.0
+Peptidase,M20B,housekeeping,73,68,0.0,0.0,6.8,12.3,0.0
+Peptidase,Pfam: IgA Peptidase M64,PRO:substrate-specific,73,57,0.0,1.4,8.2,0.0,0.0
+Peptidase,I04,housekeeping,72,61,0.0,0.0,1.4,0.0,0.0
+Peptidase,M90,housekeeping,72,64,0.0,0.0,5.6,0.0,0.0
+Peptidase,M50X,housekeeping,66,61,0.0,0.0,0.0,0.0,0.0
+Peptidase,C01B,housekeeping,64,54,0.0,0.0,1.6,1.6,0.0
+Peptidase,S01C,housekeeping,60,54,0.0,0.0,1.7,0.0,0.0
+Peptidase,M48C,housekeeping,58,53,0.0,0.0,1.7,0.0,0.0
+Peptidase,T02,housekeeping,58,41,0.0,0.0,6.9,0.0,0.0
+Peptidase,M13,housekeeping,53,42,0.0,1.9,7.5,0.0,0.0
+Peptidase,Pfam: Peptidase C10 family,PRO:substrate-specific,50,32,0.0,2.0,0.0,0.0,14.0
+Peptidase,I51,housekeeping,49,49,0.0,2.0,6.1,0.0,0.0
+Peptidase,"Pfam: Immune inhibitor A peptidase M6, catalytic domain",PRO:substrate-specific,49,33,0.0,0.0,0.0,0.0,30.6
+Peptidase,M48A,housekeeping,47,45,0.0,0.0,6.4,0.0,0.0
+Peptidase,Pfam: Trypsin,PRO:substrate-specific,47,37,0.0,0.0,4.3,0.0,10.6
+Peptidase,N06,housekeeping,46,40,0.0,0.0,0.0,0.0,0.0
+Peptidase,M18,housekeeping,44,43,0.0,0.0,2.3,0.0,0.0
+Peptidase,P01,housekeeping,44,42,0.0,0.0,6.8,4.5,0.0
+Peptidase,S10,PRO:broad-specificity,43,35,0.0,0.0,0.0,2.3,0.0
+Peptidase,S66,housekeeping,43,37,0.0,2.3,0.0,4.7,0.0
+Peptidase,S49A,housekeeping,40,37,0.0,0.0,0.0,0.0,0.0
+Peptidase,M24B,housekeeping,39,38,0.0,0.0,2.6,0.0,0.0
+Peptidase,C82A,housekeeping,38,34,0.0,0.0,0.0,23.7,0.0
+Peptidase,M54,housekeeping,38,36,0.0,0.0,0.0,0.0,0.0
+Peptidase,M67B,housekeeping,38,37,0.0,0.0,0.0,2.6,0.0
+Peptidase,Pfam: Peptidase M61 N-terminal domain,PRO:broad-specificity,36,29,0.0,0.0,8.3,2.8,0.0
+Peptidase,S51,housekeeping,36,33,0.0,0.0,2.8,0.0,0.0
+Peptidase,T01X,housekeeping,34,29,0.0,0.0,0.0,0.0,0.0
+Peptidase,M23B,housekeeping,31,29,0.0,3.2,6.5,3.2,0.0
+Peptidase,I39,housekeeping,28,24,0.0,0.0,0.0,0.0,0.0
+Peptidase,"Pfam: Thermolysin metallopeptidase, catalytic domain",PRO:substrate-specific,28,25,0.0,3.6,0.0,0.0,21.4
+Peptidase,S49B,housekeeping,26,26,0.0,0.0,0.0,0.0,0.0
+Peptidase,C01A,PRO:substrate-specific,25,23,0.0,0.0,0.0,0.0,0.0
+Peptidase,M41,housekeeping,24,24,0.0,0.0,4.2,0.0,0.0
+Peptidase,M55,housekeeping,22,20,0.0,0.0,0.0,13.6,0.0
+Peptidase,S09B,PRO:broad-specificity,22,20,0.0,0.0,9.1,0.0,0.0
+Peptidase,M02,housekeeping,21,18,0.0,0.0,4.8,28.6,0.0
+Peptidase,S24,housekeeping,21,19,0.0,0.0,4.8,0.0,0.0
+Peptidase,C59,housekeeping,20,16,0.0,0.0,0.0,0.0,0.0
+Peptidase,C25,PRO:substrate-specific,19,8,0.0,0.0,0.0,0.0,0.0
+Peptidase,M61,PRO:broad-specificity,18,15,0.0,0.0,16.7,0.0,0.0
+Peptidase,Pfam: Imelysin,PRO:substrate-specific,18,16,0.0,0.0,0.0,0.0,0.0
+Peptidase,S53,PRO:substrate-specific,18,8,0.0,0.0,11.1,0.0,0.0
+Peptidase,U56,housekeeping,18,17,0.0,0.0,5.6,5.6,0.0
+Peptidase,U72,housekeeping,18,11,0.0,0.0,0.0,0.0,0.0
+Peptidase,M16X,housekeeping,17,17,0.0,0.0,0.0,0.0,0.0
+Peptidase,M28X,PRO:broad-specificity,17,16,0.0,5.9,0.0,0.0,0.0
+Peptidase,M82,housekeeping,17,17,0.0,0.0,0.0,0.0,0.0
+Peptidase,S08A,PRO:substrate-specific,17,16,0.0,0.0,5.9,5.9,0.0
+Peptidase,S09A,housekeeping,17,17,0.0,0.0,5.9,0.0,0.0
+Peptidase,S41A,housekeeping,16,15,0.0,0.0,0.0,0.0,0.0
+Peptidase,Pfam: Peptidase M10 serralysin C terminal,PRO:substrate-specific,15,15,0.0,0.0,6.7,0.0,0.0
+Peptidase,C40,housekeeping,13,12,0.0,7.7,0.0,0.0,0.0
+Peptidase,S41B,housekeeping,13,11,0.0,0.0,0.0,0.0,0.0
+Peptidase,A22B,housekeeping,12,12,0.0,0.0,8.3,0.0,0.0
+Peptidase,G05,housekeeping,12,11,0.0,0.0,8.3,0.0,0.0
+Peptidase,M28F,PRO:broad-specificity,12,12,0.0,0.0,0.0,0.0,0.0
+Peptidase,S45,housekeeping,12,10,0.0,0.0,0.0,0.0,0.0
+Peptidase,C106,housekeeping,11,9,0.0,0.0,0.0,0.0,0.0
+Peptidase,Pfam: Peptidase family M13,PRO:broad-specificity,11,11,0.0,0.0,0.0,0.0,0.0
+Peptidase,M03B,housekeeping,10,10,0.0,0.0,0.0,0.0,0.0
+Peptidase,S37,housekeeping,10,10,0.0,0.0,10.0,0.0,0.0
+Peptidase,A24X,housekeeping,9,9,0.0,0.0,0.0,0.0,0.0
+Peptidase,M01,PRO:broad-specificity,9,9,0.0,0.0,11.1,0.0,0.0
+Peptidase,M24X,housekeeping,9,8,0.0,0.0,11.1,0.0,0.0
+Peptidase,M74,housekeeping,9,9,0.0,0.0,11.1,0.0,0.0
+Peptidase,M75,PRO:substrate-specific,9,9,0.0,0.0,0.0,0.0,0.0
+Peptidase,C15,housekeeping,8,8,0.0,0.0,0.0,0.0,0.0
+Peptidase,M23X,housekeeping,8,8,0.0,0.0,0.0,0.0,0.0
+Peptidase,M81,housekeeping,8,6,0.0,0.0,12.5,37.5,0.0
+Peptidase,C39,housekeeping,7,7,0.0,0.0,0.0,0.0,0.0
+Peptidase,T05,housekeeping,7,7,0.0,0.0,0.0,0.0,0.0
+Peptidase,M48X,housekeeping,6,5,0.0,0.0,0.0,0.0,0.0
+Peptidase,Pfam: Astacin (Peptidase family M12A),PRO:substrate-specific,6,6,0.0,0.0,0.0,0.0,0.0
+Peptidase,S26B,housekeeping,6,5,0.0,0.0,0.0,0.0,0.0
+Peptidase,S85,housekeeping,6,6,0.0,0.0,16.7,0.0,0.0
+Peptidase,G04,housekeeping,5,5,0.0,0.0,0.0,0.0,0.0
+Peptidase,Pfam: Fungalysin metallopeptidase (M36),PRO:substrate-specific,5,5,0.0,0.0,0.0,0.0,0.0
+Peptidase,S01A,PRO:substrate-specific,5,5,0.0,0.0,0.0,0.0,0.0
+Peptidase,A32,housekeeping,4,4,0.0,0.0,0.0,0.0,0.0
+Peptidase,C82B,housekeeping,4,4,0.0,0.0,0.0,0.0,0.0
+Peptidase,C83,housekeeping,4,4,0.0,0.0,0.0,0.0,0.0
+Peptidase,C93,housekeeping,4,4,0.0,0.0,0.0,0.0,0.0
+Peptidase,I42,housekeeping,4,3,0.0,0.0,0.0,0.0,0.0
+Peptidase,M14X,PRO:broad-specificity,4,3,0.0,0.0,0.0,0.0,0.0
+Peptidase,M15A,housekeeping,4,4,0.0,0.0,0.0,0.0,0.0
+Peptidase,C11A,housekeeping,3,3,0.0,0.0,0.0,0.0,0.0
+Peptidase,C14B,housekeeping,3,2,0.0,0.0,0.0,0.0,0.0
+Peptidase,C60A,housekeeping,3,3,0.0,0.0,0.0,0.0,0.0
+Peptidase,I11,housekeeping,3,3,0.0,0.0,0.0,0.0,0.0
+Peptidase,M03X,housekeeping,3,3,0.0,0.0,0.0,0.0,0.0
+Peptidase,M04,PRO:substrate-specific,3,3,0.0,33.3,0.0,0.0,0.0
+Peptidase,M14B,PRO:broad-specificity,3,3,0.0,0.0,0.0,0.0,0.0
+Peptidase,M15B,housekeeping,3,3,0.0,0.0,0.0,0.0,0.0
+Peptidase,M23A,housekeeping,3,3,0.0,0.0,33.3,0.0,0.0
+Peptidase,M28A,PRO:broad-specificity,3,3,0.0,0.0,0.0,0.0,0.0
+Peptidase,M28D,PRO:broad-specificity,3,3,0.0,0.0,0.0,0.0,0.0
+Peptidase,"Pfam: Fungalysin metallopeptidase (M36)/Thermolysin metallopeptidase, catalytic domain",PRO:substrate-specific,3,3,0.0,0.0,0.0,0.0,0.0
+Peptidase,S01B,housekeeping,3,3,0.0,0.0,0.0,0.0,0.0
+Peptidase,S78,housekeeping,3,3,0.0,0.0,0.0,0.0,0.0
+Peptidase,A25,housekeeping,2,2,0.0,0.0,0.0,0.0,0.0
+Peptidase,M06,PRO:substrate-specific,2,2,0.0,0.0,0.0,0.0,0.0
+Peptidase,M14A,PRO:broad-specificity,2,2,0.0,0.0,0.0,0.0,0.0
+Peptidase,M14C,PRO:broad-specificity,2,2,0.0,0.0,50.0,0.0,0.0
+Peptidase,M15D,housekeeping,2,2,0.0,0.0,0.0,0.0,0.0
+Peptidase,M16C,housekeeping,2,2,0.0,0.0,0.0,0.0,0.0
+Peptidase,M50A,housekeeping,2,2,0.0,0.0,0.0,0.0,0.0
+Peptidase,Pfam: Peptidase family M1 domain/Peptidase family M28,PRO:broad-specificity,2,2,0.0,0.0,0.0,0.0,0.0
+Peptidase,S49X,housekeeping,2,2,0.0,0.0,0.0,0.0,0.0
+Peptidase,S82,housekeeping,2,2,0.0,0.0,0.0,0.0,0.0
+Peptidase,A24B,housekeeping,1,1,0.0,0.0,0.0,0.0,0.0
+Peptidase,A28B,housekeeping,1,1,0.0,0.0,0.0,0.0,0.0
+Peptidase,C11X,housekeeping,1,1,0.0,0.0,0.0,0.0,0.0
+Peptidase,C13,housekeeping,1,1,0.0,0.0,0.0,0.0,0.0
+Peptidase,C14A,housekeeping,1,1,0.0,0.0,0.0,0.0,0.0
+Peptidase,C14X,housekeeping,1,1,0.0,0.0,100.0,0.0,0.0
+Peptidase,C45,housekeeping,1,1,0.0,0.0,0.0,100.0,0.0
+Peptidase,M03C,housekeeping,1,1,0.0,0.0,0.0,0.0,0.0
+Peptidase,M10A,PRO:substrate-specific,1,1,0.0,0.0,0.0,0.0,0.0
+Peptidase,M12A,PRO:substrate-specific,1,1,0.0,0.0,0.0,0.0,0.0
+Peptidase,M14D,PRO:broad-specificity,1,1,0.0,0.0,0.0,0.0,0.0
+Peptidase,M28B,PRO:broad-specificity,1,1,0.0,0.0,0.0,0.0,0.0
+Peptidase,M72,PRO:substrate-specific,1,1,0.0,0.0,0.0,0.0,0.0
+Peptidase,M84,housekeeping,1,1,0.0,0.0,0.0,0.0,0.0
+Peptidase,M86,housekeeping,1,1,0.0,0.0,0.0,0.0,0.0
+Peptidase,Pfam: Papain family cysteine protease/Subtilase family,PRO:substrate-specific,1,1,0.0,0.0,0.0,0.0,0.0
+Peptidase,Pfam: Peptidase family C25/Subtilase family,PRO:substrate-specific,1,1,0.0,0.0,0.0,0.0,0.0
+Peptidase,Pfam: Peptidase family C25/Subtilase family/Zinc carboxypeptidase,PRO:substrate-specific,1,1,0.0,0.0,0.0,0.0,0.0
+Peptidase,S01D,housekeeping,1,1,0.0,0.0,0.0,0.0,0.0
+Peptidase,S08B,PRO:substrate-specific,1,1,0.0,0.0,0.0,0.0,0.0
+Peptidase,S09D,housekeeping,1,1,0.0,0.0,0.0,0.0,0.0
+Peptidase,S26C,housekeeping,1,1,0.0,0.0,0.0,0.0,0.0
+Peptidase,S26X,housekeeping,1,1,0.0,0.0,0.0,0.0,0.0
+Peptidase,S49C,housekeeping,1,1,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH13,STA:broad-specificity,1214,276,51.0,2.3,10.5,1.4,1.7
+dbCAN2,GH109,housekeeping (family),892,237,0.0,1.1,14.3,1.8,0.0
+dbCAN2,GH3,BGL:broad-specificity/CELL:broad-specificity/XYL:broad-specificity,754,252,33.2,4.5,15.9,3.8,1.5
+dbCAN2,GH23,housekeeping (family),699,252,72.7,0.0,1.6,4.6,0.0
+dbCAN2,GH2,ARA:broad-specificity/MAN:broad-specificity,573,144,0.0,2.6,12.0,4.4,0.3
+dbCAN2,GH57,housekeeping (family),431,254,0.0,0.0,3.5,0.2,0.5
+dbCAN2,GH5,CELL:broad-specificity/MAN:broad-specificity,411,143,0.0,4.1,6.8,1.7,11.9
+dbCAN2,GH43,ARA:broad-specificity/XYL:broad-specificity,349,78,0.0,5.4,9.7,1.4,6.3
+dbCAN2,GH130,AMN:broad-specificity/MAN:broad-specificity,324,162,0.0,1.9,14.5,5.9,0.3
+dbCAN2,GH94,CELL:broad-specificity,269,158,0.0,1.9,16.4,7.1,0.0
+dbCAN2,GH29,FUC:substrate-specific,263,83,0.0,2.3,15.6,1.9,0.4
+dbCAN2,GH31,STA:broad-specificity,248,108,0.0,4.8,18.5,0.4,0.8
+dbCAN2,GH51,ARA:substrate-specific/XYL:broad-specificity,230,100,0.0,5.2,11.7,3.0,3.9
+dbCAN2,GH15,STA:broad-specificity,200,139,0.0,0.0,18.5,0.0,0.0
+dbCAN2,GH77,housekeeping (family),184,157,97.8,0.0,1.6,1.1,0.0
+dbCAN2,GH28,PEC:substrate-specific,173,70,0.0,6.4,12.7,1.7,2.9
+dbCAN2,GH38,AMN:broad-specificity,172,100,0.0,1.2,16.3,1.7,0.6
+dbCAN2,GH10,XYL:substrate-specific,166,81,0.0,6.0,25.9,0.0,13.9
+dbCAN2,GH9,CELL:substrate-specific,164,59,0.0,5.5,7.9,1.8,6.1
+dbCAN2,GH78,RHA:substrate-specific,158,74,0.0,2.5,13.9,0.6,0.0
+dbCAN2,GH30,BGL:broad-specificity/XYL:broad-specificity,157,56,0.0,5.1,7.0,0.0,10.2
+dbCAN2,GH20,AMN:broad-specificity/CHI:broad-specificity,154,77,0.0,2.6,7.1,0.0,0.0
+dbCAN2,GH1,CELL:broad-specificity,149,96,0.0,0.0,14.8,8.7,0.0
+dbCAN2,GH171,PGN:broad-specificity,143,113,0.0,2.1,0.7,2.1,0.0
+dbCAN2,GH127,ARA:substrate-specific,141,88,0.0,4.3,16.3,2.1,0.0
+dbCAN2,GH16,ALG:broad-specificity/BGL:broad-specificity,138,63,0.0,6.5,16.7,0.7,11.6
+dbCAN2,GH105,ALG:broad-specificity/PEC:broad-specificity,131,60,0.0,6.9,11.5,0.8,9.2
+dbCAN2,GH39,XYL:broad-specificity,130,64,0.0,1.5,6.2,1.5,2.3
+dbCAN2,GH106,RHA:substrate-specific,120,47,0.0,2.5,5.0,2.5,0.0
+dbCAN2,GH4,housekeeping (family),110,44,0.0,0.0,41.8,3.6,0.0
+dbCAN2,GH97,STA:substrate-specific,110,57,0.0,3.6,7.3,0.0,0.0
+dbCAN2,PL9,PEC:substrate-specific,110,70,0.0,0.9,5.5,1.8,16.4
+dbCAN2,GH103,housekeeping (family),106,68,100.0,0.0,1.9,1.9,0.0
+dbCAN2,GH95,FUC:substrate-specific,100,51,0.0,5.0,8.0,0.0,1.0
+dbCAN2,GH27,MAN:broad-specificity,96,59,0.0,3.1,12.5,2.1,0.0
+dbCAN2,GH133,housekeeping (family),95,91,6.3,0.0,2.1,1.1,0.0
+dbCAN2,GH65,housekeeping (family),95,72,0.0,3.2,36.8,0.0,0.0
+dbCAN2,GH18,CHI:substrate-specific,94,64,0.0,0.0,5.3,0.0,14.9
+dbCAN2,GH26,MAN:substrate-specific,92,54,0.0,7.6,14.1,2.2,8.7
+dbCAN2,GH35,ARA:broad-specificity,89,57,0.0,6.7,21.3,1.1,0.0
+dbCAN2,GH36,SUC:broad-specificity,88,60,0.0,2.3,10.2,1.1,0.0
+dbCAN2,GH116,unassigned,84,61,0.0,1.2,13.1,2.4,1.2
+dbCAN2,GH146,ARA:substrate-specific,72,57,0.0,2.8,4.2,0.0,1.4
+dbCAN2,GH92,AMN:substrate-specific,71,38,0.0,14.1,14.1,1.4,0.0
+dbCAN2,GH8,CELL:broad-specificity/XYL:broad-specificity,70,46,0.0,0.0,17.1,1.4,1.4
+dbCAN2,PL1,PEC:substrate-specific,66,30,0.0,10.6,6.1,0.0,24.2
+dbCAN2,GH33,unassigned,65,49,0.0,0.0,9.2,1.5,1.5
+dbCAN2,GH102,housekeeping (family),62,60,98.4,0.0,0.0,0.0,0.0
+dbCAN2,GH140,unassigned,62,36,0.0,1.6,9.7,0.0,0.0
+dbCAN2,GH114,housekeeping (family),61,42,0.0,1.6,36.1,0.0,0.0
+dbCAN2,GH144,unassigned,61,41,0.0,26.2,24.6,0.0,11.5
+dbCAN2,PL12,URO:substrate-specific,60,53,0.0,0.0,5.0,0.0,0.0
+dbCAN2,GH115,XYL:substrate-specific,56,39,0.0,12.5,17.9,1.8,0.0
+dbCAN2,GH141,FUC:substrate-specific,54,30,0.0,1.9,3.7,0.0,0.0
+dbCAN2,GH63,AMN:broad-specificity,52,46,0.0,3.8,19.2,0.0,0.0
+dbCAN2,GH73,housekeeping (family),52,46,0.0,0.0,5.8,1.9,0.0
+dbCAN2,GH54,unassigned,51,10,0.0,0.0,2.0,0.0,9.8
+dbCAN2,GH42,ARA:broad-specificity,49,35,0.0,6.1,20.4,2.0,0.0
+dbCAN2,GH53,ARA:substrate-specific,49,35,0.0,16.3,8.2,2.0,16.3
+dbCAN2,GH99,AMN:substrate-specific,48,36,0.0,8.3,2.1,0.0,4.2
+dbCAN2,PL11,PEC:substrate-specific,47,24,0.0,2.1,0.0,2.1,19.1
+dbCAN2,GH74,CELL:substrate-specific,43,31,0.0,0.0,4.7,2.3,4.7
+dbCAN2,GH88,PEC:broad-specificity/URO:broad-specificity,43,34,0.0,2.3,14.0,7.0,0.0
+dbCAN2,GH32,SUC:substrate-specific,42,38,0.0,4.8,40.5,2.4,2.4
+dbCAN2,GH67,XYL:substrate-specific,42,37,0.0,4.8,14.3,2.4,2.4
+dbCAN2,GH25,PGN:substrate-specific,36,30,0.0,2.8,0.0,5.6,0.0
+dbCAN2,GH113,MAN:substrate-specific,30,29,0.0,0.0,3.3,0.0,0.0
+dbCAN2,GH163,unassigned,30,23,0.0,3.3,3.3,0.0,0.0
+dbCAN2,GH44,CELL:substrate-specific,30,25,0.0,3.3,6.7,0.0,43.3
+dbCAN2,GH55,BGL:substrate-specific,25,21,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH136,unassigned,24,19,0.0,8.3,12.5,0.0,12.5
+dbCAN2,PL10,PEC:substrate-specific,23,19,0.0,21.7,0.0,0.0,0.0
+dbCAN2,GH62,ARA:substrate-specific,21,15,0.0,0.0,4.8,4.8,0.0
+dbCAN2,GH11,XYL:substrate-specific,20,7,0.0,0.0,5.0,0.0,10.0
+dbCAN2,GH151,FUC:substrate-specific,20,14,0.0,0.0,20.0,0.0,0.0
+dbCAN2,GH12,CELL:substrate-specific,19,11,0.0,5.3,5.3,0.0,10.5
+dbCAN2,PL22,PEC:substrate-specific,19,17,0.0,5.3,5.3,15.8,0.0
+dbCAN2,GH142,ARA:substrate-specific,17,17,0.0,0.0,11.8,0.0,0.0
+dbCAN2,GH37,housekeeping (family),17,17,0.0,0.0,0.0,0.0,0.0
+dbCAN2,PL33,URO:substrate-specific,17,17,0.0,0.0,17.6,5.9,0.0
+dbCAN2,GH149,BGL:substrate-specific,15,15,0.0,6.7,40.0,0.0,0.0
+dbCAN2,GH154,unassigned,15,13,0.0,13.3,33.3,0.0,0.0
+dbCAN2,GH89,unassigned,15,12,0.0,20.0,0.0,6.7,0.0
+dbCAN2,GH138,unassigned,14,13,0.0,0.0,28.6,0.0,0.0
+dbCAN2,GH158,BGL:substrate-specific,14,9,0.0,14.3,57.1,0.0,7.1
+dbCAN2,GH159,unassigned,14,14,0.0,0.0,7.1,7.1,0.0
+dbCAN2,GH50,ALG:substrate-specific,14,12,0.0,0.0,0.0,7.1,0.0
+dbCAN2,GH100,housekeeping (family),13,13,0.0,0.0,7.7,0.0,0.0
+dbCAN2,GH17,BGL:substrate-specific,13,12,0.0,0.0,7.7,0.0,7.7
+dbCAN2,PL14,ALG:substrate-specific,13,10,0.0,0.0,0.0,0.0,23.1
+dbCAN2,PL42,unassigned,13,13,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH123,unassigned,12,7,0.0,16.7,0.0,0.0,0.0
+dbCAN2,GH125,AMN:substrate-specific,12,11,0.0,0.0,41.7,0.0,0.0
+dbCAN2,GH153,housekeeping (family),12,12,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH24,PGN:broad-specificity,11,7,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH128,BGL:substrate-specific,10,8,0.0,0.0,10.0,0.0,50.0
+dbCAN2,GH129,unassigned,10,5,0.0,0.0,20.0,0.0,0.0
+dbCAN2,GH161,BGL:substrate-specific,10,9,0.0,0.0,20.0,0.0,0.0
+dbCAN2,GH47,AMN:substrate-specific,10,10,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH137,ARA:substrate-specific,9,9,0.0,0.0,11.1,0.0,0.0
+dbCAN2,GH143,unassigned,9,8,0.0,22.2,0.0,0.0,0.0
+dbCAN2,GH164,unassigned,9,9,0.0,0.0,11.1,0.0,0.0
+dbCAN2,GH6,CELL:substrate-specific,9,5,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH76,AMN:substrate-specific,9,7,0.0,11.1,0.0,0.0,0.0
+dbCAN2,GH46,CHI:substrate-specific,8,8,0.0,0.0,0.0,12.5,0.0
+dbCAN2,GH79,URO:substrate-specific,8,8,0.0,0.0,25.0,0.0,0.0
+dbCAN2,PL29,URO:substrate-specific,8,8,0.0,37.5,12.5,0.0,25.0
+dbCAN2,PL35,URO:substrate-specific,8,8,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH117,ALG:substrate-specific,7,7,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH139,unassigned,7,7,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH148,unassigned,7,6,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH19,CHI:substrate-specific,7,7,0.0,0.0,14.3,0.0,0.0
+dbCAN2,PL26,PEC:substrate-specific,7,7,0.0,14.3,0.0,0.0,0.0
+dbCAN2,GH120,XYL:broad-specificity,6,6,0.0,0.0,16.7,0.0,0.0
+dbCAN2,GH147,unassigned,6,6,0.0,16.7,0.0,0.0,0.0
+dbCAN2,GH64,BGL:substrate-specific,6,6,0.0,0.0,16.7,0.0,0.0
+dbCAN2,GH66,unassigned,6,6,0.0,16.7,83.3,0.0,0.0
+dbCAN2,GH84,unassigned,6,6,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH108,PGN:broad-specificity,5,5,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH48,CELL:substrate-specific,5,5,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH59,unassigned,5,5,0.0,0.0,0.0,0.0,20.0
+dbCAN2,PL3,PEC:substrate-specific,5,4,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH112,unassigned,4,3,0.0,0.0,75.0,0.0,0.0
+dbCAN2,GH165,unassigned,4,3,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH166,unassigned,4,4,0.0,0.0,0.0,0.0,25.0
+dbCAN2,GH45,CELL:substrate-specific,4,4,0.0,0.0,0.0,0.0,25.0
+dbCAN2,PL15,ALG:substrate-specific,4,4,0.0,25.0,0.0,0.0,0.0
+dbCAN2,PL17,ALG:substrate-specific,4,4,0.0,0.0,50.0,0.0,0.0
+dbCAN2,GH110,unassigned,3,2,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH152,unassigned,3,3,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH168,FUC:substrate-specific,3,3,0.0,0.0,0.0,0.0,0.0
+dbCAN2,PL39,ALG:substrate-specific,3,3,0.0,0.0,0.0,0.0,0.0
+dbCAN2,PL6,ALG:substrate-specific,3,3,0.0,0.0,33.3,0.0,66.7
+dbCAN2,GH134,MAN:substrate-specific,2,1,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH156,unassigned,2,2,0.0,0.0,0.0,0.0,0.0
+dbCAN2,PL31,ALG:substrate-specific,2,2,0.0,0.0,0.0,0.0,0.0
+dbCAN2,PL38,ALG:substrate-specific,2,1,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH104,housekeeping (family),1,1,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH107,FUC:substrate-specific,1,1,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH126,unassigned,1,1,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH135,unassigned,1,1,0.0,0.0,0.0,0.0,100.0
+dbCAN2,GH14,STA:broad-specificity,1,1,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH157,BGL:substrate-specific,1,1,0.0,0.0,0.0,0.0,100.0
+dbCAN2,GH49,unassigned,1,1,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH52,XYL:broad-specificity,1,1,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH68,unassigned,1,1,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH71,unassigned,1,1,0.0,0.0,100.0,0.0,0.0
+dbCAN2,GH75,CHI:substrate-specific,1,1,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH81,BGL:substrate-specific,1,1,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH85,AMN:substrate-specific,1,1,0.0,0.0,0.0,0.0,100.0
+dbCAN2,GH87,unassigned,1,1,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH93,ARA:substrate-specific,1,1,0.0,0.0,0.0,0.0,0.0
+dbCAN2,GH96,ALG:substrate-specific,1,1,0.0,0.0,0.0,0.0,0.0
+dbCAN2,PL2,PEC:substrate-specific,1,1,0.0,0.0,0.0,0.0,0.0
+dbCAN2,PL21,URO:substrate-specific,1,1,0.0,0.0,0.0,0.0,0.0
+dbCAN2,PL34,ALG:substrate-specific,1,1,0.0,0.0,0.0,0.0,0.0
+dbCAN2,PL4,PEC:substrate-specific,1,1,0.0,100.0,0.0,0.0,100.0
+dbCAN2,PL40,ALG:substrate-specific,1,1,0.0,0.0,0.0,0.0,0.0
+dbCAN2,PL8,URO:substrate-specific,1,1,0.0,0.0,0.0,0.0,0.0
