@@ -1,0 +1,812 @@
+#!/usr/bin/env python
+"""
+Fermentation-substrate screen for all MAGs: which plant- and microbe-derived polymers can
+each MAG plausibly break down and take up?
+
+Inputs
+  ../bins_summary.txt                         MAG name -> bin_by_bin folder, anvi'o redundancy
+  ../bin_by_bin/<folder>/*gene_calls.txt      anvi'o gene calls with KOfam + Pfam annotations
+  ../METABOLIC/METABOLIC_result.xlsx          sheets dbCAN2Hit (CAZy GH/PL) and MEROPSHit
+  GTDB_R226_novelty_and_taxonomic_guilds_per_MAG.csv   GTDB-Tk R226 taxonomy and taxonomic guild
+
+Step 0  MAG quality filter: MAGs with anvi'o redundancy >= 12 % are excluded.
+
+Step 1  Map METABOLIC hits to anvi'o genes. METABOLIC gene IDs are <contig>_<n>, where n is the
+        n-th Prodigal gene on that contig. The n-th anvi'o gene on the same contig (sorted by
+        start) is the same gene. The match is checked against Pfam: the mapped anvi'o gene should
+        carry a carbohydrate-active (GH/PL hits) or peptidase (MEROPS hits) Pfam domain.
+
+Step 2  Classify each CAZyme gene into a substrate and role.
+  core          family (or the gene's KO) is specific to one polymer, e.g. GH10/GH11 xylanase,
+                PL1/PL9/GH28 pectin, GH18/GH19 chitinase, KO K01176 alpha-amylase
+  support       broad family that acts on several substrates (GH1, GH2, GH3, GH5, GH16, GH43 ...)
+                Support genes never make a call on their own (see Step 4).
+  housekeeping  general cellular carbon processing, removed from the screen:
+                - families: GH23, GH73, GH102-104 (lytic transglycosylases, cell-wall remodelling),
+                  GH77/GH57/GH133 (glycogen), GH65/GH37/GH4/GH100 (intracellular sugar processing),
+                  GH109/GH114/GH153 (own EPS/biofilm, Gfo/Idh look-alikes)
+                - any GH gene whose KO is glycogen/trehalose metabolism (glgB, glgX/treX, malQ,
+                  treS, treY, treZ, glgE), peptidoglycan recycling (nagZ) or a lytic
+                  transglycosylase (mltA-G, slt)
+        Housekeeping genes are written to the per-gene table with the reason, so the exclusion can
+        be audited.
+  Peptidases come from METABOLIC MEROPS hits plus anvi'o Pfam peptidase domains (MEROPS misses
+  most secreted peptidases: 828 Subtilase and 564 gingipain Pfam genes vs ~100 MEROPS core genes).
+  Trypsin-fold genes with degP/degQ/degS KOs or a PDZ domain (HtrA chaperone-proteases) and
+  papain/subtilase genes with intracellular KOs (pepC K01372, aprX K17734) are not core; any
+  peptidase carrying a T9SS or pre-peptidase C-terminal domain is core.
+  MEROPS families are classified the same way: core = classically secreted endopeptidases
+  (S08 subtilisins, S01A, M04 thermolysin, M06, M10, M12, M64, M72, M75, C25 gingipain, C01A,
+  S53); support = exopeptidases used by peptide-fermenting bacteria (S09B DPP-IV, S46 DPP-7/11,
+  M28, M14, S10, M61, M01, T03); all other families (signal peptidases, Lon, ClpP, FtsH, HtpX,
+  RseP, MetAP, D-Ala-D-Ala peptidases, ...) are housekeeping and not counted.
+
+Step 3  Gene context, to test whether a hydrolase is used on an external polymer.
+  in_PUL        a SusC-like (K21573 or TonB-dependent receptor plug + barrel Pfams) and a SusD-like
+                (K21572 or SusD/RagB Pfam) pair, adjacent (<= 2 genes apart), lies within 10 kb on
+                the same contig: a Bacteroidetes polysaccharide-utilization locus
+  transporter   a sugar transporter (CUT1/CUT2 ABC, PTS EII, sugar MFS/GPH/FHS families; peptide
+                transporters for peptidases) within 10 kb on the same contig
+  secreted      the gene carries a type IX secretion C-terminal sorting domain (PF18962) or, for
+                peptidases, a bacterial pre-peptidase C-terminal domain (PF04151)
+  extracellular in_PUL or secreted (strong evidence the enzyme acts on an external polymer)
+  Background check (40,000 random genes): in_PUL 0.3 %, near sugar transporter 4.4 %,
+  T9SS CTD 0.4 %. Housekeeping GHs: 0.5 % / 8.6 % / 0.1 %. Core GHs: 4.5 % / 11.4 % / 5.4 %
+  (Bacteroidales core GHs: 12.5 % in PUL, 9.4 % CTD). Transporter proximity barely separates
+  core from housekeeping, so it is used only as supporting evidence.
+  Genome-wide pathway checks:
+  catabolism    the monomer pathway is complete, e.g. xylA+xylB (xylose), araA+araB+araD,
+                kduI+kduD or uxaC+uxaB+uxaA (galacturonate), rhaA+rhaB, fucI+fucK, nagA+nagB,
+                murQ, scrK, cellobiose phosphorylase; iorAB or gdh for amino acids
+  uptake        a substrate-specific transporter is present, e.g. xylFGH, araFGH/araE, exuT,
+                rhaT, fucP, chb/ngc chitobiose systems, malEFG, oligopeptide/dipeptide ABC, POT, OPT
+
+Step 4  Call per MAG and substrate
+  support evidence = monomer catabolism, specific uptake, or a core gene near a transporter;
+                     for substrates with no specific pathway (beta-1,3/1,6-glucan, alpha-mannan,
+                     algal) a core gene near a transporter or >= 2 core genes
+  High      >= 1 extracellular core gene (PUL or secreted) + support evidence
+  Medium    >= 1 extracellular core gene, or core gene(s) + support evidence
+  Low       core gene(s) with no other evidence, or extracellular support genes with
+            catabolism/uptake
+  No        none of the above
+  Peptidoglycan is capped at Medium: no MAG carries MurP, and murQ is shared with
+  cell-wall recycling.
+
+Limitations
+  - METABOLIC's dbCAN2 table reports GH and PL families only (no CE, AA or CBM), so pectin
+    methylesterase (CE8) and feruloyl/acetyl xylan esterases are not screened.
+  - No subfamily assignment (GH5_x, GH43_x, GH30_x) and no signal-peptide prediction. Linkage
+    is limited by contig length (N50 ~ 8 kb), so Medium is the typical call for real degraders
+    on short contigs.
+
+Outputs (FERMENTATION-SUBSTRATE-SCREEN-CAZY-MEROPS/)
+  substrate_screen_genes.csv                 every mapped CAZyme/peptidase gene with role and context
+  substrate_screen_calls_per_MAG.csv         call + evidence counts per MAG and substrate (wide)
+  substrate_screen_calls_long.csv            same, long format
+  substrate_screen_family_specificity_QC.csv per family: n genes, % housekeeping KO, % PUL,
+                                             % near transporter, % secreted
+  substrate_screen_mapping_QC.csv            METABOLIC -> anvi'o gene mapping check
+  substrate_screen_guild_summary.csv         % MAGs >= Medium per taxonomic guild
+  substrate_screen_vadinHA17_vs_fermenters.csv  Fisher tests (>= Medium and High), vadinHA17 vs
+                                             other fermenters (Fermenter + Putative fermenter guilds)
+  substrate_screen_vadinHA17_heatmap.png/svg, substrate_screen_guild_heatmap.png/svg
+"""
+import glob
+import os
+import re
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
+from matplotlib.patches import Patch, Rectangle
+from scipy.stats import fisher_exact
+
+plt.rcParams["svg.fonttype"] = "none"
+plt.rcParams["font.family"] = "Arial"
+
+AM = os.path.dirname(os.path.abspath(__file__))
+D = os.path.dirname(AM)
+METABOLIC = f"{D}/METABOLIC/METABOLIC_result.xlsx"
+GUILDS = f"{AM}/GTDB_R226_novelty_and_taxonomic_guilds_per_MAG.csv"
+OUTD = f"{AM}/FERMENTATION-SUBSTRATE-SCREEN-CAZY-MEROPS"
+MAX_REDUNDANCY = 12
+WINDOW = 10_000          # bp, gene-context window
+
+# ---------------------------------------------------------------- substrates
+SUBSTRATES = [  # key, label, source
+    ("CELL", "Cellulose / xyloglucan", "Plant"),
+    ("XYL", "Xylan", "Plant"),
+    ("MAN", "Mannan", "Plant"),
+    ("PEC", "Pectin (galacturonan)", "Plant"),
+    ("ARA", "Arabinan / galactan", "Plant"),
+    ("SUC", "Sucrose / fructan / RFO", "Plant"),
+    ("STA", "Starch / glycogen", "Plant or microbial"),
+    ("RHA", "Rhamnose polymers (RG-I, EPS)", "Plant or microbial"),
+    ("PRO", "Protein / peptides", "Plant or microbial"),
+    ("CHI", "Chitin", "Microbial"),
+    ("PGN", "Peptidoglycan", "Microbial"),
+    ("BGL", "β-1,3/1,6-glucan", "Microbial"),
+    ("AMN", "α-Mannan / N-glycan", "Microbial"),
+    ("FUC", "Fucose polymers (fucoidan, EPS)", "Microbial"),
+    ("ALG", "Algal (alginate, agar, ulvan)", "Microbial"),
+    ("URO", "Uronic-acid EPS / GAG", "Microbial"),
+]
+SKEYS = [s[0] for s in SUBSTRATES]
+SLAB = {s[0]: s[1] for s in SUBSTRATES}
+SSRC = {s[0]: s[2] for s in SUBSTRATES}
+
+# ---------------------------------------------------------------- CAZy family rules
+FAM = {}
+
+
+def add(fams, sub, role):
+    for f in fams.split():
+        FAM.setdefault(f, []).append((sub, role))
+
+
+add("GH6 GH9 GH12 GH44 GH45 GH48 GH74 GH124", "CELL", "core")
+add("GH1 GH3 GH5 GH8 GH94", "CELL", "support")
+add("GH10 GH11 GH67 GH115", "XYL", "core")
+add("GH43 GH30 GH39 GH120 GH51 GH52 GH3 GH8", "XYL", "support")
+add("GH26 GH113 GH134", "MAN", "core")
+add("GH5 GH130 GH2 GH27", "MAN", "support")
+add("PL1 PL2 PL3 PL9 PL10 PL22 GH28 PL4 PL11 PL26", "PEC", "core")
+add("GH105 GH88", "PEC", "support")
+add("GH93 GH51 GH62 GH127 GH146 GH142 GH137 GH53", "ARA", "core")
+add("GH43 GH2 GH42 GH35", "ARA", "support")
+add("GH32 GH91", "SUC", "core")
+add("GH36", "SUC", "support")
+add("GH97", "STA", "core")
+add("GH13 GH31 GH15 GH14 GH119", "STA", "support")
+add("GH78 GH106", "RHA", "core")
+add("GH18 GH19 GH46 GH75", "CHI", "core")
+add("GH20", "CHI", "support")
+add("GH25", "PGN", "core")
+add("GH24 GH108 GH171", "PGN", "support")
+add("GH17 GH55 GH64 GH81 GH128 GH158 GH161 GH149 GH157", "BGL", "core")
+add("GH16 GH30 GH3", "BGL", "support")
+add("GH76 GH92 GH99 GH125 GH47 GH85", "AMN", "core")
+add("GH38 GH63 GH130 GH20", "AMN", "support")
+add("GH29 GH95 GH151 GH107 GH168 GH141", "FUC", "core")
+add("PL5 PL6 PL7 PL14 PL15 PL17 PL18 PL31 PL32 PL34 PL36 PL38 PL39 PL41 "
+    "PL24 PL25 PL28 PL40 GH50 GH86 GH96 GH117 GH118 GH82 GH150 GH167", "ALG", "core")
+add("GH16 GH105", "ALG", "support")
+add("PL8 PL12 PL13 PL21 PL23 PL29 PL30 PL33 PL35 GH79", "URO", "core")
+add("GH88", "URO", "support")
+
+HK_FAM = {
+    "GH23": "lytic transglycosylase (cell-wall remodelling)",
+    "GH73": "FlgJ / autolysin (cell-wall remodelling)",
+    "GH102": "lytic transglycosylase", "GH103": "lytic transglycosylase",
+    "GH104": "lytic transglycosylase",
+    "GH77": "amylomaltase MalQ (glycogen/maltodextrin turnover)",
+    "GH57": "glycogen branching / 4-alpha-glucanotransferase",
+    "GH133": "glycogen debranching",
+    "GH65": "trehalose/maltose phosphorylase (intracellular)",
+    "GH37": "trehalase (osmolyte turnover)",
+    "GH4": "NAD-dependent intracellular glycosidase",
+    "GH100": "intracellular alkaline invertase",
+    "GH109": "Gfo/Idh oxidoreductase look-alike",
+    "GH114": "own EPS / biofilm polysaccharide",
+    "GH153": "PgaB, own PNAG biofilm",
+}
+HK_KO = {
+    "K00700": "glgB glycogen branching", "K02438": "glgX glycogen debranching",
+    "K01214": "treX/isoamylase glycogen debranching", "K00705": "malQ 4-alpha-glucanotransferase",
+    "K01236": "treZ trehalose synthesis", "K06044": "treY trehalose synthesis",
+    "K05343": "treS trehalose synthase", "K16147": "glgE maltosyltransferase",
+    "K01207": "nagZ peptidoglycan recycling",
+    "K08304": "mltA lytic transglycosylase", "K08305": "mltB lytic transglycosylase",
+    "K08306": "mltC lytic transglycosylase", "K08307": "mltD lytic transglycosylase",
+    "K08309": "slt lytic transglycosylase", "K03642": "rlpA lytic transglycosylase",
+}
+KO_CORE = {  # a gene with one of these KOs is core for that substrate, whatever its family
+    "K01179": "CELL", "K19668": "CELL", "K01218": "MAN", "K01224": "ARA",
+    "K01176": "STA", "K01200": "STA", "K21575": "STA", "K21574": "STA",
+    "K01183": "CHI", "K01227": "AMN", "K01180": "BGL", "K07273": "PGN",
+}
+
+PEP_CORE = set("S08A S08B S01A M04 M06 M09 M10A M12A M36 M43 M64 M72 M75 C25 C01A C10 S53 A01".split())
+PEP_SUP = set("S09B S46 M28A M28B M28C M28D M28F M28X M14A M14B M14C M14D M14X S10 M61 M01 T03".split())
+# METABOLIC's MEROPS table misses most secreted peptidases (e.g. 828 anvi'o Subtilase and 564
+# gingipain Pfam genes vs ~100 MEROPS core-family genes), so anvi'o Pfam domains are used too.
+PEP_CORE_PF = {"Subtilase family", "Peptidase family C25", "Papain family cysteine protease",
+               "Thermolysin metallopeptidase, catalytic domain",
+               "Immune inhibitor A peptidase M6, catalytic domain", "IgA Peptidase M64",
+               "Peptidase C10 family", "Fungalysin metallopeptidase (M36)",
+               "Astacin (Peptidase family M12A)", "Imelysin", "Peptidase M10 serralysin C terminal",
+               "Trypsin", "Trypsin-like peptidase domain"}
+PEP_SUP_PF = {"Peptidase family M28", "Zinc carboxypeptidase", "Peptidase family M1 domain",
+              "Peptidase M61 N-terminal domain", "Peptidase family M13"}
+PEP_HK_KO = {"K04771": "degP/htrA periplasmic chaperone-protease", "K04772": "degQ periplasmic protease",
+             "K04691": "degS envelope-stress protease"}
+PEP_INTRA_KO = {"K01372": "pepC aminopeptidase C (intracellular)",
+                "K17734": "aprX intracellular subtilisin"}
+TRYPSIN_PF = {"Trypsin", "Trypsin-like peptidase domain"}
+
+# ---------------------------------------------------------------- transporters / pathways
+SUGAR_TR_KO = set("""K02027 K02025 K02026 K10111 K10117 K10118 K10119 K10188 K10189 K10190
+K10240 K10241 K10242 K10108 K10109 K10110 K17244 K17245 K17246 K10546 K10547 K10548
+K02056 K02057 K02058 K10439 K10440 K10441 K10543 K10544 K10545 K10537 K10538 K10539
+K02759 K02760 K02761 K02768 K02769 K02770 K02794 K02795 K02796 K02803 K02804 K02777
+K08137 K02100 K08191 K16211 K03292 K02429 K02856 K02526""".split())
+SUGAR_TR_PF = {"Sugar (and other) transporter", "MFS/sugar transport protein",
+               "LacY proton/sugar symporter", "Sugar transport protein",
+               "PTS system sugar-specific permease component"}
+PEP_TR_KO = set("""K15580 K15581 K15582 K15583 K10823 K12368 K12369 K12370 K12371 K12372
+K02035 K02033 K02034 K02031 K02032 K03305 K06200""".split())
+PEP_TR_PF = {"OPT oligopeptide transporter protein",
+             "Oligopeptide/dipeptide transporter, C-terminal region", "POT family"}
+SUSC_PF = {"TonB-dependent Receptor Plug Domain", "TonB dependent receptor-like, beta-barrel"}
+SUSD_PF = {"SusD family", "Susd and RagB outer membrane lipoprotein "}
+CTD_PF = "Secretion system C-terminal sorting domain"
+PPC_PF = "Bacterial pre-peptidase C-terminal domain"
+
+CATAB = {  # alternatives; each alternative needs all KOs
+    "XYL": [["K01805", "K00854"]],
+    "ARA": [["K01804", "K00853", "K03077"]],
+    "PEC": [["K01815", "K00065"], ["K01812", "K00041", "K01685"]],
+    "URO": [["K01815", "K00065"]],
+    "RHA": [["K01813", "K00848"]],
+    "FUC": [["K01818", "K00879"]],
+    "CHI": [["K01443", "K02564"]],
+    "PGN": [["K07106"]],
+    "SUC": [["K00847"]],
+    "CELL": [["K00702"]],
+    "PRO": [["K00179", "K00180"], ["K00262"], ["K00261"], ["K00260"], ["K15371"]],
+}
+UPTAKE = {  # alternatives: (KOs, minimum number present)
+    "XYL": [(["K10543", "K10544", "K10545"], 2)],
+    "ARA": [(["K10537", "K10538", "K10539"], 2), (["K02100"], 1)],
+    "PEC": [(["K08191"], 1), (["K02526"], 1)],
+    "URO": [(["K08191"], 1)],
+    "RHA": [(["K02856"], 1)],
+    "FUC": [(["K02429"], 1)],
+    "CHI": [(["K02759", "K02760", "K02761"], 2), (["K17244", "K17245", "K17246"], 2),
+            (["K02803", "K02804"], 1)],
+    "CELL": [(["K10240", "K10241", "K10242"], 1), (["K02759", "K02760", "K02761"], 2)],
+    "STA": [(["K10108", "K10109", "K10110"], 2), (["K16211"], 1)],
+    "SUC": [(["K02768", "K02769", "K02770"], 2), (["K10117", "K10118", "K10119"], 2)],
+    "MAN": [(["K02794", "K02795", "K02796"], 2)],
+    "PRO": [(["K15580", "K15581", "K15582", "K15583", "K10823"], 3),
+            (["K12368", "K12369", "K12370", "K12371", "K12372"], 3),
+            (["K02035", "K02033", "K02034", "K02031", "K02032"], 3),
+            (["K03305"], 1), (["K06200"], 1), (["PF_OPT"], 1)],
+}
+CAP = {"PGN": "Medium"}
+CALLS = ["High", "Medium", "Low", "No"]
+CALL_STYLE = {"High": ("#2f6b3a", "#ffffff"), "Medium": ("#b07d12", "#ffffff"),
+              "Low": ("#e9d9a8", "#3a3a3a"), "No": ("#ffffff", "#8a8f98")}
+GENUS_COLORS = {"LD21": "#1B6B7A", "SR-FBR-E99": "#B84A39", "G020353115": "#4A5878"}
+
+
+def split(x):
+    return [] if x != x else str(x).split("!!!")
+
+
+def key(s):
+    s = str(s).lower()
+    s = re.sub(r"^x(?=\d)", "", s)
+    s = re.sub(r"^(a_)+", "", s)
+    s = re.sub(r"[._-]?contigs$", "", s)
+    return re.sub(r"[^a-z0-9]", "", s)
+
+
+def norm_fam(f):
+    m = re.match(r"^(GH|PL|CE|AA|GT|CBM)0*(\d+)$", str(f))
+    return f"{m.group(1)}{m.group(2)}" if m else str(f)
+
+
+# ---------------------------------------------------------------- load
+def load_gene_calls():
+    summ = pd.read_csv(f"{D}/bins_summary.txt", sep="\t")
+    hi = summ.percent_redundancy >= MAX_REDUNDANCY
+    os.makedirs(OUTD, exist_ok=True)
+    summ[hi][["bin_name_in_KO_tables", "percent_completion", "percent_redundancy"]] \
+        .rename(columns={"bin_name_in_KO_tables": "MAG_ID"}) \
+        .to_csv(f"{OUTD}/excluded_MAGs_redundancy_ge_{MAX_REDUNDANCY}pct.csv", index=False)
+    print(f"  {hi.sum()} of {len(summ)} MAGs excluded (anvi'o redundancy >= {MAX_REDUNDANCY}%)")
+    summ = summ[~hi]
+    parts = []
+    for mag, folder in zip(summ.bin_name_in_KO_tables, summ.bins):
+        f = glob.glob(f"{D}/bin_by_bin/{folder}/*gene_calls*")
+        if not f:
+            print(f"  no gene_calls table for {mag}")
+            continue
+        d = pd.read_csv(f[0], sep="\t", usecols=["gene_callers_id", "contig", "start", "stop",
+                                                 "KOfam", "KOfam (ACCESSION)", "Pfam"])
+        d["MAG"] = mag
+        parts.append(d)
+    gc = pd.concat(parts, ignore_index=True)
+    gc["kos"] = gc["KOfam (ACCESSION)"].map(lambda x: set(split(x)) - {""})
+    gc["pfn"] = gc["Pfam"].map(lambda x: set(split(x)) - {""})
+    gc = gc.sort_values(["MAG", "contig", "start"]).reset_index(drop=True)
+    gc["order"] = gc.groupby(["MAG", "contig"]).cumcount() + 1     # 1-based, like Prodigal
+    gc["mid"] = (gc.start + gc.stop) / 2
+    return gc, summ
+
+
+def load_metabolic(sheet, idcol, summ):
+    t = pd.read_excel(METABOLIC, sheet)
+    k2mag = {}
+    for mag, folder in zip(summ.bin_name_in_KO_tables, summ.bins):
+        k2mag[key(mag)] = mag
+        k2mag.setdefault(key(folder), mag)
+    rows, unmatched = [], []
+    for c in t.columns:
+        if not c.endswith(".Hits"):
+            continue
+        mag = k2mag.get(key(c[:-5]))
+        if mag is None:
+            unmatched.append(c[:-5])
+            continue
+        for fam, hits in zip(t[idcol], t[c]):
+            for h in split(hits) if hits == hits else []:
+                for g in str(h).split(";"):
+                    g = g.strip()
+                    if g:
+                        contig, n = g.rsplit("_", 1)
+                        rows.append((mag, norm_fam(fam), g, contig, int(n)))
+    if unmatched:
+        print(f"  {sheet}: {len(unmatched)} METABOLIC genomes not screened "
+              f"(redundancy filter or not in bins_summary): {', '.join(unmatched[:6])}"
+              + (" ..." if len(unmatched) > 6 else ""))
+    return pd.DataFrame(rows, columns=["MAG", "family", "metabolic_gene", "contig", "order"])
+
+
+# ---------------------------------------------------------------- classification
+def classify_cazy(fams, kos):
+    """Return (list of (substrate, role), housekeeping reason or '')."""
+    hk = [HK_KO[k] for k in kos if k in HK_KO]
+    if hk:
+        return [], hk[0]
+    kc = sorted({KO_CORE[k] for k in kos if k in KO_CORE})
+    if kc:
+        return [(s, "core") for s in kc], ""
+    out, hks = [], []
+    for f in fams:
+        if f in HK_FAM:
+            hks.append(HK_FAM[f])
+        out += FAM.get(f, [])
+    if not out and hks:
+        return [], hks[0]
+    best = {}
+    for s, r in out:      # core beats support for the same substrate
+        if best.get(s) != "core":
+            best[s] = r
+    return sorted(best.items()), ""
+
+
+def classify_pep(fams, kos, pfn):
+    secreted = CTD_PF in pfn or PPC_PF in pfn
+    hk = [PEP_HK_KO[k] for k in kos if k in PEP_HK_KO]
+    if hk:
+        return [], hk[0]
+    if pfn & TRYPSIN_PF and any("PDZ" in x for x in pfn) and not secreted:
+        return [], "HtrA-type (trypsin + PDZ) periplasmic protease"
+    core = bool(fams & PEP_CORE) or bool(pfn & PEP_CORE_PF)
+    sup = bool(fams & PEP_SUP) or bool(pfn & PEP_SUP_PF)
+    intra = [PEP_INTRA_KO[k] for k in kos if k in PEP_INTRA_KO]
+    if core and intra and not secreted:
+        core, sup = False, True
+    if (core or sup) and secreted:          # a secreted peptidase of any family acts outside the cell
+        return [("PRO", "core")], ""
+    if core:
+        return [("PRO", "core")], ""
+    if sup:
+        return [("PRO", "support")], ""
+    return [], "intracellular / housekeeping peptidase family"
+
+
+def context(gc, genes):
+    """Add in_PUL, transporter and secreted flags to mapped genes."""
+    gc = gc.copy()
+    gc["is_sugar_tr"] = gc.kos.map(lambda s: bool(s & SUGAR_TR_KO)) | \
+        gc.pfn.map(lambda s: bool(s & SUGAR_TR_PF))
+    gc["is_pep_tr"] = gc.kos.map(lambda s: bool(s & PEP_TR_KO)) | \
+        gc.pfn.map(lambda s: bool(s & PEP_TR_PF))
+    gc["is_susc"] = gc.kos.map(lambda s: "K21573" in s) | gc.pfn.map(lambda s: SUSC_PF <= s)
+    gc["is_susd"] = gc.kos.map(lambda s: "K21572" in s) | gc.pfn.map(lambda s: bool(s & SUSD_PF))
+    # SusC-SusD pairs: adjacent within 2 genes on the same contig
+    pairs = []
+    for (mag, contig), g in gc[gc.is_susc | gc.is_susd].groupby(["MAG", "contig"]):
+        c = g[g.is_susc]
+        d = g[g.is_susd]
+        for _, r in c.iterrows():
+            close = d[(d.order - r.order).abs().between(1, 2)]
+            if len(close):
+                pairs.append((mag, contig, (r.mid + close.mid.iloc[0]) / 2))
+    pul = pd.DataFrame(pairs, columns=["MAG", "contig", "mid"])
+    n_pul = pul.groupby("MAG").size()
+
+    def near(df, ref):
+        res = np.zeros(len(df), bool)
+        refg = {k: v.mid.values for k, v in ref.groupby(["MAG", "contig"])}
+        for i, (m, c, x) in enumerate(zip(df.MAG, df.contig, df.mid)):
+            v = refg.get((m, c))
+            if v is not None and (np.abs(v - x) <= WINDOW).any():
+                res[i] = True
+        return res
+
+    genes["in_PUL"] = near(genes, pul)
+    genes["near_sugar_tr"] = near(genes, gc[gc.is_sugar_tr])
+    genes["near_pep_tr"] = near(genes, gc[gc.is_pep_tr])
+    genes["T9SS_CTD"] = genes.pfn.map(lambda s: CTD_PF in s)
+    genes["PPC"] = genes.pfn.map(lambda s: PPC_PF in s)
+    return genes, n_pul, gc
+
+
+def genome_pathways(gc):
+    ko_by_mag = gc.groupby("MAG").kos.agg(lambda s: set().union(*s))
+    opt = set(gc[gc.pfn.map(lambda s: "OPT oligopeptide transporter protein" in s)].MAG)
+    cat, upt = {}, {}
+    for mag, kos in ko_by_mag.items():
+        k2 = kos | ({"PF_OPT"} if mag in opt else set())
+        for s in SKEYS:
+            cat[(mag, s)] = any(all(k in k2 for k in alt) for alt in CATAB.get(s, []))
+            upt[(mag, s)] = any(sum(k in k2 for k in ks) >= mn for ks, mn in UPTAKE.get(s, []))
+    return cat, upt
+
+
+# ---------------------------------------------------------------- main
+def main():
+    print("Loading anvi'o gene calls")
+    gc, summ = load_gene_calls()
+    mags = sorted(gc.MAG.unique())
+    print(f"  {len(mags)} MAGs screened")
+
+    print("Loading METABOLIC dbCAN2 and MEROPS hits")
+    caz = load_metabolic("dbCAN2Hit", "CAZyme.ID", summ)
+    pep = load_metabolic("MEROPSHit", "MEROPS.peptidase.ID", summ)
+    caz["db"], pep["db"] = "dbCAN2", "MEROPS"
+    hits = pd.concat([caz, pep], ignore_index=True)
+    hits = hits[hits.MAG.isin(mags)]
+    m = hits.merge(gc[["MAG", "contig", "order", "gene_callers_id", "start", "stop", "mid",
+                       "KOfam", "KOfam (ACCESSION)", "Pfam", "kos", "pfn"]],
+                   on=["MAG", "contig", "order"], how="left")
+
+    # mapping QC
+    cz_re = re.compile(r"glyco|hydrolase|lyase|cellulase|amylase|chitinase|lysozyme|pectin|"
+                       r"alginate|xylanase|glucanase|galactosidase|fucosidase|sialidase|"
+                       r"carbohydrate|sugar|polysaccharide|transglycosylase|SLT|pullulanase|"
+                       r"hyaluronate|heparin|chondroitin|rhamno|arabino|mannosidase|glucosidase|"
+                       r"CBM|Big_|Ig-like|DUF", re.I)
+    pp_re = re.compile(r"peptidase|protease|trypsin|subtilase|aminopeptidase|carboxypeptidase|"
+                       r"metallo|zinc|lon|clp|ftsh|signal|prepilin|sortase|gingipain|"
+                       r"transpeptidase|amidase|DUF|NlpC|CHAP", re.I)
+    qc = []
+    for db, rx in [("dbCAN2", cz_re), ("MEROPS", pp_re)]:
+        x = m[m.db == db]
+        mapped = x.gene_callers_id.notna()
+        dom = x.Pfam.fillna("").map(lambda s: bool(rx.search(s)))
+        qc.append(dict(database=db, hits=len(x), mapped_to_anvio_gene=int(mapped.sum()),
+                       pct_mapped=round(100 * mapped.mean(), 2),
+                       mapped_with_any_Pfam=int((mapped & x.Pfam.notna()).sum()),
+                       pct_of_Pfam_annotated_with_expected_domain=round(
+                           100 * dom[mapped & x.Pfam.notna()].mean(), 1)))
+    qc = pd.DataFrame(qc)
+    qc.to_csv(f"{OUTD}/substrate_screen_mapping_QC.csv", index=False)
+    print(qc.to_string(index=False))
+    m = m[m.gene_callers_id.notna()].copy()
+    m["gene_callers_id"] = m.gene_callers_id.astype(int)
+    m["db"] = m.db.replace({"MEROPS": "Peptidase"})
+    # peptidase genes found only by anvi'o Pfam
+    pf = gc[gc.pfn.map(lambda x: bool(x & (PEP_CORE_PF | PEP_SUP_PF)))]
+    pf = pf[~pf.set_index(["MAG", "gene_callers_id"]).index.isin(
+        m[m.db == "Peptidase"].set_index(["MAG", "gene_callers_id"]).index)]
+    pf = pf.assign(family="Pfam only", db="Peptidase")
+    print(f"  {len(pf)} peptidase genes added from anvi'o Pfam (not in METABOLIC MEROPS)")
+    m = pd.concat([m, pf[m.columns.intersection(pf.columns)]], ignore_index=True)
+
+    # one row per gene: collapse multi-family hits
+    genes = (m.groupby(["MAG", "gene_callers_id", "db"])
+             .agg(contig=("contig", "first"), start=("start", "first"), stop=("stop", "first"),
+                  mid=("mid", "first"), families=("family", lambda s: set(s)),
+                  KO=("KOfam (ACCESSION)", "first"), KO_name=("KOfam", "first"),
+                  Pfam=("Pfam", "first"), kos=("kos", "first"), pfn=("pfn", "first"))
+             .reset_index())
+    genes["families"] = genes.families.map(lambda x: x - {"Pfam only"})
+    genes["source"] = np.where(genes.db == "dbCAN2", "dbCAN2",
+                               np.where(genes.families.map(len) > 0, "MEROPS", "Pfam only"))
+    cls = [classify_cazy(f, k) if db == "dbCAN2" else classify_pep(f, k, pn)
+           for f, k, pn, db in zip(genes.families, genes.kos, genes.pfn, genes.db)]
+    genes["assignment"] = [c[0] for c in cls]
+    genes["housekeeping_reason"] = [c[1] for c in cls]
+    genes, n_pul, gc2 = context(gc, genes)
+    # strong evidence of action on an external polymer: PUL membership or a secretion tag.
+    # Transporter proximity is weak evidence (housekeeping GHs sit next to sugar transporters
+    # 8.6 % of the time vs 11.4 % for core GHs), so it only counts as support.
+    genes["extracellular"] = np.where(genes.db == "Peptidase", genes.T9SS_CTD | genes.PPC,
+                                      genes.in_PUL | genes.T9SS_CTD)
+    genes["near_transporter"] = np.where(genes.db == "Peptidase", genes.near_pep_tr, genes.near_sugar_tr)
+
+    # family specificity QC
+    fq = []
+    for db in ["dbCAN2", "Peptidase"]:
+        x = genes[genes.db == db].copy()
+        if db == "Peptidase":    # QC by Pfam family for Pfam-only genes
+            x["families"] = [f if f else {"Pfam: " + "/".join(sorted(p & (PEP_CORE_PF | PEP_SUP_PF)))}
+                             for f, p in zip(x.families, x.pfn)]
+        x = x.explode("families")
+        for f, g in x.groupby("families"):
+            if db == "dbCAN2":
+                role = ("housekeeping (family)" if f in HK_FAM else
+                        "/".join(sorted({f"{s}:{r}" for s, r in FAM.get(f, [])})) or "broad / unassigned")
+            else:
+                role = ("PRO:core" if f in PEP_CORE or f.startswith("Pfam") and set(f[6:].split("/")) & PEP_CORE_PF
+                        else "PRO:support" if f in PEP_SUP or f.startswith("Pfam") else "housekeeping")
+            fq.append(dict(database=db, family=f, role=role, n_genes=len(g), n_MAGs=g.MAG.nunique(),
+                           pct_housekeeping_KO=round(100 * g.kos.map(lambda s: bool(s & set(HK_KO))).mean(), 1),
+                           pct_in_PUL=round(100 * g.in_PUL.mean(), 1),
+                           pct_near_sugar_transporter=round(100 * g.near_sugar_tr.mean(), 1),
+                           pct_near_peptide_transporter=round(100 * g.near_pep_tr.mean(), 1),
+                           pct_T9SS_CTD=round(100 * g.T9SS_CTD.mean(), 1)))
+    pd.DataFrame(fq).sort_values(["database", "n_genes"], ascending=[True, False]) \
+        .to_csv(f"{OUTD}/substrate_screen_family_specificity_QC.csv", index=False)
+
+    # per-gene output
+    out = genes.copy()
+    out["families"] = out.families.map(lambda s: ";".join(sorted(s)))
+    out["substrates"] = out.assignment.map(lambda a: ";".join(f"{s}:{r}" for s, r in a))
+    out["role"] = np.where(out.housekeeping_reason != "", "housekeeping",
+                           np.where(out.substrates == "", "broad / unassigned",
+                                    np.where(out.substrates.str.contains("core"), "core", "support")))
+    out.drop(columns=["assignment", "kos", "pfn"]).to_csv(f"{OUTD}/substrate_screen_genes.csv", index=False)
+    print(f"  {len(out)} genes: " + ", ".join(f"{k} {v}" for k, v in out.role.value_counts().items()))
+
+    # calls
+    cat, upt = genome_pathways(gc)
+    ex = genes[["MAG", "assignment", "extracellular", "near_transporter", "in_PUL", "T9SS_CTD"]].explode("assignment").dropna(subset=["assignment"])
+    ex["sub"] = ex.assignment.map(lambda a: a[0])
+    ex["role"] = ex.assignment.map(lambda a: a[1])
+    agg = ex.groupby(["MAG", "sub", "role"]).agg(n=("extracellular", "size"), n_x=("extracellular", "sum"),
+                                                 n_t=("near_transporter", "sum"),
+                                                 n_PUL=("in_PUL", "sum"), n_CTD=("T9SS_CTD", "sum"))
+    rows = []
+    for mag in mags:
+        for s in SKEYS:
+            def g(role, col):
+                return int(agg[col].get((mag, s, role), 0))
+            core, core_x, core_t = g("core", "n"), g("core", "n_x"), g("core", "n_t")
+            sup, sup_x = g("support", "n"), g("support", "n_x")
+            c, u = cat[(mag, s)], upt[(mag, s)]
+            if s in CATAB or s in UPTAKE:
+                support_ev = bool(c or u or core_t)
+            else:            # no substrate-specific pathway to check
+                support_ev = bool(core_t or core >= 2)
+            if core_x and support_ev:
+                call = "High"
+            elif core_x or (core and support_ev):
+                call = "Medium"
+            elif core or (sup_x and (c or u)):
+                call = "Low"
+            else:
+                call = "No"
+            if s in CAP and CALLS.index(call) < CALLS.index(CAP[s]):
+                call = CAP[s]
+            rows.append(dict(MAG=mag, substrate=s, substrate_label=SLAB[s], source=SSRC[s],
+                             call=call, core_genes=core, core_extracellular=core_x,
+                             core_near_transporter=core_t,
+                             core_in_PUL=g("core", "n_PUL"), core_T9SS_CTD=g("core", "n_CTD"),
+                             support_genes=sup, support_extracellular=sup_x,
+                             catabolism=c, uptake=u))
+    long = pd.DataFrame(rows)
+    tax = pd.read_csv(GUILDS).rename(columns={"user_genome": "MAG"})
+    long = long.merge(tax[["MAG", "phylum", "family", "genus", "guild"]], on="MAG", how="left")
+    long.to_csv(f"{OUTD}/substrate_screen_calls_long.csv", index=False)
+    wide = long.pivot(index="MAG", columns="substrate", values="call")[SKEYS]
+    wide.columns = [SLAB[s] for s in SKEYS]
+    cnt = long.pivot(index="MAG", columns="substrate", values="core_genes")[SKEYS]
+    cnt.columns = [f"n_core: {SLAB[s]}" for s in SKEYS]
+    wide = tax.set_index("MAG")[["phylum", "family", "genus", "guild"]].join(wide, how="inner").join(cnt)
+    wide.insert(4, "SusC-SusD_pairs", n_pul.reindex(wide.index).fillna(0).astype(int))
+    wide.insert(5, "T9SS_CTD_proteins", gc2.groupby("MAG").pfn.agg(
+        lambda s: sum(CTD_PF in x for x in s)).reindex(wide.index).fillna(0).astype(int))
+    wide.to_csv(f"{OUTD}/substrate_screen_calls_per_MAG.csv")
+
+    # guild summary
+    long["grp"] = long.guild.map(group_guild)
+    long.loc[long.family == "VadinHA17", "grp"] = "vadinHA17 (Bacteroidales)"
+    long["ge_med"] = long.call.isin(["High", "Medium"])
+    long["high"] = long.call.eq("High")
+    gs = long.pivot_table(index="grp", columns="substrate", values="ge_med", aggfunc="mean")[SKEYS] * 100
+    gh = long.pivot_table(index="grp", columns="substrate", values="high", aggfunc="mean")[SKEYS] * 100
+    gs.insert(0, "n_MAGs", long.groupby("grp").MAG.nunique())
+    gs = gs.loc[[g for g in GROUP_ORDER if g in gs.index]]
+    gh = gh.loc[gs.index]
+    gs.round(1).join(gh.round(1).add_prefix("High_")).to_csv(f"{OUTD}/substrate_screen_guild_summary.csv")
+
+    # vadinHA17 vs other fermenters
+    ferm = long[long.guild.fillna("").str.match(r"^(Fermenter|Putative fermenter)")]
+    v = ferm.family == "VadinHA17"
+    fr = []
+    for s in SKEYS:
+        x = ferm[ferm.substrate == s]
+        vv, oo = x[x.family == "VadinHA17"], x[x.family != "VadinHA17"]
+        a, b = vv.ge_med.sum(), len(vv) - vv.ge_med.sum()
+        c, d = oo.ge_med.sum(), len(oo) - oo.ge_med.sum()
+        orr, p = fisher_exact([[a, b], [c, d]])
+        ah, ch = (vv.call == "High").sum(), (oo.call == "High").sum()
+        orh, ph = fisher_exact([[ah, len(vv) - ah], [ch, len(oo) - ch]])
+        fr.append(dict(substrate=SLAB[s], vadinHA17_ge_Medium=f"{a}/{len(vv)}",
+                       other_fermenters_ge_Medium=f"{c}/{len(oo)}",
+                       vadin_pct=round(100 * a / len(vv), 1), other_pct=round(100 * c / len(oo), 1),
+                       odds_ratio=orr, p=p,
+                       vadinHA17_High=f"{ah}/{len(vv)}", other_fermenters_High=f"{ch}/{len(oo)}",
+                       odds_ratio_High=orh, p_High=ph,
+                       vadin_median_core_genes=vv.core_genes.median(),
+                       other_median_core_genes=oo.core_genes.median()))
+    fr = pd.DataFrame(fr)
+    fr["q_BH"] = bh(fr.p.values)
+    fr["q_BH_High"] = bh(fr.p_High.values)
+    fr.to_csv(f"{OUTD}/substrate_screen_vadinHA17_vs_fermenters.csv", index=False)
+    print(f"\nvadinHA17 ({v.groupby(ferm.MAG).first().sum()} MAGs) vs other fermenters, >= Medium:")
+    print(fr[["substrate", "vadinHA17_ge_Medium", "other_fermenters_ge_Medium", "q_BH",
+              "vadinHA17_High", "other_fermenters_High", "q_BH_High"]].to_string(index=False))
+
+    print("\nCalls across all screened MAGs:")
+    print(long.pivot_table(index="substrate_label", columns="call", values="MAG", aggfunc="count")
+          .reindex([SLAB[s] for s in SKEYS])[CALLS].fillna(0).astype(int).to_string())
+
+    plot_vadin(long, n_pul, gc2)
+    plot_guilds(gs, gh)
+
+
+GROUP_ORDER = ["vadinHA17 (Bacteroidales)", "Fermenter – other Bacteroidales", "Fermenter – Anaerolineae",
+               "Fermenter – other lineages", "Putative fermenter – archaea", "Putative fermenter – Dehalococcoidia",
+               "Putative fermenter – other / DPANN / CPR", "Syntroph / secondary fermenter", "Sulfate reducer / S disproportionator",
+               "Methanogen", "CH4 / C1 oxidizer", "S oxidizer / denitrifier", "Fe cycling", "Other heterotroph"]
+
+
+def group_guild(g):
+    g = str(g)
+    if g.startswith("Fermenter – Bacteroidales"):
+        return "Fermenter – other Bacteroidales"
+    if g.startswith("Fermenter – Anaerolineae"):
+        return "Fermenter – Anaerolineae"
+    if g.startswith("Fermenter"):
+        return "Fermenter – other lineages"
+    if g.startswith("Putative fermenter/organic-C degrader – archaea"):
+        return "Putative fermenter – archaea"
+    if "Dehalococcoidia" in g:
+        return "Putative fermenter – Dehalococcoidia"
+    if g.startswith("Putative"):
+        return "Putative fermenter – other / DPANN / CPR"
+    if g.startswith("Syntroph"):
+        return "Syntroph / secondary fermenter"
+    if g.startswith("Sulfate") or g.startswith("Sulfur dispro"):
+        return "Sulfate reducer / S disproportionator"
+    if g.startswith("Methanogen"):
+        return "Methanogen"
+    if "methan" in g.lower() or "methylotroph" in g.lower():
+        return "CH4 / C1 oxidizer"
+    if g.startswith("S oxidizer") or g.startswith("Denitrifier"):
+        return "S oxidizer / denitrifier"
+    if g.startswith("Fe"):
+        return "Fe cycling"
+    return "Other heterotroph"
+
+
+def bh(p):
+    p = np.asarray(p, float)
+    o = np.argsort(p)
+    q = p[o] * len(p) / np.arange(1, len(p) + 1)
+    q = np.minimum.accumulate(q[::-1])[::-1]
+    out = np.empty_like(q)
+    out[o] = np.minimum(q, 1)
+    return out
+
+
+# ---------------------------------------------------------------- plots
+def src_headers(ax, xpos, y, w):
+    for src in ["Plant", "Plant or microbial", "Microbial"]:
+        xs = [xpos[s] for s in SKEYS if SSRC[s] == src]
+        ax.plot([min(xs), max(xs) + w], [y, y], color="#4a4f57", lw=1)
+        ax.text((min(xs) + max(xs) + w) / 2, y - 0.15, src, ha="center", va="bottom", fontsize=8.5, color="#333")
+
+
+def plot_vadin(long, n_pul, gc2):
+    v = long[long.family == "VadinHA17"].copy()
+    order = (v[["MAG", "genus"]].drop_duplicates()
+             .assign(g=lambda d: d.genus.map({g: i for i, g in enumerate(GENUS_COLORS)}))
+             .sort_values(["g", "MAG"]).MAG.tolist())
+    ctd = gc2[gc2.MAG.isin(order)].groupby("MAG").pfn.agg(lambda s: sum(CTD_PF in x for x in s))
+    H = len(order)
+    xpos, x = {}, 2.4
+    for i, s in enumerate(SKEYS):
+        if i and SSRC[s] != SSRC[SKEYS[i - 1]]:
+            x += 0.35
+        xpos[s] = x
+        x += 1
+    fig, ax = plt.subplots(figsize=(12.5, 0.36 * H + 3.2))
+    for i, mag in enumerate(order):
+        ax.text(0.55, i + 0.43, f"{int(n_pul.get(mag, 0))}", ha="center", va="center", fontsize=7, color="#333")
+        ax.text(1.55, i + 0.43, f"{int(ctd.get(mag, 0))}", ha="center", va="center", fontsize=7, color="#333")
+        for s in SKEYS:
+            r = v[(v.MAG == mag) & (v.substrate == s)].iloc[0]
+            fc, tc = CALL_STYLE[r.call]
+            ax.add_patch(Rectangle((xpos[s], i), 0.9, 0.86, facecolor=fc, edgecolor="#d0d4da", lw=0.5))
+            if r.core_genes:
+                ax.text(xpos[s] + 0.45, i + 0.43, str(r.core_genes), ha="center", va="center",
+                        fontsize=6.5, color=tc, fontweight="bold" if r.call == "High" else "normal")
+    ax.set_yticks([i + 0.43 for i in range(H)])
+    ax.set_yticklabels(order, fontsize=7.5)
+    gen = v.drop_duplicates("MAG").set_index("MAG").genus
+    for t, mag in zip(ax.get_yticklabels(), order):
+        t.set_color(GENUS_COLORS.get(gen[mag], "#333"))
+    for s in SKEYS:
+        ax.text(xpos[s] + 0.1, -0.25, SLAB[s], rotation=40, ha="left", va="bottom", fontsize=7.5,
+                color="#333", rotation_mode="anchor")
+    ax.text(0.55, -0.25, "SusC/D\nloci", ha="center", va="bottom", fontsize=7, color="#333")
+    ax.text(1.55, -0.25, "T9SS\nCTD", ha="center", va="bottom", fontsize=7, color="#333")
+    src_headers(ax, xpos, -3.3, 0.9)
+    ax.set_xlim(0, x + 0.2)
+    ax.set_ylim(H + 0.2, -3.9)
+    ax.set_xticks([])
+    for sp in ax.spines.values():
+        sp.set_visible(False)
+    ax.tick_params(length=0)
+    h1 = [Patch(facecolor=CALL_STYLE[c][0], edgecolor="#d0d4da", label=c) for c in CALLS]
+    h2 = [Patch(facecolor="none", edgecolor="none", label=f"{g}") for g in GENUS_COLORS]
+    l1 = ax.legend(handles=h1, title="Degradation capacity", loc="upper left", bbox_to_anchor=(1.0, 1.0),
+                   fontsize=7.5, title_fontsize=8, frameon=False)
+    ax.add_artist(l1)
+    l2 = ax.legend(handles=h2, title="Genus", loc="upper left", bbox_to_anchor=(1.0, 0.62),
+                   fontsize=7.5, title_fontsize=8, frameon=False, handlelength=0)
+    for t, g in zip(l2.get_texts(), GENUS_COLORS):
+        t.set_color(GENUS_COLORS[g])
+    ax.set_title("vadinHA17 fermentation substrates: CAZy (dbCAN2) and peptidase (MEROPS + Pfam) genes, "
+                 "checked for housekeeping KOs,\nPUL/transporter context and T9SS secretion "
+                 "(numbers = core substrate-specific genes)", fontsize=9, loc="left", pad=6)
+    fig.tight_layout()
+    for ext in ["png", "svg"]:
+        fig.savefig(f"{OUTD}/substrate_screen_vadinHA17_heatmap.{ext}", dpi=300, bbox_inches="tight",
+                    bbox_extra_artists=[l1, l2])
+    plt.close(fig)
+
+
+def plot_guilds(gs, gh):
+    rows = gs.index.tolist()
+    xpos, x = {}, 0.0
+    for i, s in enumerate(SKEYS):
+        if i and SSRC[s] != SSRC[SKEYS[i - 1]]:
+            x += 0.35
+        xpos[s] = x
+        x += 1
+    cmap = plt.get_cmap("Blues")
+    fig, ax = plt.subplots(figsize=(12, 0.4 * len(rows) + 3.2))
+    for i, gname in enumerate(rows):
+        for s in SKEYS:
+            val = gs.loc[gname, s]
+            fc = cmap(0.08 + 0.85 * val / 100)
+            ax.add_patch(Rectangle((xpos[s], i), 0.92, 0.88, facecolor=fc, edgecolor="#ffffff", lw=1))
+            tc = "#ffffff" if val > 55 else "#333"
+            ax.text(xpos[s] + 0.46, i + 0.36, f"{val:.0f}", ha="center", va="center", fontsize=6.8, color=tc)
+            ax.text(xpos[s] + 0.46, i + 0.70, f"({gh.loc[gname, s]:.0f})", ha="center", va="center",
+                    fontsize=5.2, color=tc)
+    ax.set_yticks([i + 0.44 for i in range(len(rows))])
+    ax.set_yticklabels([f"{r} (n = {int(gs.loc[r, 'n_MAGs'])})" for r in rows], fontsize=7.8)
+    ax.get_yticklabels()[0].set_fontweight("bold")
+    for s in SKEYS:
+        ax.text(xpos[s] + 0.1, -0.25, SLAB[s], rotation=40, ha="left", va="bottom", fontsize=7.5,
+                color="#333", rotation_mode="anchor")
+    src_headers(ax, xpos, -3.3, 0.92)
+    ax.set_xlim(-0.1, x + 0.1)
+    ax.set_ylim(len(rows) + 0.1, -3.9)
+    ax.set_xticks([])
+    for sp in ax.spines.values():
+        sp.set_visible(False)
+    ax.tick_params(length=0)
+    ax.set_title("% of MAGs in each taxonomic guild with High or Medium degradation capacity; "
+                 "(% High) below\nMAGs with anvi'o redundancy < 12 %", fontsize=9, loc="left", pad=6)
+    fig.tight_layout()
+    for ext in ["png", "svg"]:
+        fig.savefig(f"{OUTD}/substrate_screen_guild_heatmap.{ext}", dpi=300, bbox_inches="tight")
+    plt.close(fig)
+
+
+if __name__ == "__main__":
+    main()
